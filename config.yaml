@@ -1,0 +1,160 @@
+# =============================================================================
+# BotScanner configuration — edit this file to tune what you get on Telegram.
+# Secrets (API keys, tokens) do NOT go here — they live in .env / GitHub Secrets.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 1. Who you are. The AI classifier reads this to judge every lead.
+#    The more concrete "about_me" is, the better the matching.
+# -----------------------------------------------------------------------------
+profile:
+  target_roles:
+    - Junior AI Engineer (LLM apps, GenAI, ML engineering, AI agents) — TOP PRIORITY
+    - Junior Full Stack Developer (web front end + back end)
+    - Junior Software Engineer / Software Developer (backend, general software)
+  # Tip: add your main languages/frameworks (e.g. "Python, Java, Node.js, SQL") to the
+  # "Strengths" line. Stack overlap is one of the strongest signals for the score.
+  about_me: >
+    B.Sc. Computer Science graduate (degree completed, not currently a student),
+    looking for my first professional software position: 0 years of industry
+    experience, so roles asking for 0-2 years or explicitly open to juniors /
+    new grads are the right fit.
+    Strengths: strong backend development (server-side logic, APIs, databases)
+    and software architecture / system design (clean, scalable, maintainable
+    structure, design patterns, thinking about the whole system and not only my
+    part of it). A fast learner who picks up new languages, frameworks and domains
+    quickly, so a partial stack match is fine if the fundamentals fit.
+    Top priority: AI Engineer roles (LLM / GenAI applications, AI agents, RAG,
+    building backend services and pipelines around models), where my backend
+    and architecture strengths apply directly. After those: backend-heavy
+    software engineering and full stack roles.
+    Looking for a team with an ownership culture that values taking initiative
+    and going the extra mile: startups, small teams, or product companies where a
+    junior gets real responsibility and mentorship. Rank these above
+    body-shop / outsourcing placements and pure maintenance or support roles.
+  location: Israel (any city) or fully-remote roles open to candidates living in Israel
+  max_years_experience: 2
+  accept_student_positions: false   # true = also send "student" / intern positions
+  # Roles that are sent first, marked 🔥 on Telegram, and get a lower min score.
+  # Options: ai_engineer, full_stack, software_engineer
+  top_priority_roles: [ai_engineer]
+
+# -----------------------------------------------------------------------------
+# 2. Matching
+# -----------------------------------------------------------------------------
+matching:
+  min_score: 60                # 0-100. Raise to get fewer, more precise alerts.
+  min_score_top_priority: 50   # lower bar for top-priority roles, so fewer AI roles are missed
+  max_llm_items_per_run: 60    # cost cap: max leads sent to Claude per run (rest wait for next run)
+  max_post_age_days: 14        # ignore LinkedIn posts older than this
+  drop_if_years_at_least: 4    # free filter: skip jobs whose description asks for 4+ years
+  # Job titles containing any of these are dropped before the AI step (case-insensitive, whole word).
+  exclude_title_words:
+    - senior
+    - sr
+    - lead
+    - leader
+    - principal
+    - staff
+    - head
+    - manager
+    - director
+    - architect
+    - vp
+    - chief
+    - expert
+    - hardware
+    - mechanical
+    - electrical
+    - civil
+    - chemical
+    - sales
+    - support
+    - verification
+    - validation
+    - analog
+    - בכיר
+    - בכירה
+    - מנהל
+    - מנהלת
+    - ראש צוות
+  # Companies you never want to hear about (case-insensitive substring match).
+  exclude_companies: []
+
+# -----------------------------------------------------------------------------
+# 3. Sources — turn each one on/off.
+# -----------------------------------------------------------------------------
+sources:
+
+  # LinkedIn's public job search (no login, no API key). Most precise source.
+  linkedin_jobs:
+    enabled: true
+    location: Israel
+    posted_within_hours: 48
+    # experience: LinkedIn "f_E" filter. 1=Internship 2=Entry level 3=Associate. Omit = no filter.
+    queries:
+      - { keywords: "junior full stack" }
+      - { keywords: "junior software engineer" }
+      - { keywords: "junior developer" }
+      - { keywords: "junior AI engineer" }
+      - { keywords: "ג'וניור" }
+      - { keywords: "full stack developer", experience: "1,2" }
+      - { keywords: "full stack", experience: "1,2" }
+      - { keywords: "software engineer", experience: "1,2" }
+      - { keywords: "AI engineer", experience: "1,2" }
+      - { keywords: "LLM engineer", experience: "1,2" }
+      - { keywords: "generative AI", experience: "1,2" }
+      - { keywords: "AI developer", experience: "1,2" }
+  
+
+  # Israeli job boards (free). Drushim + AllJobs search pages, GotFriends hi-tech categories.
+  israeli_boards:
+    enabled: true
+    drushim_queries: ["ג'וניור מפתח", "junior developer", "full stack junior", "AI engineer", "מפתח ללא ניסיון"]
+    alljobs_queries: ["ג'וניור מפתח", "junior developer", "AI engineer"]
+    # From gotfriends.co.il/jobslobby/software/<category>/
+    gotfriends_categories: [ai-engineer, graduate-with-high-honors, full-stack-developer, backend-developer, python-developer]
+
+  # LinkedIn *posts* (recruiters / team leads writing "we're hiring") via Google (Serper).
+  # Each query = 1 Serper credit per run.
+  linkedin_posts:
+    enabled: true
+    time_range: qdr:w          # qdr:d = past day, qdr:w = past week
+    run_at_utc_hours: [4, 12]  # Serper costs credits: search twice a day (07:00 + 15:00 Israel)
+    queries:
+      - site:linkedin.com/posts ("hiring" OR "join our team") ("junior full stack" OR "junior fullstack" OR "junior full-stack") (Israel OR "Tel Aviv" OR Herzliya OR Haifa OR Jerusalem)
+      - site:linkedin.com/posts ("hiring" OR "join our team") ("junior software engineer" OR "junior software developer" OR "junior backend" OR "junior developer") (Israel OR "Tel Aviv" OR Herzliya OR Haifa OR Jerusalem)
+      - site:linkedin.com/posts ("hiring" OR "join our team") ("junior AI engineer" OR "junior ML engineer" OR "AI engineer" OR "LLM engineer") (junior OR "entry level" OR graduate) (Israel OR "Tel Aviv")
+      - site:linkedin.com/posts ("מגייסים" OR "דרוש" OR "דרושה" OR "מחפשים") ("ג'וניור" OR "junior" OR "ללא ניסיון" OR "בוגרי") ("full stack" OR "פולסטאק" OR "מפתח" OR "מפתחת" OR "AI")
+
+  # Company career pages hosted on Comeet / Greenhouse / Lever / Ashby, found via Google (Serper).
+  ats_search:
+    enabled: true
+    time_range: qdr:m          # career pages are indexed slowly, so look back a month
+    run_at_utc_hours: [4]      # once a day is enough
+    queries:
+      - (site:comeet.com OR site:job-boards.greenhouse.io OR site:boards.greenhouse.io OR site:jobs.lever.co OR site:jobs.ashbyhq.com) ("junior" OR "entry level" OR "graduate") ("full stack" OR "software engineer" OR "developer" OR "AI engineer") Israel
+
+  # Your "dream companies" — read directly from their public job-board APIs (free, no key).
+  # Find a slug: open the company's careers page; if links go to
+  #   job-boards.greenhouse.io/<slug>  -> greenhouse,  jobs.lever.co/<slug> -> lever,
+  #   jobs.ashbyhq.com/<slug> -> ashby.
+  company_watchlist:
+    enabled: true
+    greenhouse: [wizinc, similarweb, catonetworks, taboola, payoneer, jfrog, appsflyer, riskified, melio, yotpo, transmitsecurity, axonius, torq, forter, via]
+    lever: [walkme]
+    ashby: [finout]
+
+  # Public Telegram channels that post Israeli tech jobs (read via t.me/s/<name>, no bot needed).
+  # Add channel usernames (without @). Empty = off.
+  telegram_channels:
+    enabled: true
+    channels: []
+    max_age_days: 3
+
+# -----------------------------------------------------------------------------
+# 4. Telegram output
+# -----------------------------------------------------------------------------
+telegram:
+  max_messages_per_run: 25      # safety cap against floods (best matches are sent first)
+  send_run_summary: true        # one short header message when there are new matches

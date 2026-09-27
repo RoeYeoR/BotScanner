@@ -1,232 +1,151 @@
-import json
-import os
-import requests
+"""BotScanner entry point.
+
+  python scanner.py                 # normal run (sends to Telegram, saves state)
+  python scanner.py --dry-run       # print messages instead of sending; nothing is saved
+  python scanner.py --dry-run --sources linkedin_jobs --no-llm
+"""
+
+import argparse
+from datetime import datetime, timezone
+
+import yaml
 from dotenv import load_dotenv
 
-# ---------------------------------------------------------------------------
-# 1. Load Environment Variables
-# ---------------------------------------------------------------------------
-load_dotenv()
-
-SERPER_API_KEY = os.getenv("SERPER_API_KEY")
-TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
-TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
-
-SEEN_POSTS_FILE = "seen_posts.json"
-
-# ---------------------------------------------------------------------------
-# 2. Tightened Search Queries
-# ---------------------------------------------------------------------------
-SEARCH_QUERIES = [
-    # English: Strict employer phrases for target roles in Israel
-    'site:linkedin.com/posts "junior" "israel" ("we are hiring" OR "we\'re hiring" OR "hiring a junior") ("full stack" OR "fullstack" OR "software engineer" OR "AI engineer" OR "AI developer")',
-    # Hebrew: Specific recruiter/company hiring terms
-    'site:linkedin.com/posts ("ג\'וניור" OR "גוניור") "ישראל" ("אנחנו מגייסים" OR "דרוש/ה" OR "מגייסים ג\'וניור") ("פולסטאק" OR "פול סטאק" OR "פיתוח" OR "אינטליגנציה מלאכותית")',
-]
-
-# ---------------------------------------------------------------------------
-# 3. Targeted Role & Filtering Definitions
-# ---------------------------------------------------------------------------
-TARGET_ROLES = [
-    "ai engineer",
-    "ai developer",
-    "full stack",
-    "fullstack",
-    "full-stack",
-    "software engineer",
-    "software developer",
-    "backend",
-    "frontend",
-    "פול סטאק",
-    "פולסטאק",
-    "מהנדס תוכנה",
-    "מפתח תוכנה",
-    "מפתח/ת",
-    "מהנדס/ת",
-]
-
-# Actionable employer-side phrases indicating a real job opening
-HIRING_INDICATORS = [
-    "we are hiring",
-    "we're hiring",
-    "join our team",
-    "hiring a junior",
-    "looking for a junior",
-    "open position",
-    "אנחנו מגייסים",
-    "דרוש/ה",
-    "מגייסים ג'וניור",
-    "מגייסים גוניור",
-    "מגייסת",
-    "שלחו קורות חיים",
-    "להגשת מועמדות",
-    "send your cv",
-    "apply at",
-    "apply here",
-    "send cv to",
-]
-
-# Strict exclusions: Filters out job seekers, career tips, webinars & articles
-EXCLUDE_WORDS = [
-    # Job seekers
-    "מחפש עבודה",
-    "מחפשת עבודה",
-    "מחפש את המשרה",
-    "מחפשת את המשרה",
-    " מחפש ",
-    " מחפשת ",
-    "open to work",
-    "looking for my first",
-    "looking for a junior role",
-    "seeking a position",
-    "excited to share",
-    "אשמח לעזרתכם",
-    "סיימתי קורס",
-    "האקריו",
-    "hackeru",
-    # Thought leadership, articles, podcasts, webinars & tips
-    "futureofwork",
-    "webinar",
-    "podcast",
-    "newsletter",
-    "tips for",
-    "career advice",
-    "thought leadership",
-    "how to",
-    "השתתפתי",
-    "הרצאה",
-    "וובינר",
-    "טיפים",
-    "תכנית",
-    "קורס",
-    "מחזור",
-    "סדנא",
-    "מנטור",
-    # Irrelevant professions
-    "lawyer",
-    "legal",
-    "עורך דין",
-    "משפטים",
-    "marketing",
-    "sales",
-]
-
-# ---------------------------------------------------------------------------
-# 4. Helper Functions
-# ---------------------------------------------------------------------------
+from jobscanner.classifier import make_classifier
+from jobscanner.http import make_session
+from jobscanner.notifier import TelegramNotifier, format_match
+from jobscanner.prefilter import AI_TITLE_RE, PreFilter
+from jobscanner.sources import SOURCES, enrich
+from jobscanner.state import SeenState
 
 
-def load_seen_posts():
-  if os.path.exists(SEEN_POSTS_FILE):
+def parse_args():
+  p = argparse.ArgumentParser(description="Scan job sources and send matches to Telegram.")
+  p.add_argument("--config", default="config.yaml")
+  p.add_argument("--dry-run", action="store_true", help="print instead of sending; don't save state")
+  p.add_argument("--no-llm", action="store_true", help="use keyword rules instead of Claude")
+  p.add_argument("--sources", help="comma separated subset, e.g. linkedin_jobs,linkedin_posts")
+  p.add_argument("--show-rejected", action="store_true", help="also print why leads were rejected")
+  p.add_argument("--ignore-schedule", action="store_true",
+                 help="run every enabled source now, even ones limited by run_at_utc_hours")
+  return p.parse_args()
+
+
+def collect(cfg, session, only, ignore_schedule=False):
+  leads = {}
+  hour = datetime.now(timezone.utc).hour
+  for name, fetch in SOURCES.items():
+    src_cfg = cfg["sources"].get(name) or {}
+    if not src_cfg.get("enabled") or (only and name not in only):
+      continue
+    hours = src_cfg.get("run_at_utc_hours")
+    if hours and hour not in hours and not (ignore_schedule or only):
+      print(f"[{name}] skipped (scheduled for UTC hours {hours})")
+      continue
     try:
-      with open(SEEN_POSTS_FILE, "r", encoding="utf-8") as f:
-        return set(json.load(f))
+      found = fetch(src_cfg, session)
     except Exception as e:
-      print(f"Warning: Could not read {SEEN_POSTS_FILE}: {e}")
-      return set()
-  return set()
+      print(f"[{name}] failed: {e}")
+      continue
+    new = sum(1 for l in found if l.key not in leads)
+    for lead in found:
+      leads.setdefault(lead.key, lead)
+    print(f"[{name}] {len(found)} leads ({new} new in this run)")
+  return list(leads.values())
 
 
-def save_seen_posts(seen_posts):
-  with open(SEEN_POSTS_FILE, "w", encoding="utf-8") as f:
-    json.dump(list(seen_posts), f, ensure_ascii=False, indent=2)
+def main():
+  load_dotenv()
+  args = parse_args()
+  with open(args.config, encoding="utf-8") as f:
+    cfg = yaml.safe_load(f)
+  only = set(args.sources.split(",")) if args.sources else None
+  matching = cfg.get("matching", {})
+  tg_cfg = cfg.get("telegram", {})
 
+  session = make_session()
+  state = SeenState()
+  notifier = TelegramNotifier(session, dry_run=args.dry_run)
 
-def send_telegram_message(text):
-  if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
-    print("Error: Missing Telegram credentials.")
-    return
+  # 1. Collect from all sources, skip what we've already handled in earlier runs.
+  leads = [
+      l for l in collect(cfg, session, only, args.ignore_schedule) if l.key not in state
+  ]
+  print(f"\n{len(leads)} unseen leads")
 
-  url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-  payload = {
-      "chat_id": TELEGRAM_CHAT_ID,
-      "text": text,
-      "parse_mode": "Markdown",
-      "disable_web_page_preview": False,
-  }
-  try:
-    response = requests.post(url, json=payload, timeout=10)
-    if not response.ok:
-      print(f"Telegram API Error: {response.text}")
-  except Exception as e:
-    print(f"Failed to send Telegram message: {e}")
+  # 2. Cheap rule-based pre-filter.
+  prefilter = PreFilter(matching)
+  candidates = []
+  for lead in leads:
+    reason = prefilter.reason_to_drop(lead)
+    if reason:
+      state.mark(lead.key, "filtered")
+      if args.show_rejected:
+        print(f"  - drop ({reason}): {lead.title[:80]}")
+    else:
+      candidates.append(lead)
+  # AI-looking leads go first, so the per-run cap never delays them.
+  if "ai_engineer" in (cfg.get("profile", {}).get("top_priority_roles") or []):
+    candidates.sort(key=lambda l: not AI_TITLE_RE.search(f"{l.title} {l.text[:300]}"))
+  cap = int(matching.get("max_llm_items_per_run", 60))
+  if len(candidates) > cap:
+    print(f"{len(candidates)} candidates; reviewing {cap} now, the rest next run")
+    candidates = candidates[:cap]
+  print(f"{len(candidates)} candidates after pre-filter")
 
+  # 3. Fetch full text, run the free "years / seniority" check, then let the classifier judge.
+  reviewed = []
+  for lead in candidates:
+    enrich(lead, session)
+    reason = prefilter.reason_to_drop_after_enrich(lead)
+    if reason:
+      state.mark(lead.key, "filtered")
+      if args.show_rejected:
+        print(f"  - drop ({reason}): {lead.title[:80]}")
+    else:
+      reviewed.append(lead)
+  print(f"{len(reviewed)} sent to the classifier")
+  candidates = reviewed
+  classifier = make_classifier(cfg.get("profile", {}), matching, use_llm=not args.no_llm)
+  verdicts = classifier.classify(candidates)
 
-def is_relevant(title, snippet):
-  text = f"{title} {snippet}".lower()
+  matches = []
+  for lead in candidates:
+    verdict = verdicts.get(lead.key)
+    if verdict is None:
+      continue  # not classified (API hiccup) -> stays unseen, retried next run
+    if verdict.is_match:
+      matches.append((lead, verdict))
+    else:
+      state.mark(lead.key, "rejected")
+      if args.show_rejected:
+        print(f"  - reject ({verdict.score}) {lead.title[:70]} | {verdict.reason}")
+  # Top-priority roles (AI Engineer) first, then by score.
+  matches.sort(key=lambda m: (m[1].priority, m[1].score), reverse=True)
+  top_count = sum(1 for _, v in matches if v.priority)
+  print(f"{len(matches)} matches ({top_count} top priority)")
 
-  # 1. Reject articles, job seekers, and advice posts
-  if any(bad in text for bad in EXCLUDE_WORDS):
-    return False
+  # 4. Send to Telegram.
+  limit = int(tg_cfg.get("max_messages_per_run", 25))
+  if matches and tg_cfg.get("send_run_summary", True):
+    extra = f" (showing top {limit})" if len(matches) > limit else ""
+    notifier.send(
+        f"🔎 <b>{len(matches)} new job match(es)</b>{extra}"
+        + (f" · 🔥 {top_count} top priority" if top_count else "")
+        + " · "
+        f"{datetime.now():%d/%m %H:%M} · reviewed {len(candidates)} of {len(leads)} new leads"
+    )
+  for lead, verdict in matches[:limit]:
+    if notifier.send(format_match(lead, verdict)):
+      state.mark(lead.key, "sent")
+  # matches beyond the limit stay unseen and are sent next run
 
-  # 2. Must explicitly mention "Junior"
-  if not any(j in text for j in ["junior", "ג'וניור", "גוניור"]):
-    return False
-
-  # 3. Must contain clear employer hiring intent
-  if not any(hiring in text for hiring in HIRING_INDICATORS):
-    return False
-
-  # 4. Must match target software / AI developer roles
-  if not any(role in text for role in TARGET_ROLES):
-    return False
-
-  return True
-
-
-def fetch_google_results(query):
-  if not SERPER_API_KEY:
-    print("Error: Missing SERPER_API_KEY environment variable.")
-    return []
-
-  url = "https://google.serper.dev/search"
-  payload = json.dumps(
-      {"q": query, "gl": "il", "hl": "en", "num": 10, "tbs": "qdr:w"}
-  )
-  headers = {"X-API-KEY": SERPER_API_KEY, "Content-Type": "application/json"}
-
-  try:
-    response = requests.post(url, headers=headers, data=payload, timeout=10)
-    return response.json().get("organic", [])
-  except Exception as e:
-    print(f"Error fetching search results for query '{query}': {e}")
-    return []
-
-
-# ---------------------------------------------------------------------------
-# 5. Main Execution Loop
-# ---------------------------------------------------------------------------
-
-
-def run_scanner():
-  seen_posts = load_seen_posts()
-  new_count = 0
-
-  for query in SEARCH_QUERIES:
-    results = fetch_google_results(query)
-    for item in results:
-      link = item.get("link", "")
-      title = item.get("title", "")
-      snippet = item.get("snippet", "")
-
-      if link in seen_posts:
-        continue
-
-      if is_relevant(title, snippet):
-        seen_posts.add(link)
-        new_count += 1
-
-        message = (
-            f"🚀 *New Junior Job Post Found!*\n\n"
-            f"📌 *Title:* {title}\n"
-            f"📝 *Snippet:* {snippet}\n\n"
-            f"🔗 [Click here to view LinkedIn Post]({link})"
-        )
-        send_telegram_message(message)
-
-  save_seen_posts(seen_posts)
-  print(f"Scan completed. Found {new_count} new relevant post(s).")
+  if args.dry_run:
+    print("\n[dry run] state not saved.")
+  else:
+    state.save()
+  print("Done.")
 
 
 if __name__ == "__main__":
-  run_scanner()
+  main()
