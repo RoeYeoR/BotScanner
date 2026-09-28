@@ -7,7 +7,8 @@ Scans several job sources every 2 hours and sends you **only** openings that fit
  Sources                         Pre-filter (free)          AI judge (Claude)            Telegram
  ─────────────────────────       ─────────────────          ─────────────────            ────────
  LinkedIn Jobs (public search) ┐  drop seen leads          reads the FULL post/job      🟢 91/100 · Full Stack · junior
- Drushim / AllJobs / GotFriends│  drop senior/manager/ 
+ Drushim / AllJobs / GotFriends│
+ freehire.me (tech aggregator) │  drop senior/manager/ 
  LinkedIn posts (Google)       ├─ 4+ years (free)       ─▶ is it a real opening?    ─▶  Junior Full Stack Dev — Acme
  Career sites (Google)         │  sales titles, non-IL     right role? junior? Israel?  📍 Tel Aviv · via LinkedIn Jobs
  Company watchlist (APIs)      │  locations, job seekers   score 0-100 + reason         💡 React/Node, 0-2 yrs
@@ -37,6 +38,7 @@ jobscanner/
   sources/serper.py             Google (Serper): LinkedIn posts + Comeet/Greenhouse/Lever/Ashby pages
   sources/company_watchlist.py  Greenhouse / Lever / Ashby public APIs for chosen companies
   sources/israeli_boards.py     Drushim, AllJobs (search pages) + GotFriends (hi-tech categories)
+  sources/freehire.py           freehire.me public API (tech jobs from many career sites)
   sources/telegram_channels.py  public Telegram channels via t.me/s/<name>
   prefilter.py                  free rule-based filtering (whole-word, Hebrew aware)
   classifier.py                 Claude judge (+ keyword fallback when no API key)
@@ -181,7 +183,7 @@ each company's slug). These are official public APIs, so they're the most reliab
 | Item | Usage | Cost |
 |---|---|---|
 | GitHub Actions | 7 runs/day, ~3–4 min each | free (public repo, or within a private repo's 2,000 free min/month) |
-| LinkedIn Jobs, Israeli boards, company APIs, Telegram channels | direct requests | free |
+| LinkedIn Jobs, Israeli boards, freehire, company APIs, Telegram channels | direct requests | free |
 | Serper (Google): LinkedIn posts + career sites | 4 queries at 07:00 and 15:00 + 1 query at 07:00 ≈ 9/day ≈ 270/month | free while signup credits last (2,500 ≈ 9 months); check serper.dev pricing after that |
 | Claude `claude-haiku-4-5` (default) | ~$0.001 per lead reviewed; ~40 new leads/day | **≈ $0.005–0.01 per run, ≈ $1–2/month** |
 | Claude `claude-opus-5` (optional, `CLAUDE_MODEL`) | ~$0.006 per lead | ≈ $0.03–0.05 per run, ≈ $6–10/month |

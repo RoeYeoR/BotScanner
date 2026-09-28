@@ -115,6 +115,21 @@ sources:
     # From gotfriends.co.il/jobslobby/software/<category>/
     gotfriends_categories: [ai-engineer, graduate-with-high-honors, full-stack-developer, backend-developer, python-developer]
 
+  # freehire.me: free tech-jobs aggregator (public JSON API, no key). Pulls from many
+  # company career sites (Comeet, Greenhouse, ...) and tags seniority/category.
+  # Each query's keys are freehire API params; a list = OR (e.g. several categories).
+  freehire:
+    enabled: true
+    country: il
+    posted_within_days: 3
+    queries:
+      - { seniority: junior }
+      - { q: junior }
+      - { q: "ג'וניור" }
+      - { q: "entry level" }
+      - { q: graduate }
+      - { category: ml_ai }        # all recent AI/ML roles (AI Engineer is top priority)
+
   # LinkedIn *posts* (recruiters / team leads writing "we're hiring") via Google (Serper).
   # Each query = 1 Serper credit per run.
   linkedin_posts:

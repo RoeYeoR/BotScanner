@@ -1,9 +1,11 @@
-from . import company_watchlist, israeli_boards, linkedin_jobs, serper, telegram_channels
+from . import (company_watchlist, freehire, israeli_boards, linkedin_jobs, serper,
+               telegram_channels)
 
 # config key -> fetch(cfg, session) -> list[Lead]
 SOURCES = {
     "linkedin_jobs": linkedin_jobs.fetch,
     "israeli_boards": israeli_boards.fetch,
+    "freehire": freehire.fetch,
     "company_watchlist": company_watchlist.fetch,
     "telegram_channels": telegram_channels.fetch,
     "linkedin_posts": serper.fetch_posts,

@@ -68,9 +68,7 @@ def main():
   notifier = TelegramNotifier(session, dry_run=args.dry_run)
 
   # 1. Collect from all sources, skip what we've already handled in earlier runs.
-  leads = [
-      l for l in collect(cfg, session, only, args.ignore_schedule) if l.key not in state
-  ]
+  leads = state.dedupe(collect(cfg, session, only, args.ignore_schedule))
   print(f"\n{len(leads)} unseen leads")
 
   # 2. Cheap rule-based pre-filter.
@@ -79,7 +77,7 @@ def main():
   for lead in leads:
     reason = prefilter.reason_to_drop(lead)
     if reason:
-      state.mark(lead.key, "filtered")
+      state.mark_lead(lead, "filtered")
       if args.show_rejected:
         print(f"  - drop ({reason}): {lead.title[:80]}")
     else:
@@ -99,7 +97,7 @@ def main():
     enrich(lead, session)
     reason = prefilter.reason_to_drop_after_enrich(lead)
     if reason:
-      state.mark(lead.key, "filtered")
+      state.mark_lead(lead, "filtered")
       if args.show_rejected:
         print(f"  - drop ({reason}): {lead.title[:80]}")
     else:
@@ -117,7 +115,7 @@ def main():
     if verdict.is_match:
       matches.append((lead, verdict))
     else:
-      state.mark(lead.key, "rejected")
+      state.mark_lead(lead, "rejected")
       if args.show_rejected:
         print(f"  - reject ({verdict.score}) {lead.title[:70]} | {verdict.reason}")
   # Top-priority roles (AI Engineer) first, then by score.
@@ -137,7 +135,7 @@ def main():
     )
   for lead, verdict in matches[:limit]:
     if notifier.send(format_match(lead, verdict)):
-      state.mark(lead.key, "sent")
+      state.mark_lead(lead, "sent")
   # matches beyond the limit stay unseen and are sent next run
 
   if args.dry_run:

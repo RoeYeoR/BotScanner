@@ -224,6 +224,36 @@ def test_parse_israeli_boards():
   assert g.key == "gotfriends:155036" and g.location == 'ת"א והמרכז' and g.enriched
 
 
+def test_freehire_job_to_lead():
+  from jobscanner.sources import freehire
+
+  lead = freehire.to_lead({
+      "public_slug": "junior-ai-mayven-3ouv4qyf", "title": "Junior AI & Data Systems Developer",
+      "company": "Mayven", "location": "Tel Aviv-Yafo", "posted_at": "2026-09-27T00:00:00Z",
+      "url": "https://www.comeet.com/jobs/mayven/0B.002/x", "description": "Build LLM pipelines",
+      "enrichment": {"seniority": "junior", "category": "ml_ai"},
+  })
+  assert lead.key == "freehire:junior-ai-mayven-3ouv4qyf" and lead.enriched
+  assert lead.posted == "2026-09-27" and lead.url.startswith("https://www.comeet.com")
+  assert "seniority: junior" in lead.text and "Build LLM pipelines" in lead.text
+
+
+def test_same_job_from_two_sources_is_sent_once(tmp_path):
+  from jobscanner.state import SeenState
+
+  li = Lead(key="li-job:1", source="LinkedIn Jobs", kind="job", url="u",
+            title="Junior Full Stack Developer", company="Glassix Ltd")
+  fh = Lead(key="freehire:x", source="freehire", kind="job", url="u2",
+            title="Junior Full-Stack Developer", company="Glassix")
+  other = Lead(key="freehire:y", source="freehire", kind="job", url="u3",
+               title="Junior Full Stack Developer", company="Wix")
+  state = SeenState(str(tmp_path / "seen.json"))
+  assert [l.key for l in state.dedupe([li, fh, other])] == ["li-job:1", "freehire:y"]
+
+  state.mark_lead(li, "sent")  # next run: the freehire copy is recognised as already sent
+  assert [l.key for l in state.dedupe([fh])] == []
+
+
 def test_jobposting_jsonld():
   from jobscanner.http import jobposting_text
 
