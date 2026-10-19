@@ -136,11 +136,15 @@ sources:
     enabled: true
     time_range: qdr:w          # qdr:d = past day, qdr:w = past week
     run_at_utc_hours: [4, 12]  # Serper costs credits: search twice a day (07:00 + 15:00 Israel)
+    # Kept deliberately broad: the pre-filter + Claude drop non-Israel, senior and opinion posts.
+    # Google indexes far more Hebrew posts than English ones, so two queries are Hebrew-only.
     queries:
-      - site:linkedin.com/posts ("hiring" OR "join our team") ("junior full stack" OR "junior fullstack" OR "junior full-stack") (Israel OR "Tel Aviv" OR Herzliya OR Haifa OR Jerusalem)
-      - site:linkedin.com/posts ("hiring" OR "join our team") ("junior software engineer" OR "junior software developer" OR "junior backend" OR "junior developer") (Israel OR "Tel Aviv" OR Herzliya OR Haifa OR Jerusalem)
-      - site:linkedin.com/posts ("hiring" OR "join our team") ("junior AI engineer" OR "junior ML engineer" OR "AI engineer" OR "LLM engineer") (junior OR "entry level" OR graduate) (Israel OR "Tel Aviv")
-      - site:linkedin.com/posts ("מגייסים" OR "דרוש" OR "דרושה" OR "מחפשים") ("ג'וניור" OR "junior" OR "ללא ניסיון" OR "בוגרי") ("full stack" OR "פולסטאק" OR "מפתח" OR "מפתחת" OR "AI")
+      - site:linkedin.com/posts (hiring OR "we're looking" OR "join our team" OR "open position") (junior OR "entry level" OR "new grad" OR graduates) (developer OR engineer OR "full stack" OR backend) Israel
+      - site:linkedin.com/posts (hiring OR "looking for" OR "join") (junior OR "entry level" OR graduate) (developer OR engineer OR "full stack") ("Tel Aviv" OR Herzliya OR Haifa OR Jerusalem OR "Petah Tikva" OR "Ramat Gan")
+      - site:linkedin.com/posts (hiring OR "looking for") ("AI engineer" OR "AI developer" OR "LLM" OR "GenAI" OR "ML engineer") (junior OR "entry level" OR graduate OR "0-2 years") (Israel OR "Tel Aviv")
+      - site:linkedin.com/posts "#hiring" (junior OR "#junior" OR "entry level") (developer OR engineer OR fullstack) (Israel OR "#israel" OR "Tel Aviv")
+      - site:linkedin.com/posts ("מגייסים" OR "מחפשים" OR "דרוש" OR "דרושה" OR "מגייסת") ("ג'וניור" OR "ג׳וניור" OR "junior" OR "ללא ניסיון" OR "בוגרי" OR "בוגרות")
+      - site:linkedin.com/posts ("מפתח" OR "מפתחת" OR "פולסטאק" OR "full stack" OR "backend" OR "תוכנה") ("ג'וניור" OR "junior" OR "ללא ניסיון" OR "משרה ראשונה" OR "בוגרי")
 
   # Company career pages hosted on Comeet / Greenhouse / Lever / Ashby, found via Google (Serper).
   ats_search:
