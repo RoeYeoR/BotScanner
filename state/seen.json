@@ -660,6 +660,10 @@
 "s": "rejected",
 "t": "2026-10-18"
 },
+"alljobs:8862373": {
+"s": "rejected",
+"t": "2026-10-21"
+},
 "alljobs:8863025": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -991,6 +995,10 @@
 "drushim:38537380": {
 "s": "rejected",
 "t": "2026-09-27"
+},
+"drushim:38538330": {
+"s": "rejected",
+"t": "2026-10-21"
 },
 "drushim:38541845": {
 "s": "filtered",
@@ -1356,6 +1364,10 @@
 "s": "rejected",
 "t": "2026-10-11"
 },
+"freehire:deep-learning-engineer-ai21-labs-m2hwzdj4": {
+"s": "rejected",
+"t": "2026-10-21"
+},
 "freehire:deep-learning-research-engineer-rail-vision-ktswz3n5": {
 "s": "rejected",
 "t": "2026-10-18"
@@ -1488,6 +1500,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"freehire:junior-customer-success-manager-commit-gd5ly4dc": {
+"s": "filtered",
+"t": "2026-10-21"
+},
 "freehire:junior-data-analyst-drs-rada-technologies-vum7o7lq": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -1588,6 +1604,10 @@
 "s": "sent",
 "t": "2026-10-19"
 },
+"freehire:junior-software-engineer-guardz-laijkl4x": {
+"s": "sent",
+"t": "2026-10-21"
+},
 "freehire:junior-system-infrastructure-engineer-final-lkpy7lnh": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -1603,6 +1623,10 @@
 "freehire:level-1-union-diesel-mechanic-freewayfordtrucksales-o6x4nv3n": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"freehire:machine-learning-computer-vision-algorithm-engineer-samsung-electronics-zipksw2l": {
+"s": "rejected",
+"t": "2026-10-21"
 },
 "freehire:machine-learning-developer-kela-technologies-uqtd45tn": {
 "s": "rejected",
@@ -1651,6 +1675,14 @@
 "freehire:project-engineer-foundations-michels-construction-inc-michels-corporation-6tex7fvv": {
 "s": "filtered",
 "t": "2026-10-11"
+},
+"freehire:pt-facility-maintenance-worker-village-of-antioch-k632xoo6": {
+"s": "filtered",
+"t": "2026-10-21"
+},
+"freehire:pw-maintenance-worker-i-village-of-antioch-2i5c3vsl": {
+"s": "filtered",
+"t": "2026-10-21"
 },
 "freehire:quality-engineer-lumus-5z43u7sd": {
 "s": "rejected",
@@ -3132,6 +3164,14 @@
 "s": "filtered",
 "t": "2026-10-20"
 },
+"gh:jfrog:8302944": {
+"s": "filtered",
+"t": "2026-10-21"
+},
+"gh:jfrog:8302975": {
+"s": "filtered",
+"t": "2026-10-21"
+},
 "gh:melio:6270088003": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -3779,6 +3819,10 @@
 "gh:payoneer:8255852": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"gh:payoneer:8261036": {
+"s": "filtered",
+"t": "2026-10-21"
 },
 "gh:payoneer:8261053": {
 "s": "filtered",
@@ -6876,6 +6920,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"gotfriends:155294": {
+"s": "filtered",
+"t": "2026-10-21"
+},
 "gotfriends:155298": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -9480,6 +9528,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"li-job:4480966739": {
+"s": "rejected",
+"t": "2026-10-21"
+},
 "li-job:4480967628": {
 "s": "rejected",
 "t": "2026-10-19"
@@ -10476,6 +10528,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:data ai solutions engineer|חברהחסויה": {
+"s": "rejected",
+"t": "2026-10-21"
+},
 "tc:data analysis engineer student position|mobileye": {
 "s": "rejected",
 "t": "2026-10-19"
@@ -10563,6 +10619,10 @@
 "tc:deep learning algorithm intern|imagenai": {
 "s": "rejected",
 "t": "2026-10-11"
+},
+"tc:deep learning engineer|ai21labs": {
+"s": "rejected",
+"t": "2026-10-21"
 },
 "tc:deep learning engineer|imagen": {
 "s": "rejected",
@@ -11312,6 +11372,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"tc:is qa engineer|jfrog": {
+"s": "filtered",
+"t": "2026-10-21"
+},
 "tc:it security engineer|riskified": {
 "s": "filtered",
 "t": "2026-09-29"
@@ -11439,6 +11503,10 @@
 "tc:junior creative social media manager|applift": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:junior customer success manager|commit": {
+"s": "filtered",
+"t": "2026-10-21"
 },
 "tc:junior data analyst|drsrada": {
 "s": "filtered",
@@ -11600,6 +11668,10 @@
 "s": "rejected",
 "t": "2026-10-13"
 },
+"tc:junior software engineer|guardz": {
+"s": "sent",
+"t": "2026-10-21"
+},
 "tc:junior software engineer|taboola": {
 "s": "sent",
 "t": "2026-09-29"
@@ -11679,6 +11751,10 @@
 "tc:lumia security senior software engineer endpoint|team8": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:machine learning computer vision algorithm engineer|samsungelectronics": {
+"s": "rejected",
+"t": "2026-10-21"
 },
 "tc:machine learning computer vision algorithm engineer|samsungsemiconductor": {
 "s": "filtered",
@@ -12120,6 +12196,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:pt facility maintenance worker|villageofantioch": {
+"s": "filtered",
+"t": "2026-10-21"
+},
 "tc:public relations manager|taboola": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -12127,6 +12207,10 @@
 "tc:publisher account manager smb u s canada|taboola": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:pw maintenance worker i|villageofantioch": {
+"s": "filtered",
+"t": "2026-10-21"
 },
 "tc:python data solutions specialist temporary position|mobileye": {
 "s": "rejected",
@@ -12668,6 +12752,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:senior domain ops lead core ai|payoneer": {
+"s": "filtered",
+"t": "2026-10-21"
+},
 "tc:senior dynamics 365 developer|shavitsoftware": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -13116,6 +13204,10 @@
 "s": "filtered",
 "t": "2026-09-30"
 },
+"tc:senior technical product manager devsecops|jfrog": {
+"s": "filtered",
+"t": "2026-10-21"
+},
 "tc:senior technical product manager investor solutions|similarweb": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -13247,6 +13339,10 @@
 "tc:software engineer annapurna labs tel aviv haifa annapurna labs|amazonwebservicesaws": {
 "s": "sent",
 "t": "2026-10-07"
+},
+"tc:software engineer annapurna labs tel aviv haifa annapurna labs|annapurnalabs": {
+"s": "rejected",
+"t": "2026-10-21"
 },
 "tc:software engineer c c|allphainnovation": {
 "s": "filtered",
