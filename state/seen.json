@@ -1320,6 +1320,10 @@
 "s": "rejected",
 "t": "2026-10-22"
 },
+"drushim:38838644": {
+"s": "rejected",
+"t": "2026-10-22"
+},
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -2855,6 +2859,14 @@
 "gh:catonetworks:5003659101": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"gh:catonetworks:5008066101": {
+"s": "filtered",
+"t": "2026-10-22"
+},
+"gh:catonetworks:5013855101": {
+"s": "filtered",
+"t": "2026-10-22"
 },
 "gh:forter:6347082002": {
 "s": "filtered",
@@ -4597,6 +4609,10 @@
 "t": "2026-10-22"
 },
 "gh:similarweb:8312341": {
+"s": "filtered",
+"t": "2026-10-22"
+},
+"gh:similarweb:8313354": {
 "s": "filtered",
 "t": "2026-10-22"
 },
@@ -6772,6 +6788,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"gh:wizinc:4722333006": {
+"s": "filtered",
+"t": "2026-10-22"
+},
 "gh:wizinc:4722439006": {
 "s": "rejected",
 "t": "2026-10-18"
@@ -6787,6 +6807,10 @@
 "gh:wizinc:4723042006": {
 "s": "filtered",
 "t": "2026-10-21"
+},
+"gh:wizinc:4723471006": {
+"s": "filtered",
+"t": "2026-10-22"
 },
 "gh:yotpo:6879751": {
 "s": "filtered",
@@ -10168,6 +10192,10 @@
 "s": "filtered",
 "t": "2026-10-22"
 },
+"li-job:4481373378": {
+"s": "sent",
+"t": "2026-10-22"
+},
 "li-job:4481521914": {
 "s": "filtered",
 "t": "2026-10-20"
@@ -10325,6 +10353,10 @@
 "t": "2026-10-22"
 },
 "li-job:4482461510": {
+"s": "rejected",
+"t": "2026-10-22"
+},
+"li-job:4482466881": {
 "s": "rejected",
 "t": "2026-10-22"
 },
@@ -11172,6 +11204,10 @@
 "s": "filtered",
 "t": "2026-10-20"
 },
+"tc:channel account manager canada|catonetworks": {
+"s": "filtered",
+"t": "2026-10-22"
+},
 "tc:channel account manager|catonetworks": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -11319,6 +11355,14 @@
 "tc:customer relations associate|payoneer": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:customer success manager belgium|catonetworks": {
+"s": "filtered",
+"t": "2026-10-22"
+},
+"tc:customer success manager inside sales|similarweb": {
+"s": "filtered",
+"t": "2026-10-22"
 },
 "tc:customer success manager senior customer success manager|payoneer": {
 "s": "filtered",
@@ -12212,6 +12256,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"tc:gtm enablement program manager ai content infrastructure|wiz": {
+"s": "filtered",
+"t": "2026-10-22"
+},
 "tc:gtm engineer|transmitsecurity": {
 "s": "rejected",
 "t": "2026-09-29"
@@ -12223,6 +12271,10 @@
 "tc:head of casino product israel|enione": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:head of customer operations|wiz": {
+"s": "filtered",
+"t": "2026-10-22"
 },
 "tc:head of data|annonymous": {
 "s": "filtered",
@@ -12375,6 +12427,10 @@
 "tc:janitorial maintenance|pilotcompany": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:java developer 37875|מרטנסmertensמקבוצתמלםתים": {
+"s": "rejected",
+"t": "2026-10-22"
 },
 "tc:java developer production support integration|tataconsultancyservices": {
 "s": "filtered",
@@ -12547,6 +12603,10 @@
 "tc:junior full stack developer ai oriented|לוגיקהit": {
 "s": "sent",
 "t": "2026-10-11"
+},
+"tc:junior full stack developer|artlist": {
+"s": "sent",
+"t": "2026-10-22"
 },
 "tc:junior full stack developer|דיאלוג": {
 "s": "sent",
