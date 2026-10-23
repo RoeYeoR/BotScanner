@@ -1328,6 +1328,10 @@
 "s": "rejected",
 "t": "2026-10-22"
 },
+"drushim:38840943": {
+"s": "rejected",
+"t": "2026-10-23"
+},
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -5124,6 +5128,10 @@
 "s": "filtered",
 "t": "2026-10-22"
 },
+"gh:taboola:8305421": {
+"s": "filtered",
+"t": "2026-10-23"
+},
 "gh:torq:5796560004": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -6179,6 +6187,10 @@
 "gh:via:8903750002": {
 "s": "filtered",
 "t": "2026-10-20"
+},
+"gh:via:8911214002": {
+"s": "filtered",
+"t": "2026-10-23"
 },
 "gh:wizinc:4004237006": {
 "s": "filtered",
@@ -13683,6 +13695,10 @@
 "tc:retail part time store associate|theodp": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:revenue operations director|taboola": {
+"s": "filtered",
+"t": "2026-10-23"
 },
 "tc:rfp solutions manager|payoneer": {
 "s": "filtered",
