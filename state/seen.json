@@ -1128,6 +1128,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"drushim:38626680": {
+"s": "filtered",
+"t": "2026-10-24"
+},
 "drushim:38635515": {
 "s": "sent",
 "t": "2026-10-07"
@@ -7952,6 +7956,10 @@
 "s": "filtered",
 "t": "2026-09-29"
 },
+"li-job:4457052201": {
+"s": "rejected",
+"t": "2026-10-24"
+},
 "li-job:4457493270": {
 "s": "rejected",
 "t": "2026-10-07"
@@ -12695,6 +12703,10 @@
 "tc:integration specialist|solitics": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:intermediate software engineer security factory vulnerability management|gitlab": {
+"s": "rejected",
+"t": "2026-10-24"
 },
 "tc:internal audit senior manager|payoneer": {
 "s": "filtered",
