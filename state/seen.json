@@ -4280,6 +4280,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"gh:riskified:8886667002": {
+"s": "filtered",
+"t": "2026-10-24"
+},
 "gh:riskified:8888283002": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -6188,6 +6192,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"gh:via:8895610002": {
+"s": "filtered",
+"t": "2026-10-24"
+},
 "gh:via:8895818002": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -7416,6 +7424,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"li-job:4369678841": {
+"s": "sent",
+"t": "2026-10-24"
+},
 "li-job:4370523530": {
 "s": "filtered",
 "t": "2026-10-21"
@@ -7764,6 +7776,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"li-job:4446575028": {
+"s": "rejected",
+"t": "2026-10-24"
+},
 "li-job:4447018670": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -7915,6 +7931,10 @@
 "li-job:4455916068": {
 "s": "filtered",
 "t": "2026-10-22"
+},
+"li-job:4455917317": {
+"s": "rejected",
+"t": "2026-10-24"
 },
 "li-job:4456491386": {
 "s": "filtered",
@@ -10408,6 +10428,10 @@
 "s": "filtered",
 "t": "2026-10-20"
 },
+"li-job:4481635320": {
+"s": "rejected",
+"t": "2026-10-24"
+},
 "li-job:4481731492": {
 "s": "sent",
 "t": "2026-10-20"
@@ -10784,6 +10808,10 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"tc:ai data analyst|aidoc": {
+"s": "rejected",
+"t": "2026-10-24"
+},
 "tc:ai data scientist|animabiotech": {
 "s": "rejected",
 "t": "2026-10-20"
@@ -11151,6 +11179,10 @@
 "tc:applied sciences intern|microsoft": {
 "s": "filtered",
 "t": "2026-10-21"
+},
+"tc:applied scientist agentic ai aws agentic ai|amazonwebservicesaws": {
+"s": "rejected",
+"t": "2026-10-24"
 },
 "tc:applied scientist personalization personalization|amazonscience": {
 "s": "filtered",
@@ -12303,6 +12335,10 @@
 "tc:full stack engineer|checkpointsoftware": {
 "s": "filtered",
 "t": "2026-10-20"
+},
+"tc:full stack engineer|comet": {
+"s": "sent",
+"t": "2026-10-24"
 },
 "tc:full stack engineer|connecteam": {
 "s": "filtered",
@@ -14876,6 +14912,10 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"tc:software automation specialist|nvidia": {
+"s": "rejected",
+"t": "2026-10-24"
+},
 "tc:software automation student annapurna labs|amazonwebservicesaws": {
 "s": "rejected",
 "t": "2026-10-19"
@@ -15323,6 +15363,10 @@
 "tc:strategic account manager big 4 consultancies|similarweb": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"tc:strategic business development representative|riskified": {
+"s": "filtered",
+"t": "2026-10-24"
 },
 "tc:strategic technical success manager|jfrog": {
 "s": "filtered",
