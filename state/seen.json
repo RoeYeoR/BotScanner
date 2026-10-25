@@ -1384,6 +1384,10 @@
 "s": "sent",
 "t": "2026-10-25"
 },
+"drushim:38860893": {
+"s": "rejected",
+"t": "2026-10-25"
+},
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -10748,12 +10752,20 @@
 "s": "rejected",
 "t": "2026-10-25"
 },
+"li-job:4481076770": {
+"s": "rejected",
+"t": "2026-10-25"
+},
 "li-job:4481077583": {
 "s": "filtered",
 "t": "2026-10-25"
 },
 "li-job:4481078563": {
 "s": "filtered",
+"t": "2026-10-25"
+},
+"li-job:4481080672": {
+"s": "rejected",
 "t": "2026-10-25"
 },
 "li-job:4481081616": {
@@ -10823,6 +10835,10 @@
 "li-job:4481373378": {
 "s": "sent",
 "t": "2026-10-22"
+},
+"li-job:4481402445": {
+"s": "sent",
+"t": "2026-10-25"
 },
 "li-job:4481521914": {
 "s": "filtered",
@@ -11040,6 +11056,18 @@
 "s": "sent",
 "t": "2026-10-23"
 },
+"li-job:4482683435": {
+"s": "rejected",
+"t": "2026-10-25"
+},
+"li-job:4482683452": {
+"s": "sent",
+"t": "2026-10-25"
+},
+"li-job:4482685708": {
+"s": "sent",
+"t": "2026-10-25"
+},
 "li-job:4482688262": {
 "s": "filtered",
 "t": "2026-10-25"
@@ -11106,6 +11134,14 @@
 },
 "li-job:4483383031": {
 "s": "filtered",
+"t": "2026-10-25"
+},
+"li-job:4483384730": {
+"s": "filtered",
+"t": "2026-10-25"
+},
+"li-job:4483393219": {
+"s": "rejected",
 "t": "2026-10-25"
 },
 "li-post:7507791510407426048": {
@@ -11716,6 +11752,10 @@
 "s": "sent",
 "t": "2026-10-11"
 },
+"tc:applied ai engineer|windward": {
+"s": "filtered",
+"t": "2026-10-25"
+},
 "tc:applied ai researcher|airislabs": {
 "s": "filtered",
 "t": "2026-10-22"
@@ -11932,6 +11972,10 @@
 "s": "rejected",
 "t": "2026-10-19"
 },
+"tc:backend node js developer|abra": {
+"s": "rejected",
+"t": "2026-10-25"
+},
 "tc:backend software developer|checkpointsoftware": {
 "s": "rejected",
 "t": "2026-09-30"
@@ -11971,6 +12015,10 @@
 "tc:bridge structural engineer|baxterwoodman": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:business ai solutions engineer|rise": {
+"s": "sent",
+"t": "2026-10-25"
 },
 "tc:business application specialist position no 1523|ibiinvestmenthouse": {
 "s": "filtered",
@@ -12359,6 +12407,10 @@
 "tc:deal desk analyst|catonetworks": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:deep learning algorithm developer|mobileye": {
+"s": "sent",
+"t": "2026-10-25"
 },
 "tc:deep learning algorithm engineer rem semantics|mobileye": {
 "s": "rejected",
@@ -12896,6 +12948,10 @@
 "s": "filtered",
 "t": "2026-09-29"
 },
+"tc:full stack developer|coapp": {
+"s": "rejected",
+"t": "2026-10-25"
+},
 "tc:full stack developer|comblack": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -12963,6 +13019,10 @@
 "tc:full stack engineer|gotfriends": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"tc:full stack engineer|hazol": {
+"s": "sent",
+"t": "2026-10-25"
 },
 "tc:full stack engineer|hio": {
 "s": "filtered",
@@ -13455,6 +13515,10 @@
 "tc:junior algorithm r d engineer תל אביב|חברהחסויה": {
 "s": "rejected",
 "t": "2026-09-29"
+},
+"tc:junior ate software engineer|drsrada": {
+"s": "rejected",
+"t": "2026-10-25"
 },
 "tc:junior automation and frontend developer maternity leave replacement 6 months|earnix": {
 "s": "rejected",
@@ -16491,6 +16555,10 @@
 "tc:ui ux designer|moonactive": {
 "s": "filtered",
 "t": "2026-10-22"
+},
+"tc:unity developer|in3dtech": {
+"s": "rejected",
+"t": "2026-10-25"
 },
 "tc:v2x customer engineer netanya|qualcomm": {
 "s": "rejected",
