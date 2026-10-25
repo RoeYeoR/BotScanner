@@ -632,6 +632,14 @@
 "s": "rejected",
 "t": "2026-10-18"
 },
+"alljobs:8856735": {
+"s": "filtered",
+"t": "2026-10-25"
+},
+"alljobs:8857057": {
+"s": "filtered",
+"t": "2026-10-25"
+},
 "alljobs:8857208": {
 "s": "rejected",
 "t": "2026-10-18"
@@ -1350,6 +1358,10 @@
 },
 "drushim:38846206": {
 "s": "rejected",
+"t": "2026-10-25"
+},
+"drushim:38850975": {
+"s": "filtered",
 "t": "2026-10-25"
 },
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
@@ -3412,6 +3424,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"gh:jfrog:8305312": {
+"s": "filtered",
+"t": "2026-10-25"
+},
 "gh:melio:6270088003": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -4711,6 +4727,10 @@
 "gh:similarweb:8312341": {
 "s": "filtered",
 "t": "2026-10-22"
+},
+"gh:similarweb:8312429": {
+"s": "filtered",
+"t": "2026-10-25"
 },
 "gh:similarweb:8313354": {
 "s": "filtered",
@@ -9472,6 +9492,10 @@
 "s": "filtered",
 "t": "2026-10-25"
 },
+"li-job:4474154252": {
+"s": "filtered",
+"t": "2026-10-25"
+},
 "li-job:4474266739": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -10660,6 +10684,14 @@
 "s": "rejected",
 "t": "2026-10-25"
 },
+"li-job:4481077583": {
+"s": "filtered",
+"t": "2026-10-25"
+},
+"li-job:4481078563": {
+"s": "filtered",
+"t": "2026-10-25"
+},
 "li-job:4481133663": {
 "s": "rejected",
 "t": "2026-10-21"
@@ -10940,6 +10972,10 @@
 "s": "sent",
 "t": "2026-10-23"
 },
+"li-job:4482688262": {
+"s": "filtered",
+"t": "2026-10-25"
+},
 "li-job:4482703604": {
 "s": "sent",
 "t": "2026-10-23"
@@ -10988,7 +11024,19 @@
 "s": "filtered",
 "t": "2026-10-25"
 },
+"li-job:4483360984": {
+"s": "filtered",
+"t": "2026-10-25"
+},
+"li-job:4483360990": {
+"s": "filtered",
+"t": "2026-10-25"
+},
 "li-job:4483363813": {
+"s": "filtered",
+"t": "2026-10-25"
+},
+"li-job:4483383031": {
 "s": "filtered",
 "t": "2026-10-25"
 },
@@ -11476,6 +11524,10 @@
 "s": "filtered",
 "t": "2026-10-20"
 },
+"tc:ai transformation architect|gotfriends": {
+"s": "filtered",
+"t": "2026-10-25"
+},
 "tc:ai transformation engineer|attrdcenter": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -11951,6 +12003,10 @@
 "tc:chip validation software engineer|annapurnalabs": {
 "s": "filtered",
 "t": "2026-10-23"
+},
+"tc:ciso information security cybersecurity manager 5521|ingima": {
+"s": "filtered",
+"t": "2026-10-25"
 },
 "tc:civil laborer|finishexcavating": {
 "s": "filtered",
@@ -13756,6 +13812,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:marketing project specialist|geshemholdings": {
+"s": "filtered",
+"t": "2026-10-25"
+},
 "tc:mid enterprise account executive brazil|wiz": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -13959,6 +14019,10 @@
 "tc:platform enablement ai engineer|payoneer": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"tc:predictive analytics developer|shavitsoftware": {
+"s": "filtered",
+"t": "2026-10-25"
 },
 "tc:principal agentic ai engineer|merckhealthcare": {
 "s": "filtered",
@@ -14255,6 +14319,10 @@
 "tc:qa engineer manual automation testing|walkme": {
 "s": "rejected",
 "t": "2026-09-28"
+},
+"tc:qa engineer web mobile 5516|ingima": {
+"s": "filtered",
+"t": "2026-10-25"
 },
 "tc:qa engineer|פיקארוגיוסוהשמהלהייטק": {
 "s": "rejected",
@@ -14688,6 +14756,10 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"tc:senior applied scientist agentic ai nlp|dream": {
+"s": "filtered",
+"t": "2026-10-25"
+},
 "tc:senior back end developer|speria": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -14787,6 +14859,10 @@
 "tc:senior backend software engineer 2943|appsflyer": {
 "s": "filtered",
 "t": "2026-10-20"
+},
+"tc:senior bi engineer|similarweb": {
+"s": "filtered",
+"t": "2026-10-25"
 },
 "tc:senior business development manager|payoneer": {
 "s": "filtered",
@@ -15095,6 +15171,10 @@
 "tc:senior generative ai engineer 2920|bankleumiבנקלאומי": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:senior graphic motion designer|jfrog": {
+"s": "filtered",
+"t": "2026-10-25"
 },
 "tc:senior growth product manager|lemonade": {
 "s": "filtered",
@@ -15475,6 +15555,10 @@
 "tc:senior software engineer|dell": {
 "s": "filtered",
 "t": "2026-09-29"
+},
+"tc:senior software engineer|final": {
+"s": "filtered",
+"t": "2026-10-25"
 },
 "tc:senior software engineer|kla": {
 "s": "filtered",
@@ -16327,6 +16411,10 @@
 "tc:ארכיטקט ai|קונסיסטמערכות": {
 "s": "rejected",
 "t": "2026-10-18"
+},
+"tc:בוגר ת כלכלה חשבונאות למשרת ג וניור הרצליה ללא ניסיון|כתרמוצריםלביתולגינה": {
+"s": "filtered",
+"t": "2026-10-25"
 },
 "tc:בימאי ת ראשי ת ומנהל ת קריאייטיב של כאן פטור ממכרז|onesongשיראחד": {
 "s": "filtered",
