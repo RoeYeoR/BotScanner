@@ -1940,6 +1940,10 @@
 "s": "sent",
 "t": "2026-09-28"
 },
+"freehire:machine-learning-engineering-manager-adas-wayve-jerv3dp6": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "freehire:machine-learning-performance-engineer-annapurna-labs-amazon-ddzntpnh": {
 "s": "rejected",
 "t": "2026-10-27"
@@ -2551,6 +2555,10 @@
 "gh:axonius:8036067003": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"gh:axonius:8046081003": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "gh:catonetworks:4252047101": {
 "s": "filtered",
@@ -7164,6 +7172,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"gh:wizinc:4721575006": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "gh:wizinc:4722333006": {
 "s": "filtered",
 "t": "2026-10-22"
@@ -11348,6 +11360,14 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"li-job:4482207909": {
+"s": "rejected",
+"t": "2026-10-27"
+},
+"li-job:4482225219": {
+"s": "sent",
+"t": "2026-10-27"
+},
 "li-job:4482423939": {
 "s": "rejected",
 "t": "2026-10-22"
@@ -11496,6 +11516,10 @@
 "s": "filtered",
 "t": "2026-10-25"
 },
+"li-job:4483209303": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "li-job:4483212741": {
 "s": "rejected",
 "t": "2026-10-27"
@@ -11621,6 +11645,10 @@
 "t": "2026-10-26"
 },
 "li-job:4483601651": {
+"s": "rejected",
+"t": "2026-10-27"
+},
+"li-job:4483664671": {
 "s": "rejected",
 "t": "2026-10-27"
 },
@@ -12387,6 +12415,10 @@
 "tc:associated full stack|moveogroup": {
 "s": "rejected",
 "t": "2026-10-19"
+},
+"tc:ate software engineer|drsrada": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:ate software engineer|kratosgmieyal": {
 "s": "rejected",
@@ -13672,6 +13704,10 @@
 "s": "sent",
 "t": "2026-10-25"
 },
+"tc:full stack engineer|hazolהזולהשוואתמחיריםבסופר": {
+"s": "sent",
+"t": "2026-10-27"
+},
 "tc:full stack engineer|hio": {
 "s": "filtered",
 "t": "2026-10-22"
@@ -13791,6 +13827,10 @@
 "tc:fy27 ai driven test automation engineering intern|qualcomm": {
 "s": "rejected",
 "t": "2026-10-23"
+},
+"tc:game developer|nitrostudios": {
+"s": "rejected",
+"t": "2026-10-27"
 },
 "tc:genai competitive intelligence engineer|jfrog": {
 "s": "sent",
@@ -14619,6 +14659,10 @@
 "tc:machine learning engineer mle|epamsystems": {
 "s": "sent",
 "t": "2026-10-22"
+},
+"tc:machine learning engineering manager adas|wayve": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:machine learning engineer|allcloud": {
 "s": "filtered",
@@ -16000,6 +16044,10 @@
 "s": "filtered",
 "t": "2026-09-29"
 },
+"tc:senior executive assistant gtm|axonius": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "tc:senior field marketing manager ai llm partnerships|similarweb": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -16892,6 +16940,10 @@
 "s": "rejected",
 "t": "2026-09-29"
 },
+"tc:software engineer iii applied lineage|google": {
+"s": "rejected",
+"t": "2026-10-27"
+},
 "tc:software engineer iii database migration cloud|google": {
 "s": "rejected",
 "t": "2026-10-22"
@@ -17119,6 +17171,10 @@
 "tc:solutions implementation manager|payoneer": {
 "s": "filtered",
 "t": "2026-10-11"
+},
+"tc:solutions support engineer us east|wiz": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:solutions support engineer|wiz": {
 "s": "filtered",
