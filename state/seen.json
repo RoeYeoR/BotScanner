@@ -760,6 +760,10 @@
 "s": "rejected",
 "t": "2026-10-26"
 },
+"alljobs:8873475": {
+"s": "rejected",
+"t": "2026-10-27"
+},
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -1912,6 +1916,10 @@
 "s": "sent",
 "t": "2026-09-28"
 },
+"freehire:machine-learning-performance-engineer-annapurna-labs-amazon-ddzntpnh": {
+"s": "rejected",
+"t": "2026-10-27"
+},
 "freehire:marketing-analyst-natural-intelligence-qkctwlup": {
 "s": "filtered",
 "t": "2026-10-13"
@@ -2091,6 +2099,10 @@
 "freehire:staff-software-engineer-google-cloud-storage-ai-ml-google-vv2iotni": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"freehire:sub-contractor-machine-learning-engineer-samsung-electronics-eoz3b4qf": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "freehire:system-validation-engineer-drivenets-x4n3e5vy": {
 "s": "filtered",
@@ -2387,6 +2399,10 @@
 "gh:appsflyer:8916886002": {
 "s": "filtered",
 "t": "2026-10-26"
+},
+"gh:appsflyer:8917820002": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "gh:axonius:7699687003": {
 "s": "filtered",
@@ -3060,6 +3076,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"gh:catonetworks:5004920101": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "gh:catonetworks:5008066101": {
 "s": "filtered",
 "t": "2026-10-22"
@@ -3199,6 +3219,10 @@
 "gh:forter:8905280002": {
 "s": "filtered",
 "t": "2026-10-23"
+},
+"gh:forter:8917228002": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "gh:jfrog:6638800": {
 "s": "filtered",
@@ -4303,6 +4327,14 @@
 "gh:payoneer:8312432": {
 "s": "filtered",
 "t": "2026-10-22"
+},
+"gh:payoneer:8324383": {
+"s": "filtered",
+"t": "2026-10-27"
+},
+"gh:payoneer:8324393": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "gh:riskified:8443767002": {
 "s": "filtered",
@@ -6776,6 +6808,10 @@
 "s": "filtered",
 "t": "2026-09-27"
 },
+"gh:wizinc:4704419006": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "gh:wizinc:4704423006": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -7535,6 +7571,10 @@
 "lever:walkme:74aa0b46-d56c-44fe-9946-9b14b8a27bcc": {
 "s": "filtered",
 "t": "2026-09-27"
+},
+"lever:walkme:752d5cd4-d68e-4f75-ad6e-d1c5f9cf928a": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "lever:walkme:75f33333-e267-45ec-8337-0ff616921585": {
 "s": "filtered",
@@ -9027,6 +9067,14 @@
 "li-job:4471097298": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"li-job:4471168415": {
+"s": "sent",
+"t": "2026-10-27"
+},
+"li-job:4471168416": {
+"s": "sent",
+"t": "2026-10-27"
 },
 "li-job:4471206335": {
 "s": "rejected",
@@ -11092,6 +11140,14 @@
 "s": "filtered",
 "t": "2026-10-26"
 },
+"li-job:4481467486": {
+"s": "sent",
+"t": "2026-10-27"
+},
+"li-job:4481473518": {
+"s": "rejected",
+"t": "2026-10-27"
+},
 "li-job:4481521914": {
 "s": "filtered",
 "t": "2026-10-20"
@@ -11400,6 +11456,22 @@
 "s": "filtered",
 "t": "2026-10-25"
 },
+"li-job:4483212741": {
+"s": "rejected",
+"t": "2026-10-27"
+},
+"li-job:4483223257": {
+"s": "rejected",
+"t": "2026-10-27"
+},
+"li-job:4483262198": {
+"s": "filtered",
+"t": "2026-10-27"
+},
+"li-job:4483270674": {
+"s": "rejected",
+"t": "2026-10-27"
+},
 "li-job:4483325013": {
 "s": "filtered",
 "t": "2026-10-24"
@@ -11507,6 +11579,10 @@
 "li-job:4483556630": {
 "s": "filtered",
 "t": "2026-10-26"
+},
+"li-job:4483601651": {
+"s": "rejected",
+"t": "2026-10-27"
 },
 "li-post:7507791510407426048": {
 "s": "filtered",
@@ -11823,6 +11899,10 @@
 "tc:ai engineer|iaiaerospaceindustries": {
 "s": "rejected",
 "t": "2026-10-24"
+},
+"tc:ai engineer|monticelloam": {
+"s": "sent",
+"t": "2026-10-27"
 },
 "tc:ai engineer|reindeer": {
 "s": "filtered",
@@ -12616,6 +12696,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:commercial sales engineer|catonetworks": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "tc:communications and social media manager|duckduckgo": {
 "s": "filtered",
 "t": "2026-10-24"
@@ -12863,6 +12947,10 @@
 "tc:deal desk analyst|catonetworks": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:deep learning algorithm developer m sc graduate|mobileye": {
+"s": "rejected",
+"t": "2026-10-27"
 },
 "tc:deep learning algorithm developer|mobileye": {
 "s": "sent",
@@ -13127,6 +13215,10 @@
 "tc:enterprise account executive florida|axonius": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:enterprise account executive|forter": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:enterprise account executive|walkme": {
 "s": "filtered",
@@ -13884,6 +13976,10 @@
 "s": "filtered",
 "t": "2026-10-26"
 },
+"tc:industry lead e commerce|appsflyer": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "tc:inside sales representative|champro": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -14068,6 +14164,10 @@
 "s": "filtered",
 "t": "2026-10-24"
 },
+"tc:junior bi developer position no 1760|ibiinvestmenthouse": {
+"s": "rejected",
+"t": "2026-10-27"
+},
 "tc:junior bookkeeper|rapyd": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -14079,6 +14179,10 @@
 "tc:junior c developer בוגרי מדעי המחשב הנדסת תוכנה|peaxtalent": {
 "s": "rejected",
 "t": "2026-10-20"
+},
+"tc:junior cad engineer university graduate google cloud|google": {
+"s": "rejected",
+"t": "2026-10-27"
 },
 "tc:junior computer technician|maytronics": {
 "s": "filtered",
@@ -14300,6 +14404,10 @@
 "s": "rejected",
 "t": "2026-10-13"
 },
+"tc:junior software engineer student position|fivesintralogistics": {
+"s": "rejected",
+"t": "2026-10-27"
+},
 "tc:junior software engineer|guardz": {
 "s": "sent",
 "t": "2026-10-21"
@@ -14476,6 +14584,10 @@
 "s": "sent",
 "t": "2026-09-28"
 },
+"tc:machine learning performance engineer annapurna labs|amazon": {
+"s": "rejected",
+"t": "2026-10-27"
+},
 "tc:machine learning researcher|sharpiespro": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -14555,6 +14667,10 @@
 "tc:mid level backend engineer|plus500": {
 "s": "rejected",
 "t": "2026-10-19"
+},
+"tc:mid level full stack developer|firstmediaus": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:mid market sales managerr apac 1 year contract jp speaking|payoneer": {
 "s": "filtered",
@@ -14755,6 +14871,10 @@
 "tc:platform enablement ai engineer|payoneer": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"tc:pre sales ai consultant|walkme": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:predictive analytics developer|shavitsoftware": {
 "s": "filtered",
@@ -15172,6 +15292,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:regional partner manager distribution alliances|wiz": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "tc:regional sales director charlotte|catonetworks": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -15271,6 +15395,10 @@
 "tc:sales engineer|riskified": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:sales intern business development team|payoneer": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:sales manager smb publishers italy london based|taboola": {
 "s": "filtered",
@@ -15711,6 +15839,10 @@
 "tc:senior customer experience manager central|wiz": {
 "s": "filtered",
 "t": "2026-09-29"
+},
+"tc:senior customer success manager enterprise|payoneer": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:senior customer success manager|catonetworks": {
 "s": "filtered",
@@ -16608,6 +16740,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:software engineer ai solutions|nvidia": {
+"s": "rejected",
+"t": "2026-10-27"
+},
 "tc:software engineer ai training|alignerr": {
 "s": "rejected",
 "t": "2026-10-21"
@@ -16651,6 +16787,10 @@
 "tc:software engineer data path|drivenets": {
 "s": "rejected",
 "t": "2026-10-26"
+},
+"tc:software engineer data|monticelloam": {
+"s": "sent",
+"t": "2026-10-27"
 },
 "tc:software engineer endpoint dlp|catonetworks": {
 "s": "filtered",
@@ -16707,6 +16847,10 @@
 "tc:software engineer networking group|catonetworks": {
 "s": "filtered",
 "t": "2026-09-29"
+},
+"tc:software engineer operations team|corgi": {
+"s": "sent",
+"t": "2026-10-27"
 },
 "tc:software engineer rbi|catonetworks": {
 "s": "filtered",
@@ -17035,6 +17179,10 @@
 "tc:student software engineer cloud big data billing ai|sap": {
 "s": "rejected",
 "t": "2026-10-07"
+},
+"tc:sub contractor machine learning engineer|samsungelectronics": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:super enterprise account executive|riskified": {
 "s": "filtered",
