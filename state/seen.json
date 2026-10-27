@@ -28,6 +28,10 @@
 "s": "rejected",
 "t": "2026-09-28"
 },
+"alljobs:8682755": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "alljobs:8687353": {
 "s": "rejected",
 "t": "2026-09-29"
@@ -1428,6 +1432,14 @@
 "s": "rejected",
 "t": "2026-10-26"
 },
+"drushim:38874345": {
+"s": "filtered",
+"t": "2026-10-27"
+},
+"drushim:38875447": {
+"s": "rejected",
+"t": "2026-10-27"
+},
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -1540,6 +1552,14 @@
 "s": "filtered",
 "t": "2026-10-26"
 },
+"freehire:computer-vision-engineer-aerial-autonomy-eyesatop-fa-006-khcsu57m": {
+"s": "filtered",
+"t": "2026-10-27"
+},
+"freehire:computer-vision-engineer-aerial-autonomy-eyesatop-gluwen2z": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "freehire:computer-vision-engineer-exodigo-uldltipg": {
 "s": "filtered",
 "t": "2026-10-23"
@@ -1583,6 +1603,10 @@
 "freehire:deep-learning-researcher-nova-6hbmy7fi": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"freehire:director-software-engineering-nvlink-and-infinband-nvidia-phu7renx": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "freehire:dishwasher-starved-rock-lodge-and-conference-center-27hpn6e5": {
 "s": "filtered",
@@ -2063,6 +2087,10 @@
 "freehire:senior-deep-learning-engineer-uveye-rtcitooj": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"freehire:senior-machine-learning-engineer-llm-inference-optimization-nebius-3y5ji3wn": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "freehire:senior-machine-learning-engineer-mlops-hello-heart-4wnw6nlb": {
 "s": "filtered",
@@ -3035,6 +3063,10 @@
 "gh:catonetworks:4999084101": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"gh:catonetworks:4999093101": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "gh:catonetworks:4999122101": {
 "s": "filtered",
@@ -4216,6 +4248,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"gh:payoneer:8255846": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "gh:payoneer:8255848": {
 "s": "filtered",
 "t": "2026-10-13"
@@ -4333,6 +4369,10 @@
 "t": "2026-10-27"
 },
 "gh:payoneer:8324393": {
+"s": "filtered",
+"t": "2026-10-27"
+},
+"gh:payoneer:8327063": {
 "s": "filtered",
 "t": "2026-10-27"
 },
@@ -11584,6 +11624,10 @@
 "s": "rejected",
 "t": "2026-10-27"
 },
+"li-job:4484066536": {
+"s": "sent",
+"t": "2026-10-27"
+},
 "li-post:7507791510407426048": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -11703,6 +11747,10 @@
 "tc:account executive mid market|similarweb": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:account executive|payoneer": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:account manager investors enterprise|similarweb": {
 "s": "filtered",
@@ -12712,6 +12760,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:compliance training specialist|payoneer": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "tc:computer vision ai algorithm engineer|medtronic": {
 "s": "rejected",
 "t": "2026-10-07"
@@ -12719,6 +12771,14 @@
 "tc:computer vision algorithms engineer|elbitsystems": {
 "s": "rejected",
 "t": "2026-10-11"
+},
+"tc:computer vision engineer aerial autonomy|eyesatop": {
+"s": "filtered",
+"t": "2026-10-27"
+},
+"tc:computer vision engineer aerial autonomy|eyesatopfa006": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:computer vision engineer kinetic drone interception|regulus": {
 "s": "rejected",
@@ -13135,6 +13195,10 @@
 "tc:director sales enablement|axonius": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:director software engineering nvlink and infinband|nvidia": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:dishwasher|starvedrocklodgeandconferencecenter": {
 "s": "filtered",
@@ -13676,6 +13740,10 @@
 "s": "sent",
 "t": "2026-09-29"
 },
+"tc:full stack software engineer growth ai solutions|navan": {
+"s": "sent",
+"t": "2026-10-27"
+},
 "tc:full stack software engineer ii and senior software engineer microsoft security multiple roles|microsoft": {
 "s": "filtered",
 "t": "2026-10-23"
@@ -14207,6 +14275,10 @@
 "tc:junior data scientist|mize": {
 "s": "rejected",
 "t": "2026-10-13"
+},
+"tc:junior dba לחברה המתמחה ב שירותי dba מנוהלים|חברהחסויה": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:junior developer core platform|appcard": {
 "s": "sent",
@@ -15392,6 +15464,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:sales engineer|catonetworks": {
+"s": "filtered",
+"t": "2026-10-27"
+},
 "tc:sales engineer|riskified": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -16131,6 +16207,10 @@
 "tc:senior machine learning engineer foundational models and agentic systems|intuit": {
 "s": "filtered",
 "t": "2026-10-22"
+},
+"tc:senior machine learning engineer llm inference optimization|nebius": {
+"s": "filtered",
+"t": "2026-10-27"
 },
 "tc:senior machine learning engineer ml ops|helloheart": {
 "s": "filtered",
