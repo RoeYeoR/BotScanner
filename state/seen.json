@@ -792,6 +792,10 @@
 "s": "filtered",
 "t": "2026-10-28"
 },
+"alljobs:8872279": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "alljobs:8873002": {
 "s": "rejected",
 "t": "2026-10-26"
@@ -1444,6 +1448,10 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"drushim:38681514": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "drushim:38690843": {
 "s": "rejected",
 "t": "2026-10-11"
@@ -1703,6 +1711,14 @@
 "drushim:38998662": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"drushim:39005806": {
+"s": "filtered",
+"t": "2026-11-07"
+},
+"drushim:39006585": {
+"s": "rejected",
+"t": "2026-11-07"
 },
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
@@ -2939,6 +2955,10 @@
 "gh:axonius:8181415003": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"gh:axonius:8197691003": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "gh:catonetworks:4252047101": {
 "s": "filtered",
@@ -9236,6 +9256,10 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"li-job:4453080460": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "li-job:4453083378": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -11748,6 +11772,10 @@
 "s": "rejected",
 "t": "2026-11-04"
 },
+"li-job:4479552470": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "li-job:4479565765": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -13268,6 +13296,14 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"li-job:4486604143": {
+"s": "filtered",
+"t": "2026-11-07"
+},
+"li-job:4486624836": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "li-job:4486700603": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -13380,6 +13416,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"li-job:4487348381": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "li-job:4487513845": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -13428,6 +13468,10 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"li-job:4487749623": {
+"s": "rejected",
+"t": "2026-11-07"
+},
 "li-job:4487758802": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -13460,6 +13504,10 @@
 "s": "rejected",
 "t": "2026-11-05"
 },
+"li-job:4487784519": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "li-job:4487793214": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -13467,6 +13515,10 @@
 "li-job:4488036220": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"li-job:4488043786": {
+"s": "rejected",
+"t": "2026-11-07"
 },
 "li-job:4488052330": {
 "s": "filtered",
@@ -13491,6 +13543,14 @@
 "li-job:4488190872": {
 "s": "filtered",
 "t": "2026-11-06"
+},
+"li-job:4488471482": {
+"s": "filtered",
+"t": "2026-11-07"
+},
+"li-job:4488701646": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "li-post:7507791510407426048": {
 "s": "filtered",
@@ -13899,6 +13959,10 @@
 "tc:ai engineer|monticelloam": {
 "s": "sent",
 "t": "2026-10-27"
+},
+"tc:ai engineer|msi": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "tc:ai engineer|reindeer": {
 "s": "filtered",
@@ -14515,6 +14579,10 @@
 "tc:backend engineer data attribute|doit": {
 "s": "rejected",
 "t": "2026-10-21"
+},
+"tc:backend engineer discover team|zafransecurity": {
+"s": "rejected",
+"t": "2026-11-07"
 },
 "tc:backend engineer extensions|fundamental": {
 "s": "filtered",
@@ -16176,6 +16244,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"tc:full stack team leader|moonactive": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "tc:full stack team leader|thingortwo": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -16219,6 +16291,10 @@
 "tc:fy27 intern fpga intern hod hasharon israel|qualcomm": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"tc:game delivery specialist|gamblingcareerscom": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "tc:game developer|nitrostudios": {
 "s": "rejected",
@@ -16552,6 +16628,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:international ecommerce director|bananihr": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "tc:investment banking associate analyst|gorencapitalgroup": {
 "s": "filtered",
 "t": "2026-10-21"
@@ -16615,6 +16695,10 @@
 "tc:janitorial maintenance|pilotcompany": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:java backend developer ראשון לציון|gtech": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "tc:java developer 37875|מרטנסmertensמקבוצתמלםתים": {
 "s": "rejected",
@@ -17840,6 +17924,10 @@
 "s": "filtered",
 "t": "2026-10-23"
 },
+"tc:product marketing manager|axonius": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "tc:product marketing manager|riskified": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -17963,6 +18051,10 @@
 "tc:python software engineer|gotfriends": {
 "s": "filtered",
 "t": "2026-10-26"
+},
+"tc:qa automation engineer|redler": {
+"s": "rejected",
+"t": "2026-11-07"
 },
 "tc:qa automation lead|transmitsecurity": {
 "s": "filtered",
@@ -18584,6 +18676,10 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"tc:senior backend ai agent engineer משרה היברידית|jobgoals": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "tc:senior backend ai engineer|nielseniq": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -18863,6 +18959,10 @@
 "tc:senior data scientist|sensiai": {
 "s": "filtered",
 "t": "2026-10-28"
+},
+"tc:senior data scientist|taboola": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "tc:senior deep learning engineer|uveye": {
 "s": "filtered",
@@ -19251,6 +19351,10 @@
 "tc:senior ml engineer email security|jobgether": {
 "s": "filtered",
 "t": "2026-10-26"
+},
+"tc:senior ml engineer search optimization agentic search|fdetimes": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "tc:senior ml engineer search optimization agentic search|nebius": {
 "s": "filtered",
@@ -20211,6 +20315,10 @@
 "tc:software engineering team lead|the5erscom": {
 "s": "filtered",
 "t": "2026-10-24"
+},
+"tc:software engineering tech lead|unframe": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "tc:software engineering technical leader|cisco": {
 "s": "filtered",
