@@ -1556,6 +1556,14 @@
 "s": "rejected",
 "t": "2026-10-18"
 },
+"drushim:38774082": {
+"s": "rejected",
+"t": "2026-11-07"
+},
+"drushim:38774462": {
+"s": "rejected",
+"t": "2026-11-07"
+},
 "drushim:38775963": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -1679,6 +1687,10 @@
 "drushim:38902047": {
 "s": "rejected",
 "t": "2026-11-06"
+},
+"drushim:38948939": {
+"s": "rejected",
+"t": "2026-11-07"
 },
 "drushim:38952169": {
 "s": "sent",
@@ -4155,6 +4167,10 @@
 "gh:jfrog:8344532": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"gh:jfrog:8358187": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "gh:melio:6270088003": {
 "s": "filtered",
@@ -9064,6 +9080,10 @@
 "s": "rejected",
 "t": "2026-10-11"
 },
+"li-job:4441520093": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "li-job:4441559304": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -9944,6 +9964,10 @@
 "s": "filtered",
 "t": "2026-11-06"
 },
+"li-job:4469680426": {
+"s": "rejected",
+"t": "2026-11-07"
+},
 "li-job:4470193817": {
 "s": "rejected",
 "t": "2026-09-27"
@@ -10335,6 +10359,10 @@
 "li-job:4471622476": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"li-job:4471637412": {
+"s": "rejected",
+"t": "2026-11-07"
 },
 "li-job:4471705805": {
 "s": "filtered",
@@ -11743,6 +11771,10 @@
 "li-job:4479037803": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"li-job:4479376105": {
+"s": "rejected",
+"t": "2026-11-07"
 },
 "li-job:4479415913": {
 "s": "filtered",
@@ -13196,6 +13228,10 @@
 "s": "filtered",
 "t": "2026-11-06"
 },
+"li-job:4486243461": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "li-job:4486250328": {
 "s": "rejected",
 "t": "2026-11-06"
@@ -13301,6 +13337,10 @@
 "t": "2026-11-07"
 },
 "li-job:4486624836": {
+"s": "filtered",
+"t": "2026-11-07"
+},
+"li-job:4486645532": {
 "s": "filtered",
 "t": "2026-11-07"
 },
@@ -13416,8 +13456,20 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"li-job:4487302999": {
+"s": "filtered",
+"t": "2026-11-07"
+},
+"li-job:4487324079": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "li-job:4487348381": {
 "s": "filtered",
+"t": "2026-11-07"
+},
+"li-job:4487399508": {
+"s": "rejected",
 "t": "2026-11-07"
 },
 "li-job:4487513845": {
@@ -13536,6 +13588,10 @@
 "s": "filtered",
 "t": "2026-11-06"
 },
+"li-job:4488178752": {
+"s": "rejected",
+"t": "2026-11-07"
+},
 "li-job:4488189831": {
 "s": "filtered",
 "t": "2026-11-06"
@@ -13550,6 +13606,10 @@
 },
 "li-job:4488701646": {
 "s": "filtered",
+"t": "2026-11-07"
+},
+"li-job:4488704817": {
+"s": "rejected",
 "t": "2026-11-07"
 },
 "li-post:7507791510407426048": {
@@ -14260,6 +14320,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"tc:algorithm engineer hod hasharon|qualcomm": {
+"s": "rejected",
+"t": "2026-11-07"
+},
 "tc:algorithm engineer rtb|taboola": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -14315,6 +14379,10 @@
 "tc:angular frontend developer|moveogroup": {
 "s": "sent",
 "t": "2026-10-20"
+},
+"tc:application engineer|siemensedasiemensdigitalindustriessoftware": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "tc:application security architect|riskified": {
 "s": "filtered",
@@ -14503,6 +14571,10 @@
 "tc:automation engineer|catonetworks": {
 "s": "filtered",
 "t": "2026-09-29"
+},
+"tc:automation engineer|earnix": {
+"s": "rejected",
+"t": "2026-11-07"
 },
 "tc:automation engineer|wiliot": {
 "s": "sent",
@@ -15443,6 +15515,10 @@
 "tc:digital developer 37595|מרטנסmertensמקבוצתמלםתים": {
 "s": "rejected",
 "t": "2026-10-13"
+},
+"tc:digital producer|loginניהולרשתותחברתיות": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "tc:digital system analyst|peakinnovation": {
 "s": "filtered",
@@ -17892,6 +17968,10 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"tc:product manager|copyleaks": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "tc:product manager|gness": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -19788,6 +19868,10 @@
 "s": "filtered",
 "t": "2026-09-29"
 },
+"tc:senior software engineer|catonetworks": {
+"s": "filtered",
+"t": "2026-11-07"
+},
 "tc:senior software engineer|classiq": {
 "s": "filtered",
 "t": "2026-10-28"
@@ -19851,6 +19935,10 @@
 "tc:senior solution advisor|walkme": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"tc:senior solution engineer anz|jfrog": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "tc:senior solution engineer new logo|jfrog": {
 "s": "filtered",
@@ -20004,6 +20092,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:software automation engineer|medtronic": {
+"s": "rejected",
+"t": "2026-11-07"
+},
 "tc:software automation specialist|nvidia": {
 "s": "rejected",
 "t": "2026-10-24"
@@ -20099,6 +20191,10 @@
 "tc:software development student machine learning israel mlil firmware|amazonwebservicesaws": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"tc:software development student|annapurnalabs": {
+"s": "rejected",
+"t": "2026-11-07"
 },
 "tc:software engineer agentic ai data|bmcsoftware": {
 "s": "rejected",
@@ -20235,6 +20331,10 @@
 "tc:software engineer iii networking|google": {
 "s": "rejected",
 "t": "2026-10-11"
+},
+"tc:software engineer iii personalized identity|google": {
+"s": "rejected",
+"t": "2026-11-07"
 },
 "tc:software engineer in exposure analysis and response exar|akamai": {
 "s": "sent",
@@ -20451,6 +20551,10 @@
 "tc:software principal engineer common crypto toolkits|dell": {
 "s": "filtered",
 "t": "2026-10-21"
+},
+"tc:software qa engineer ai data centers|nvidia": {
+"s": "rejected",
+"t": "2026-11-07"
 },
 "tc:software senior engineer|dell": {
 "s": "filtered",
@@ -20875,6 +20979,10 @@
 "tc:technical solution engineer|walkme": {
 "s": "rejected",
 "t": "2026-10-22"
+},
+"tc:technical solutions consultant gtech ads sellside english|google": {
+"s": "filtered",
+"t": "2026-11-07"
 },
 "tc:technical success manager|jfrog": {
 "s": "filtered",
