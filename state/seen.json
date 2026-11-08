@@ -864,6 +864,10 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"alljobs:8881615": {
+"s": "rejected",
+"t": "2026-11-08"
+},
 "alljobs:8881684": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -931,6 +935,18 @@
 "alljobs:8887934": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"alljobs:8888757": {
+"s": "rejected",
+"t": "2026-11-08"
+},
+"alljobs:8888814": {
+"s": "filtered",
+"t": "2026-11-08"
+},
+"alljobs:8888966": {
+"s": "filtered",
+"t": "2026-11-08"
 },
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
@@ -1496,6 +1512,10 @@
 "s": "sent",
 "t": "2026-10-13"
 },
+"drushim:38728881": {
+"s": "rejected",
+"t": "2026-11-08"
+},
 "drushim:38734296": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -1731,6 +1751,14 @@
 "drushim:39006585": {
 "s": "rejected",
 "t": "2026-11-07"
+},
+"drushim:39018270": {
+"s": "filtered",
+"t": "2026-11-08"
+},
+"drushim:39018479": {
+"s": "filtered",
+"t": "2026-11-08"
 },
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
@@ -2079,6 +2107,10 @@
 "freehire:junior-automation-and-frontend-developer-maternity-leave-replacement-6-months-earnix-5gelx2dc": {
 "s": "rejected",
 "t": "2026-10-19"
+},
+"freehire:junior-backend-developer-future-position-talent-journey-tc5shhng": {
+"s": "rejected",
+"t": "2026-11-08"
 },
 "freehire:junior-backend-developer-php-inmanage-rxu7ss45": {
 "s": "sent",
@@ -4007,6 +4039,10 @@
 "gh:jfrog:8188177": {
 "s": "filtered",
 "t": "2026-09-27"
+},
+"gh:jfrog:8189750": {
+"s": "filtered",
+"t": "2026-11-08"
 },
 "gh:jfrog:8195834": {
 "s": "filtered",
@@ -6236,6 +6272,10 @@
 "s": "filtered",
 "t": "2026-11-06"
 },
+"gh:torq:6252220004": {
+"s": "filtered",
+"t": "2026-11-08"
+},
 "gh:transmitsecurity:7565350002": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -6311,6 +6351,10 @@
 "gh:transmitsecurity:8905403002": {
 "s": "filtered",
 "t": "2026-10-22"
+},
+"gh:transmitsecurity:8915139002": {
+"s": "filtered",
+"t": "2026-11-08"
 },
 "gh:via:4114323002": {
 "s": "filtered",
@@ -11816,6 +11860,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"li-job:4479697308": {
+"s": "rejected",
+"t": "2026-11-08"
+},
 "li-job:4479699174": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -13344,6 +13392,14 @@
 "s": "filtered",
 "t": "2026-11-07"
 },
+"li-job:4486683593": {
+"s": "sent",
+"t": "2026-11-08"
+},
+"li-job:4486694212": {
+"s": "sent",
+"t": "2026-11-08"
+},
 "li-job:4486700603": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -13424,6 +13480,10 @@
 "s": "rejected",
 "t": "2026-11-05"
 },
+"li-job:4487100081": {
+"s": "filtered",
+"t": "2026-11-08"
+},
 "li-job:4487224921": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -13491,6 +13551,14 @@
 "li-job:4487544072": {
 "s": "rejected",
 "t": "2026-11-05"
+},
+"li-job:4487632646": {
+"s": "filtered",
+"t": "2026-11-08"
+},
+"li-job:4487648249": {
+"s": "filtered",
+"t": "2026-11-08"
 },
 "li-job:4487721838": {
 "s": "filtered",
@@ -13611,6 +13679,14 @@
 "li-job:4488704817": {
 "s": "rejected",
 "t": "2026-11-07"
+},
+"li-job:4488742548": {
+"s": "rejected",
+"t": "2026-11-08"
+},
+"li-job:4488762940": {
+"s": "sent",
+"t": "2026-11-08"
 },
 "li-post:7507791510407426048": {
 "s": "filtered",
@@ -14055,6 +14131,10 @@
 "tc:ai engineer|דגליואסdegelus": {
 "s": "rejected",
 "t": "2026-10-07"
+},
+"tc:ai engineer|דיאלוג": {
+"s": "rejected",
+"t": "2026-11-08"
 },
 "tc:ai fullstack developer|stealthstartup": {
 "s": "filtered",
@@ -14564,6 +14644,10 @@
 "s": "rejected",
 "t": "2026-10-13"
 },
+"tc:automation developer|mobilegroup": {
+"s": "filtered",
+"t": "2026-11-08"
+},
 "tc:automation engineer|arad": {
 "s": "sent",
 "t": "2026-11-04"
@@ -14723,6 +14807,10 @@
 "tc:backend software developer|ispintegration": {
 "s": "sent",
 "t": "2026-10-23"
+},
+"tc:backend software engineer 2938|appsflyer": {
+"s": "rejected",
+"t": "2026-11-08"
 },
 "tc:backend software engineer|appsflyer": {
 "s": "rejected",
@@ -16868,6 +16956,10 @@
 "s": "rejected",
 "t": "2026-11-04"
 },
+"tc:junior backend developer future position|talentjourney": {
+"s": "rejected",
+"t": "2026-11-08"
+},
 "tc:junior backend developer php|inmanage": {
 "s": "sent",
 "t": "2026-09-29"
@@ -17004,6 +17096,10 @@
 "s": "sent",
 "t": "2026-10-11"
 },
+"tc:junior full stack developer qa automation|zedge": {
+"s": "sent",
+"t": "2026-11-08"
+},
 "tc:junior full stack developer|artlist": {
 "s": "sent",
 "t": "2026-10-22"
@@ -17015,6 +17111,10 @@
 "tc:junior full stack developer|דיאלוג": {
 "s": "sent",
 "t": "2026-10-22"
+},
+"tc:junior full stack engineer|zedge": {
+"s": "sent",
+"t": "2026-11-08"
 },
 "tc:junior full stack|בינתסמך": {
 "s": "sent",
@@ -17616,6 +17716,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"tc:operations coordinator receptionist|jfrog": {
+"s": "filtered",
+"t": "2026-11-08"
+},
 "tc:operations coordinator|jfrog": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -17979,6 +18083,10 @@
 "tc:product manager|hayomישראלהיום": {
 "s": "filtered",
 "t": "2026-10-20"
+},
+"tc:product manager|huntrim": {
+"s": "filtered",
+"t": "2026-11-08"
 },
 "tc:product manager|moonactive": {
 "s": "filtered",
@@ -18387,6 +18495,10 @@
 "tc:sales engineer barcelona|catonetworks": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"tc:sales engineer carolinas|torq": {
+"s": "filtered",
+"t": "2026-11-08"
 },
 "tc:sales engineer madrid|catonetworks": {
 "s": "filtered",
@@ -18867,6 +18979,10 @@
 "tc:senior backend engineer|toka": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:senior backend engineer|transmitsecurity": {
+"s": "filtered",
+"t": "2026-11-08"
 },
 "tc:senior backend platform engineer|connecteam": {
 "s": "filtered",
@@ -20128,6 +20244,10 @@
 "s": "sent",
 "t": "2026-10-24"
 },
+"tc:software developer full time or student min 50|screenstop": {
+"s": "sent",
+"t": "2026-11-08"
+},
 "tc:software developer production engineering|taboola": {
 "s": "rejected",
 "t": "2026-09-29"
@@ -20376,6 +20496,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:software engineer project creation|alignerr": {
+"s": "rejected",
+"t": "2026-11-08"
+},
 "tc:software engineer rbi|catonetworks": {
 "s": "filtered",
 "t": "2026-09-29"
@@ -20575,6 +20699,10 @@
 "tc:solution engineer presales public sector us remote|jfrog": {
 "s": "rejected",
 "t": "2026-09-29"
+},
+"tc:solution implementation consultant|quicklizard": {
+"s": "filtered",
+"t": "2026-11-08"
 },
 "tc:solutions enablement manager|catonetworks": {
 "s": "filtered",
@@ -21131,6 +21259,10 @@
 "tc:דרוש ה pmo junior למחלקת מערכות מידע חולון|itsolutions": {
 "s": "filtered",
 "t": "2026-10-11"
+},
+"tc:דרוש ה senior developer עבור צוות founding בחברת start up בשלב seed|techtalent": {
+"s": "filtered",
+"t": "2026-11-08"
 },
 "tc:דרוש ה senior java developer לחברת מוצר במרכז תל אביב|techtalent": {
 "s": "filtered",
