@@ -508,6 +508,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"alljobs:8841854": {
+"s": "rejected",
+"t": "2026-11-09"
+},
 "alljobs:8843798": {
 "s": "rejected",
 "t": "2026-10-18"
@@ -976,6 +980,14 @@
 "s": "filtered",
 "t": "2026-11-09"
 },
+"alljobs:8891995": {
+"s": "filtered",
+"t": "2026-11-09"
+},
+"alljobs:8892227": {
+"s": "rejected",
+"t": "2026-11-09"
+},
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -1036,6 +1048,10 @@
 "s": "filtered",
 "t": "2026-09-27"
 },
+"ashby:finout:d052c32f-c2bf-49f4-9fa5-17eb4ebfeeef": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "ashby:finout:db404dfa-e28c-4f56-9afe-d2876ed5f03e": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -1043,6 +1059,10 @@
 "ashby:finout:de76ad70-8a43-4c5b-a0d4-c640b552b2cd": {
 "s": "filtered",
 "t": "2026-09-27"
+},
+"ashby:finout:f3001579-fb86-434f-bd62-2dd6daa3f375": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "ashby:finout:faf44dd7-4109-41cf-bebf-c23873bf0503": {
 "s": "filtered",
@@ -1736,6 +1756,10 @@
 "s": "rejected",
 "t": "2026-11-06"
 },
+"drushim:38941187": {
+"s": "rejected",
+"t": "2026-11-09"
+},
 "drushim:38948939": {
 "s": "rejected",
 "t": "2026-11-07"
@@ -1813,6 +1837,18 @@
 "t": "2026-11-09"
 },
 "drushim:39034040": {
+"s": "rejected",
+"t": "2026-11-09"
+},
+"drushim:39036510": {
+"s": "filtered",
+"t": "2026-11-09"
+},
+"drushim:39037859": {
+"s": "rejected",
+"t": "2026-11-09"
+},
+"drushim:39038676": {
 "s": "rejected",
 "t": "2026-11-09"
 },
@@ -1976,6 +2012,14 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"freehire:data-analyst-stageone-ventures-6zfacclj": {
+"s": "filtered",
+"t": "2026-11-09"
+},
+"freehire:data-center-technician-early-talent-nebius-infra-and-platform-early-talent-program-iu3s4yzc": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "freehire:data-ml-engineer-mobileye-pvalab6k": {
 "s": "rejected",
 "t": "2026-10-28"
@@ -2015,6 +2059,10 @@
 "freehire:dishwasher-starved-rock-lodge-and-conference-center-27hpn6e5": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"freehire:engineering-program-manager-machine-learning-features-apple-xadz3uq6": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "freehire:entry-level-customer-service-associate-tilton-3rd-mach-1-stores-draeda4r": {
 "s": "filtered",
@@ -2180,6 +2228,10 @@
 "s": "sent",
 "t": "2026-09-29"
 },
+"freehire:junior-bim-modeler-exodigo-tzuhxn46": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "freehire:junior-bookkeeper-rapyd-ih34r7nv": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -2328,6 +2380,14 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"freehire:junior-user-acquisition-manager-bigabid-mlwszda6": {
+"s": "filtered",
+"t": "2026-11-09"
+},
+"freehire:junior-wireless-soc-design-verification-engineer-apple-wlirgop4": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "freehire:lab-technician-optical-m-f-7-00am-3-30pm-3-30pm-12-00am-abb-optical-group-eatpbeqh": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -2415,6 +2475,10 @@
 "freehire:office-manager-maternity-cover-6-months-meltwater-42qvzibw": {
 "s": "filtered",
 "t": "2026-10-20"
+},
+"freehire:operations-logistics-coordinator-mayven-6ke7qsjx": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "freehire:pharmacy-technician-pharm-tech-apprenticeship-walgreens-xy7xbwk6": {
 "s": "filtered",
@@ -2583,6 +2647,10 @@
 "freehire:senior-technical-trainer-machine-learning-jobgether-aqnvpn2k": {
 "s": "filtered",
 "t": "2026-10-23"
+},
+"freehire:senior-user-acquisition-manager-meta-google-ads-us-degree-programs-tripleten-cjnuufo6": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "freehire:service-advisor-curriemotorsautogroup-pnqexu5p": {
 "s": "filtered",
@@ -5352,6 +5420,10 @@
 "s": "filtered",
 "t": "2026-11-08"
 },
+"gh:riskified:8935217002": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "gh:similarweb:4880149": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -5743,6 +5815,18 @@
 "gh:similarweb:8355807": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"gh:similarweb:8365427": {
+"s": "filtered",
+"t": "2026-11-09"
+},
+"gh:similarweb:8366386": {
+"s": "filtered",
+"t": "2026-11-09"
+},
+"gh:similarweb:8367369": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "gh:taboola:7567438": {
 "s": "filtered",
@@ -6456,6 +6540,10 @@
 "s": "filtered",
 "t": "2026-11-08"
 },
+"gh:transmitsecurity:8919216002": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "gh:via:4114323002": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -6708,6 +6796,14 @@
 "s": "filtered",
 "t": "2026-09-27"
 },
+"gh:via:8502455002": {
+"s": "filtered",
+"t": "2026-11-09"
+},
+"gh:via:8502462002": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "gh:via:8507860002": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -6795,6 +6891,10 @@
 "gh:via:8573209002": {
 "s": "filtered",
 "t": "2026-09-27"
+},
+"gh:via:8573244002": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "gh:via:8574774002": {
 "s": "rejected",
@@ -6907,6 +7007,10 @@
 "gh:via:8629901002": {
 "s": "filtered",
 "t": "2026-09-27"
+},
+"gh:via:8633034002": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "gh:via:8633860002": {
 "s": "filtered",
@@ -8148,6 +8252,10 @@
 "s": "filtered",
 "t": "2026-11-06"
 },
+"gh:wizinc:4728309006": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "gh:yotpo:6879751": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -8763,6 +8871,10 @@
 "li-job:4343365945": {
 "s": "rejected",
 "t": "2026-10-11"
+},
+"li-job:4347759018": {
+"s": "rejected",
+"t": "2026-11-09"
 },
 "li-job:4356094310": {
 "s": "rejected",
@@ -13184,6 +13296,10 @@
 "s": "filtered",
 "t": "2026-10-28"
 },
+"li-job:4483869807": {
+"s": "sent",
+"t": "2026-11-09"
+},
 "li-job:4484049075": {
 "s": "filtered",
 "t": "2026-10-28"
@@ -13712,6 +13828,10 @@
 "s": "rejected",
 "t": "2026-11-09"
 },
+"li-job:4487150943": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "li-job:4487224921": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -13896,6 +14016,10 @@
 "s": "rejected",
 "t": "2026-11-09"
 },
+"li-job:4487964448": {
+"s": "rejected",
+"t": "2026-11-09"
+},
 "li-job:4488036220": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -14040,7 +14164,15 @@
 "s": "rejected",
 "t": "2026-11-08"
 },
+"li-job:4488825928": {
+"s": "rejected",
+"t": "2026-11-09"
+},
 "li-job:4488832827": {
+"s": "rejected",
+"t": "2026-11-09"
+},
+"li-job:4488858399": {
 "s": "rejected",
 "t": "2026-11-09"
 },
@@ -14053,6 +14185,30 @@
 "t": "2026-11-09"
 },
 "li-job:4488865252": {
+"s": "filtered",
+"t": "2026-11-09"
+},
+"li-job:4488867236": {
+"s": "filtered",
+"t": "2026-11-09"
+},
+"li-job:4488876020": {
+"s": "rejected",
+"t": "2026-11-09"
+},
+"li-job:4488876033": {
+"s": "filtered",
+"t": "2026-11-09"
+},
+"li-job:4489102058": {
+"s": "sent",
+"t": "2026-11-09"
+},
+"li-job:4489109963": {
+"s": "filtered",
+"t": "2026-11-09"
+},
+"li-job:4489116617": {
 "s": "filtered",
 "t": "2026-11-09"
 },
@@ -14400,6 +14556,10 @@
 "s": "filtered",
 "t": "2026-10-24"
 },
+"tc:ai algorithm developer video analytics ai|milestonesystems": {
+"s": "rejected",
+"t": "2026-11-09"
+},
 "tc:ai algorithm developer|iaiaerospaceindustries": {
 "s": "filtered",
 "t": "2026-11-08"
@@ -14488,6 +14648,10 @@
 "s": "rejected",
 "t": "2026-10-07"
 },
+"tc:ai developer|sqlink": {
+"s": "rejected",
+"t": "2026-11-09"
+},
 "tc:ai developer|sqlinkgroup": {
 "s": "sent",
 "t": "2026-10-13"
@@ -14539,6 +14703,10 @@
 "tc:ai engineer|autofleet": {
 "s": "rejected",
 "t": "2026-11-04"
+},
+"tc:ai engineer|automatiqai": {
+"s": "rejected",
+"t": "2026-11-09"
 },
 "tc:ai engineer|blaise": {
 "s": "rejected",
@@ -14595,6 +14763,10 @@
 "tc:ai engineer|similarweb": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"tc:ai engineer|skai": {
+"s": "sent",
+"t": "2026-11-09"
 },
 "tc:ai engineer|snatchupjobs": {
 "s": "sent",
@@ -15140,6 +15312,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:associate software engineer|engradar": {
+"s": "sent",
+"t": "2026-11-09"
+},
 "tc:associate software engineer|servicenow": {
 "s": "rejected",
 "t": "2026-11-09"
@@ -15287,6 +15463,10 @@
 "tc:backend engineer|appsflyer": {
 "s": "rejected",
 "t": "2026-10-13"
+},
+"tc:backend engineer|gotfriends": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "tc:backend engineer|lendbuzz": {
 "s": "sent",
@@ -15860,6 +16040,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:data analyst|stageoneventures": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "tc:data automation developer 2125|tsg": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -15867,6 +16051,10 @@
 "tc:data center project manager|oscar": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"tc:data center technician early talent|nebiusinfraandplatformearlytalentprogram": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "tc:data engineer applied ml|similarweb": {
 "s": "filtered",
@@ -15987,6 +16175,10 @@
 "tc:data scientist|similarweb": {
 "s": "rejected",
 "t": "2026-09-29"
+},
+"tc:data team lead|similarweb": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "tc:deal desk analyst|catonetworks": {
 "s": "filtered",
@@ -16356,6 +16548,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:engineering program manager machine learning features|apple": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "tc:engineering team lead application infrastructure|gong": {
 "s": "filtered",
 "t": "2026-10-26"
@@ -16371,6 +16567,10 @@
 "tc:enterprise account executive florida|axonius": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:enterprise account executive|finout": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "tc:enterprise account executive|forter": {
 "s": "filtered",
@@ -16415,6 +16615,10 @@
 "tc:enterprise partner manager|yotpo": {
 "s": "filtered",
 "t": "2026-10-11"
+},
+"tc:enterprise product sales consultant|riskified": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "tc:enterprise sales director sf bay area|catonetworks": {
 "s": "filtered",
@@ -16579,6 +16783,10 @@
 "tc:forward deployed engineer fde ai transformation|deloitte": {
 "s": "filtered",
 "t": "2026-09-30"
+},
+"tc:forward deployed engineer fde|appsforce": {
+"s": "rejected",
+"t": "2026-11-09"
 },
 "tc:forward deployed engineer fde|peaxtalent": {
 "s": "rejected",
@@ -16812,6 +17020,10 @@
 "s": "filtered",
 "t": "2026-11-08"
 },
+"tc:full stack engineer front end orientation|appsforce": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "tc:full stack engineer java spring boot|moveosource": {
 "s": "rejected",
 "t": "2026-10-11"
@@ -17019,6 +17231,10 @@
 "tc:full stack web developer|novilissoftwaresystems": {
 "s": "sent",
 "t": "2026-10-18"
+},
+"tc:fullstack developer node js angular|compie": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "tc:fullstack developer|aransoftware": {
 "s": "filtered",
@@ -17580,6 +17796,10 @@
 "s": "rejected",
 "t": "2026-10-27"
 },
+"tc:junior bim modeler|exodigo": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "tc:junior bookkeeper|rapyd": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -17760,6 +17980,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"tc:junior mid engineer|backslashsecurity": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "tc:junior mid level software engineer rust c gpu|regulus": {
 "s": "rejected",
 "t": "2026-09-28"
@@ -17848,6 +18072,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"tc:junior sales representative|similarweb": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "tc:junior seo|primis": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -17891,6 +18119,10 @@
 "tc:junior software engineer|taboola": {
 "s": "sent",
 "t": "2026-09-29"
+},
+"tc:junior software linux integration engineer os team|mobileye": {
+"s": "rejected",
+"t": "2026-11-09"
 },
 "tc:junior supply chain planner|oddity": {
 "s": "filtered",
@@ -17940,6 +18172,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:junior user acquisition manager|bigabid": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "tc:junior user acquisition manager|moonactive": {
 "s": "filtered",
 "t": "2026-10-25"
@@ -17947,6 +18183,10 @@
 "tc:junior vlsi fpga verification gpa 90 universities only|ethosia": {
 "s": "filtered",
 "t": "2026-10-22"
+},
+"tc:junior wireless soc design verification engineer|apple": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "tc:kotlin multiplatform engineer|wittix": {
 "s": "rejected",
@@ -19124,6 +19364,10 @@
 "s": "rejected",
 "t": "2026-11-06"
 },
+"tc:rpg developer 36747|מרטנסmertensמקבוצתמלםתים": {
+"s": "rejected",
+"t": "2026-11-09"
+},
 "tc:rt software engineer|iaiaerospaceindustries": {
 "s": "filtered",
 "t": "2026-11-08"
@@ -19155,6 +19399,10 @@
 "tc:sales enablement manager|appsflyer": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"tc:sales enablement manager|similarweb": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "tc:sales engineer barcelona|catonetworks": {
 "s": "filtered",
@@ -20832,6 +21080,10 @@
 "s": "filtered",
 "t": "2026-10-28"
 },
+"tc:senior strategic account manager|transmitsecurity": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "tc:senior support engineer|appsflyer": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -20875,6 +21127,10 @@
 "tc:senior technical trainer machine learning|jobgether": {
 "s": "filtered",
 "t": "2026-10-23"
+},
+"tc:senior user acquisition manager meta google ads us degree programs|tripleten": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "tc:senior vice president global solution advisory|walkme": {
 "s": "filtered",
@@ -21312,6 +21568,10 @@
 "s": "rejected",
 "t": "2026-11-04"
 },
+"tc:software engineer|comblack": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "tc:software engineer|commit": {
 "s": "rejected",
 "t": "2026-10-21"
@@ -21459,6 +21719,10 @@
 "tc:solutions enablement manager|catonetworks": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"tc:solutions engineer central|wiz": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "tc:solutions engineer growth east|wiz": {
 "s": "rejected",
@@ -21892,6 +22156,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"tc:technical support engineer|finout": {
+"s": "filtered",
+"t": "2026-11-09"
+},
 "tc:threat intelligence researcher cloud|wiz": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -22007,6 +22275,10 @@
 "tc:בודק ת תוכנה ג וניור הזדמנות מדהימה לצבירת ניסיון|נסטכנולוגיות": {
 "s": "filtered",
 "t": "2026-11-08"
+},
+"tc:בודק ת תוכנה ג וניור|נסטכנולוגיות": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "tc:בימאי ת ראשי ת ומנהל ת קריאייטיב של כאן פטור ממכרז|onesongשיראחד": {
 "s": "filtered",
@@ -22407,6 +22679,10 @@
 "tc:רכז ת פרויקטים ג וניור|מדיטוןרשתמרכזיםרפואיים": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:רכז ת תפעול ולוגיסטיקה e commerce supply chain|mayven": {
+"s": "filtered",
+"t": "2026-11-09"
 },
 "tc:תוכניתן ית ai ג וניור|ayeletech": {
 "s": "sent",
