@@ -720,6 +720,10 @@
 "s": "rejected",
 "t": "2026-10-18"
 },
+"alljobs:8861142": {
+"s": "rejected",
+"t": "2026-11-11"
+},
 "alljobs:8861245": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -904,6 +908,10 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"alljobs:8882635": {
+"s": "filtered",
+"t": "2026-11-11"
+},
 "alljobs:8882932": {
 "s": "rejected",
 "t": "2026-11-05"
@@ -1011,6 +1019,18 @@
 "alljobs:8894373": {
 "s": "rejected",
 "t": "2026-11-10"
+},
+"alljobs:8894918": {
+"s": "filtered",
+"t": "2026-11-11"
+},
+"alljobs:8895022": {
+"s": "filtered",
+"t": "2026-11-11"
+},
+"alljobs:8895121": {
+"s": "filtered",
+"t": "2026-11-11"
 },
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
@@ -1620,6 +1640,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"drushim:38757058": {
+"s": "rejected",
+"t": "2026-11-11"
+},
 "drushim:38757400": {
 "s": "sent",
 "t": "2026-10-18"
@@ -1879,6 +1903,10 @@
 "drushim:39043274": {
 "s": "sent",
 "t": "2026-11-10"
+},
+"drushim:39053173": {
+"s": "rejected",
+"t": "2026-11-11"
 },
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
@@ -2411,6 +2439,10 @@
 "freehire:junior-software-engineer-guardz-laijkl4x": {
 "s": "sent",
 "t": "2026-10-21"
+},
+"freehire:junior-switch-system-validation-engineer-xsight-labs-25cf6asb": {
+"s": "filtered",
+"t": "2026-11-11"
 },
 "freehire:junior-system-infrastructure-engineer-final-lkpy7lnh": {
 "s": "filtered",
@@ -5496,6 +5528,10 @@
 "s": "filtered",
 "t": "2026-11-08"
 },
+"gh:riskified:8934490002": {
+"s": "filtered",
+"t": "2026-11-11"
+},
 "gh:riskified:8935217002": {
 "s": "filtered",
 "t": "2026-11-09"
@@ -6652,9 +6688,17 @@
 "s": "filtered",
 "t": "2026-11-08"
 },
+"gh:transmitsecurity:8916714002": {
+"s": "filtered",
+"t": "2026-11-11"
+},
 "gh:transmitsecurity:8919216002": {
 "s": "filtered",
 "t": "2026-11-09"
+},
+"gh:transmitsecurity:8926322002": {
+"s": "filtered",
+"t": "2026-11-11"
 },
 "gh:transmitsecurity:8936451002": {
 "s": "filtered",
@@ -7648,6 +7692,14 @@
 "s": "filtered",
 "t": "2026-11-10"
 },
+"gh:via:8937017002": {
+"s": "filtered",
+"t": "2026-11-11"
+},
+"gh:via:8937077002": {
+"s": "filtered",
+"t": "2026-11-11"
+},
 "gh:wizinc:4004237006": {
 "s": "filtered",
 "t": "2026-10-13"
@@ -7847,6 +7899,10 @@
 "gh:wizinc:4688850006": {
 "s": "filtered",
 "t": "2026-09-27"
+},
+"gh:wizinc:4690243006": {
+"s": "filtered",
+"t": "2026-11-11"
 },
 "gh:wizinc:4690856006": {
 "s": "filtered",
@@ -13996,6 +14052,10 @@
 "s": "filtered",
 "t": "2026-11-10"
 },
+"li-job:4487150218": {
+"s": "rejected",
+"t": "2026-11-11"
+},
 "li-job:4487150943": {
 "s": "filtered",
 "t": "2026-11-09"
@@ -14099,6 +14159,10 @@
 "li-job:4487469555": {
 "s": "filtered",
 "t": "2026-11-10"
+},
+"li-job:4487470907": {
+"s": "filtered",
+"t": "2026-11-11"
 },
 "li-job:4487474050": {
 "s": "filtered",
@@ -14236,6 +14300,18 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"li-job:4487837939": {
+"s": "filtered",
+"t": "2026-11-11"
+},
+"li-job:4487859733": {
+"s": "rejected",
+"t": "2026-11-11"
+},
+"li-job:4487898914": {
+"s": "sent",
+"t": "2026-11-11"
+},
 "li-job:4487906231": {
 "s": "rejected",
 "t": "2026-11-10"
@@ -14288,6 +14364,14 @@
 "s": "filtered",
 "t": "2026-11-06"
 },
+"li-job:4488209584": {
+"s": "rejected",
+"t": "2026-11-11"
+},
+"li-job:4488219051": {
+"s": "filtered",
+"t": "2026-11-11"
+},
 "li-job:4488305314": {
 "s": "filtered",
 "t": "2026-11-10"
@@ -14331,6 +14415,10 @@
 "li-job:4488471482": {
 "s": "filtered",
 "t": "2026-11-07"
+},
+"li-job:4488667385": {
+"s": "rejected",
+"t": "2026-11-11"
 },
 "li-job:4488701646": {
 "s": "filtered",
@@ -14547,6 +14635,10 @@
 "li-job:4489622866": {
 "s": "filtered",
 "t": "2026-11-10"
+},
+"li-job:4489941155": {
+"s": "sent",
+"t": "2026-11-11"
 },
 "li-post:7507791510407426048": {
 "s": "filtered",
@@ -15160,6 +15252,10 @@
 "s": "sent",
 "t": "2026-09-28"
 },
+"tc:ai engineer|themarker": {
+"s": "sent",
+"t": "2026-11-11"
+},
 "tc:ai engineer|unframe": {
 "s": "sent",
 "t": "2026-10-28"
@@ -15255,6 +15351,10 @@
 "tc:ai npu integration validation engineer|ceva": {
 "s": "filtered",
 "t": "2026-11-10"
+},
+"tc:ai npu integration validation engineer|hillcrestlabsacquiredbyceva": {
+"s": "filtered",
+"t": "2026-11-11"
 },
 "tc:ai ops team member|גבמערכות": {
 "s": "rejected",
@@ -15479,6 +15579,10 @@
 "tc:algorithm engineer senior technical expert objects perception|mobileye": {
 "s": "filtered",
 "t": "2026-09-29"
+},
+"tc:algorithm engineer|axonpulse": {
+"s": "rejected",
+"t": "2026-11-11"
 },
 "tc:algorithm engineer|dialog": {
 "s": "rejected",
@@ -16119,6 +16223,10 @@
 "tc:chief information security officer ciso|neotechניאוטקישראל": {
 "s": "filtered",
 "t": "2026-10-28"
+},
+"tc:chief marketing officer|transmitsecurity": {
+"s": "filtered",
+"t": "2026-11-11"
 },
 "tc:chief of staff office of the chief security sales officer|wiz": {
 "s": "filtered",
@@ -16992,6 +17100,10 @@
 "s": "filtered",
 "t": "2026-10-22"
 },
+"tc:engineering team lead|transmitsecurity": {
+"s": "filtered",
+"t": "2026-11-11"
+},
 "tc:enterprise account executive carolinas|axonius": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -17480,6 +17592,10 @@
 "s": "filtered",
 "t": "2026-11-09"
 },
+"tc:full stack engineer industry tech|ey": {
+"s": "filtered",
+"t": "2026-11-11"
+},
 "tc:full stack engineer java spring boot|moveosource": {
 "s": "rejected",
 "t": "2026-10-11"
@@ -17600,6 +17716,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:full stack engineer|optimalnets": {
+"s": "rejected",
+"t": "2026-11-11"
+},
 "tc:full stack engineer|qats": {
 "s": "rejected",
 "t": "2026-10-07"
@@ -17643,6 +17763,10 @@
 "tc:full stack engineer|yaelkorentec": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"tc:full stack shopify developer|iranifactory54": {
+"s": "filtered",
+"t": "2026-11-11"
 },
 "tc:full stack software developer|elbitsystems": {
 "s": "rejected",
@@ -18624,6 +18748,10 @@
 "s": "rejected",
 "t": "2026-10-27"
 },
+"tc:junior software engineer|brandshield": {
+"s": "sent",
+"t": "2026-11-11"
+},
 "tc:junior software engineer|guardz": {
 "s": "sent",
 "t": "2026-10-21"
@@ -18643,6 +18771,10 @@
 "tc:junior sw engineer virtual platforms|amazon": {
 "s": "rejected",
 "t": "2026-10-19"
+},
+"tc:junior switch system validation engineer|xsightlabs": {
+"s": "filtered",
+"t": "2026-11-11"
 },
 "tc:junior system administrator monitoring team|jobgether": {
 "s": "filtered",
@@ -18744,6 +18876,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:legal counsel|riskified": {
+"s": "filtered",
+"t": "2026-11-11"
+},
 "tc:legal operations manager|lexense": {
 "s": "filtered",
 "t": "2026-10-25"
@@ -18755,6 +18891,10 @@
 "tc:licensed therapist remote chronic illness focused care|spoonly": {
 "s": "filtered",
 "t": "2026-10-26"
+},
+"tc:linux software engineer ubuntu for next gen silicon multiple roles and seniority levels|canonical": {
+"s": "rejected",
+"t": "2026-11-11"
 },
 "tc:linux system administrator|yaelgroup": {
 "s": "filtered",
@@ -18915,6 +19055,10 @@
 "tc:mainframe system analyst 25974|yaelgroup": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"tc:major account executive tola|wiz": {
+"s": "filtered",
+"t": "2026-11-11"
 },
 "tc:major accounts regional sales manager canada|torq": {
 "s": "filtered",
@@ -23036,6 +23180,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"tc:דרוש ה מהנדס ת תכן מכני ג וניור לחברה ביטחונית מובילה|experiselbit": {
+"s": "filtered",
+"t": "2026-11-11"
+},
 "tc:דרוש ה ממונה ת תחזקה חולון|manpowergrouptbo": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -23107,6 +23255,10 @@
 "tc:מהנדס ביצוע|לונגשיןישראלlongxinconstruction": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:מהנדס ת אזרחי ת ג וניור לפרויקטי מגורים כרטיס כניסה|jobsai": {
+"s": "filtered",
+"t": "2026-11-11"
 },
 "tc:מהנדס ת אלגוריתמי משימה ניווט והטסה|rafaeladvanceddefensesystems": {
 "s": "filtered",
@@ -23324,6 +23476,10 @@
 "s": "rejected",
 "t": "2026-11-08"
 },
+"tc:מפתח ת אוטומציה חכמה rpai|elbitsystems": {
+"s": "rejected",
+"t": "2026-11-11"
+},
 "tc:מפתח ת אינטגרציה ג וניור ית 25872|yaelgroup": {
 "s": "rejected",
 "t": "2026-10-26"
@@ -23367,6 +23523,10 @@
 "tc:סמנכ ל ית ביצוע|olgarecruitment": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:קדם ת רכש משרת ג וניור|ארגוןהשומרהחדשערעמותה": {
+"s": "filtered",
+"t": "2026-11-11"
 },
 "tc:רכז ת בק אופיס וקשרי לקוחות|movneglobalמובנהגלובל": {
 "s": "filtered",
