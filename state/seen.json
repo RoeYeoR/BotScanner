@@ -1032,6 +1032,18 @@
 "s": "filtered",
 "t": "2026-11-11"
 },
+"alljobs:8895463": {
+"s": "rejected",
+"t": "2026-11-12"
+},
+"alljobs:8895532": {
+"s": "filtered",
+"t": "2026-11-12"
+},
+"alljobs:8896023": {
+"s": "rejected",
+"t": "2026-11-12"
+},
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -1812,6 +1824,10 @@
 "s": "rejected",
 "t": "2026-11-06"
 },
+"drushim:38931060": {
+"s": "filtered",
+"t": "2026-11-12"
+},
 "drushim:38941187": {
 "s": "rejected",
 "t": "2026-11-09"
@@ -1931,6 +1947,10 @@
 "drushim:39063927": {
 "s": "filtered",
 "t": "2026-11-11"
+},
+"drushim:39069247": {
+"s": "filtered",
+"t": "2026-11-12"
 },
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
@@ -2344,6 +2364,10 @@
 "s": "rejected",
 "t": "2026-10-13"
 },
+"freehire:junior-data-scientist-riskified-iw6eqacl": {
+"s": "rejected",
+"t": "2026-11-12"
+},
 "freehire:junior-developer-issue-resolution-morning-7yumdt26": {
 "s": "rejected",
 "t": "2026-09-29"
@@ -2443,6 +2467,10 @@
 "freehire:junior-react-developer-inmanage-wc6mf6wp": {
 "s": "rejected",
 "t": "2026-09-29"
+},
+"freehire:junior-revenue-operations-analyst-thynk-ilnp7x4a": {
+"s": "filtered",
+"t": "2026-11-12"
 },
 "freehire:junior-sales-representative-biotech-healthcare-jerusalem-area-south-medison-pharma-ooos6msn": {
 "s": "filtered",
@@ -3944,6 +3972,10 @@
 "s": "filtered",
 "t": "2026-11-09"
 },
+"gh:catonetworks:5033711101": {
+"s": "filtered",
+"t": "2026-11-12"
+},
 "gh:forter:6347082002": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -4479,6 +4511,10 @@
 "gh:jfrog:8336195": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"gh:jfrog:8344440": {
+"s": "filtered",
+"t": "2026-11-12"
 },
 "gh:jfrog:8344450": {
 "s": "filtered",
@@ -5340,6 +5376,14 @@
 "s": "filtered",
 "t": "2026-11-06"
 },
+"gh:payoneer:8380403": {
+"s": "filtered",
+"t": "2026-11-12"
+},
+"gh:payoneer:8382489": {
+"s": "filtered",
+"t": "2026-11-12"
+},
 "gh:riskified:8443767002": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -5975,6 +6019,10 @@
 "gh:similarweb:8367369": {
 "s": "filtered",
 "t": "2026-11-09"
+},
+"gh:similarweb:8382497": {
+"s": "filtered",
+"t": "2026-11-12"
 },
 "gh:taboola:7567438": {
 "s": "filtered",
@@ -6731,6 +6779,10 @@
 "gh:transmitsecurity:8926322002": {
 "s": "filtered",
 "t": "2026-11-11"
+},
+"gh:transmitsecurity:8934498002": {
+"s": "filtered",
+"t": "2026-11-12"
 },
 "gh:transmitsecurity:8936451002": {
 "s": "filtered",
@@ -14360,6 +14412,10 @@
 "s": "filtered",
 "t": "2026-11-11"
 },
+"li-job:4487895697": {
+"s": "filtered",
+"t": "2026-11-12"
+},
 "li-job:4487896913": {
 "s": "filtered",
 "t": "2026-11-11"
@@ -14452,6 +14508,10 @@
 "s": "filtered",
 "t": "2026-11-11"
 },
+"li-job:4488298076": {
+"s": "filtered",
+"t": "2026-11-12"
+},
 "li-job:4488305314": {
 "s": "filtered",
 "t": "2026-11-10"
@@ -14495,6 +14555,10 @@
 "li-job:4488471482": {
 "s": "filtered",
 "t": "2026-11-07"
+},
+"li-job:4488507967": {
+"s": "rejected",
+"t": "2026-11-12"
 },
 "li-job:4488667385": {
 "s": "rejected",
@@ -14912,13 +14976,29 @@
 "s": "filtered",
 "t": "2026-11-10"
 },
+"li-post:7524114855453417472": {
+"s": "rejected",
+"t": "2026-11-12"
+},
 "li-post:7524115672751030272": {
 "s": "filtered",
 "t": "2026-11-10"
 },
+"li-post:7524117982180999168": {
+"s": "sent",
+"t": "2026-11-12"
+},
+"li-post:7524132915228921856": {
+"s": "filtered",
+"t": "2026-11-12"
+},
 "li-post:7524141262182973440": {
 "s": "filtered",
 "t": "2026-11-09"
+},
+"li-post:7524156149886304256": {
+"s": "sent",
+"t": "2026-11-12"
 },
 "li-post:7524157061572669440": {
 "s": "filtered",
@@ -14932,6 +15012,10 @@
 "s": "rejected",
 "t": "2026-11-10"
 },
+"li-post:7524249741442899969": {
+"s": "rejected",
+"t": "2026-11-12"
+},
 "li-post:7524395935150587904": {
 "s": "filtered",
 "t": "2026-11-10"
@@ -14944,9 +15028,17 @@
 "s": "rejected",
 "t": "2026-11-09"
 },
+"li-post:7524433865814204416": {
+"s": "filtered",
+"t": "2026-11-12"
+},
 "li-post:7524601483024183297": {
 "s": "rejected",
 "t": "2026-11-10"
+},
+"li-post:7524827118388744192": {
+"s": "rejected",
+"t": "2026-11-12"
 },
 "li-post:7524883758479466496": {
 "s": "filtered",
@@ -14971,6 +15063,30 @@
 "li-post:7525607413039976449": {
 "s": "filtered",
 "t": "2026-11-10"
+},
+"li-post:7525815077401268224": {
+"s": "rejected",
+"t": "2026-11-12"
+},
+"li-post:7526018635279003651": {
+"s": "rejected",
+"t": "2026-11-12"
+},
+"li-post:7526124194967969792": {
+"s": "rejected",
+"t": "2026-11-12"
+},
+"li-post:7526249857381142530": {
+"s": "rejected",
+"t": "2026-11-12"
+},
+"li-post:7526262482588585985": {
+"s": "rejected",
+"t": "2026-11-12"
+},
+"li-post:7526540662050312192": {
+"s": "rejected",
+"t": "2026-11-12"
 },
 "tc:2026 graduate software dev engineer|amazonwebservicesaws": {
 "s": "sent",
@@ -17876,6 +17992,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:full stack engineer|ngsoft": {
+"s": "filtered",
+"t": "2026-11-12"
+},
 "tc:full stack engineer|nishapro": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -18131,6 +18251,10 @@
 "tc:global sales business development manager|nishaexecutive": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:global talent acquisition partner|payoneer": {
+"s": "filtered",
+"t": "2026-11-12"
 },
 "tc:graduate backend software engineer upnext program|ergonextinsurance": {
 "s": "sent",
@@ -18652,6 +18776,10 @@
 "s": "rejected",
 "t": "2026-10-13"
 },
+"tc:junior data scientist|riskified": {
+"s": "rejected",
+"t": "2026-11-12"
+},
 "tc:junior dba לחברה המתמחה ב שירותי dba מנוהלים|חברהחסויה": {
 "s": "filtered",
 "t": "2026-10-27"
@@ -18739,6 +18867,10 @@
 "tc:junior full stack developer qa automation|zedge": {
 "s": "sent",
 "t": "2026-11-08"
+},
+"tc:junior full stack developer חברה גדולה במרכז הארץ|peaxtalent": {
+"s": "rejected",
+"t": "2026-11-12"
 },
 "tc:junior full stack developer|artlist": {
 "s": "sent",
@@ -18879,6 +19011,10 @@
 "tc:junior react developer|inmanage": {
 "s": "rejected",
 "t": "2026-09-29"
+},
+"tc:junior revenue operations analyst|thynk": {
+"s": "filtered",
+"t": "2026-11-12"
 },
 "tc:junior risk team representative|zota": {
 "s": "filtered",
@@ -19304,6 +19440,10 @@
 "s": "filtered",
 "t": "2026-11-08"
 },
+"tc:microsoft dynamics 365 crm developer|matrix": {
+"s": "filtered",
+"t": "2026-11-12"
+},
 "tc:mid enterprise account executive brazil|wiz": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -19367,6 +19507,10 @@
 "tc:named accounts regional sales manager sf bay area|torq": {
 "s": "filtered",
 "t": "2026-11-10"
+},
+"tc:navigation algorithm developer|starbirdai": {
+"s": "rejected",
+"t": "2026-11-12"
 },
 "tc:navigation engineer|elbitsystems": {
 "s": "rejected",
@@ -19940,6 +20084,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:program manager engineering operations|similarweb": {
+"s": "filtered",
+"t": "2026-11-12"
+},
 "tc:program manager|melio": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -20151,6 +20299,10 @@
 "tc:regional sales director dach|torq": {
 "s": "filtered",
 "t": "2026-11-10"
+},
+"tc:regional sales director houston|catonetworks": {
+"s": "filtered",
+"t": "2026-11-12"
 },
 "tc:regional sales director latam|catonetworks": {
 "s": "filtered",
@@ -21040,6 +21192,10 @@
 "s": "filtered",
 "t": "2026-11-08"
 },
+"tc:senior devops engineer|transmitsecurity": {
+"s": "filtered",
+"t": "2026-11-12"
+},
 "tc:senior director customer success latam|payoneer": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -21599,6 +21755,10 @@
 "tc:senior product manager|taboola": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:senior product marketing manager|payoneer": {
+"s": "filtered",
+"t": "2026-11-12"
 },
 "tc:senior product security architect|axonius": {
 "s": "filtered",
@@ -22339,6 +22499,10 @@
 "tc:software engineer annapurna labs tel aviv haifa annapurna labs|annapurnalabs": {
 "s": "rejected",
 "t": "2026-10-21"
+},
+"tc:software engineer artifactory|jfrog": {
+"s": "filtered",
+"t": "2026-11-12"
 },
 "tc:software engineer backend|reindeer": {
 "s": "filtered",
@@ -23435,6 +23599,10 @@
 "tc:דרוש ה רכז ת שיווק ג וניור לרשת קמעונאית שהמטה שלה בבני ברק|רשפיםדלתות": {
 "s": "filtered",
 "t": "2026-10-13"
+},
+"tc:הצטרפו לצוות ההנדסה שלנו דרוש ה מהנדס ת תעשייה וניהול junior בת א|חברהחסויה": {
+"s": "filtered",
+"t": "2026-11-12"
 },
 "tc:חוקר ת ai בכיר ה|iaiaerospaceindustries": {
 "s": "filtered",
