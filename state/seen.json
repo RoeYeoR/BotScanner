@@ -968,6 +968,10 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"alljobs:8887729": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "alljobs:8887934": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -1051,6 +1055,10 @@
 "alljobs:8896023": {
 "s": "rejected",
 "t": "2026-11-12"
+},
+"alljobs:8898225": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
@@ -2164,6 +2172,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"freehire:deep-learning-team-lead-ai21-labs-axw2imud": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "freehire:director-of-product-management-stageone-ventures-aunm45wk": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -2372,6 +2384,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"freehire:junior-customer-success-manager-mazebolt-ej7tifzu": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "freehire:junior-data-analyst-drs-rada-technologies-vum7o7lq": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -2391,6 +2407,10 @@
 "freehire:junior-devops-engineer-cyolo-qz2vgohz": {
 "s": "rejected",
 "t": "2026-10-19"
+},
+"freehire:junior-devops-engineer-lsports-zc476bbl": {
+"s": "rejected",
+"t": "2026-11-13"
 },
 "freehire:junior-devops-engineer-snappy-apa32oke": {
 "s": "rejected",
@@ -8548,6 +8568,10 @@
 "s": "filtered",
 "t": "2026-11-06"
 },
+"gh:wizinc:4727947006": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "gh:wizinc:4728279006": {
 "s": "filtered",
 "t": "2026-11-10"
@@ -14660,6 +14684,10 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"li-job:4488533968": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "li-job:4488538502": {
 "s": "filtered",
 "t": "2026-11-12"
@@ -14848,6 +14876,10 @@
 "s": "filtered",
 "t": "2026-11-09"
 },
+"li-job:4488916437": {
+"s": "sent",
+"t": "2026-11-13"
+},
 "li-job:4489016307": {
 "s": "rejected",
 "t": "2026-11-11"
@@ -14863,6 +14895,10 @@
 "li-job:4489079863": {
 "s": "filtered",
 "t": "2026-11-12"
+},
+"li-job:4489095264": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "li-job:4489096637": {
 "s": "filtered",
@@ -14908,6 +14944,14 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"li-job:4489255244": {
+"s": "filtered",
+"t": "2026-11-13"
+},
+"li-job:4489262642": {
+"s": "rejected",
+"t": "2026-11-13"
+},
 "li-job:4489277160": {
 "s": "rejected",
 "t": "2026-11-12"
@@ -14936,6 +14980,10 @@
 "s": "filtered",
 "t": "2026-11-11"
 },
+"li-job:4489544520": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "li-job:4489622866": {
 "s": "filtered",
 "t": "2026-11-10"
@@ -14947,6 +14995,10 @@
 "li-job:4489929048": {
 "s": "filtered",
 "t": "2026-11-11"
+},
+"li-job:4489931936": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "li-job:4489935832": {
 "s": "rejected",
@@ -15000,6 +15052,14 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"li-job:4490323812": {
+"s": "sent",
+"t": "2026-11-13"
+},
+"li-job:4490332978": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "li-job:4490335990": {
 "s": "rejected",
 "t": "2026-11-12"
@@ -15011,6 +15071,10 @@
 "li-job:4490342820": {
 "s": "filtered",
 "t": "2026-11-12"
+},
+"li-job:4490357020": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "li-job:4490367464": {
 "s": "filtered",
@@ -15031,6 +15095,14 @@
 "li-job:4490520166": {
 "s": "filtered",
 "t": "2026-11-12"
+},
+"li-job:4490588810": {
+"s": "filtered",
+"t": "2026-11-13"
+},
+"li-job:4490598380": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "li-post:7507791510407426048": {
 "s": "filtered",
@@ -15720,6 +15792,10 @@
 "s": "filtered",
 "t": "2026-10-13"
 },
+"tc:ai engineer|yuvalhrtalentagencyandadvisory": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:ai engineer|דגליואסdegelus": {
 "s": "rejected",
 "t": "2026-10-07"
@@ -16400,6 +16476,10 @@
 "s": "filtered",
 "t": "2026-11-08"
 },
+"tc:backend developer ai team|onezerobank": {
+"s": "sent",
+"t": "2026-11-13"
+},
 "tc:backend developer jb 5570|recruitx": {
 "s": "filtered",
 "t": "2026-11-12"
@@ -16783,6 +16863,10 @@
 "tc:co founder chief solutions officer cso|guardianedge": {
 "s": "filtered",
 "t": "2026-10-21"
+},
+"tc:cobol cobol cics developer 37865|מרטנסmertensמקבוצתמלםתים": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:cobol developer for a leading organization 5505|ingima": {
 "s": "filtered",
@@ -17292,6 +17376,10 @@
 "s": "rejected",
 "t": "2026-10-07"
 },
+"tc:deep learning team lead|ai21labs": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:delivery manager|gthsoftware": {
 "s": "filtered",
 "t": "2026-10-28"
@@ -17455,6 +17543,10 @@
 "tc:director of finance and accounting 3966|gefenrecruitmentגפןהשמות": {
 "s": "filtered",
 "t": "2026-10-11"
+},
+"tc:director of marketing and communications|jobgether": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:director of operations procurement travel|similarweb": {
 "s": "filtered",
@@ -17903,6 +17995,10 @@
 "tc:founding engineer|gotfriends": {
 "s": "filtered",
 "t": "2026-11-08"
+},
+"tc:founding full stack engineer autonomous robots|yuvalhrtalentagencyandadvisory": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:founding software engineer skunkworks|aitworldwidelogistics": {
 "s": "sent",
@@ -18560,6 +18656,10 @@
 "s": "filtered",
 "t": "2026-10-20"
 },
+"tc:growth account executive|wiz": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:growth marketing manager recruitment lead|olami": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -19016,6 +19116,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"tc:junior customer success manager|mazebolt": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:junior data analyst|drsrada": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -19059,6 +19163,10 @@
 "tc:junior devops engineer|cyolo": {
 "s": "rejected",
 "t": "2026-10-19"
+},
+"tc:junior devops engineer|lsports": {
+"s": "rejected",
+"t": "2026-11-13"
 },
 "tc:junior devops engineer|snappy": {
 "s": "rejected",
@@ -19492,6 +19600,14 @@
 "s": "sent",
 "t": "2026-11-04"
 },
+"tc:llm engineer|clarotyforhealthcare": {
+"s": "sent",
+"t": "2026-11-13"
+},
+"tc:local technical partner site lead israel|bessservice": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:loss adjuster|ronenpolatlossadjusters": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -19696,6 +19812,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:marketing project manager|gofmanssmartmarketing": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:marketing project specialist|geshemholdings": {
 "s": "filtered",
 "t": "2026-10-25"
@@ -19759,6 +19879,10 @@
 "tc:mlops engineer|tairc": {
 "s": "rejected",
 "t": "2026-09-29"
+},
+"tc:mlops software engineer|oriient": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:motion control rt embedded engineer|servotronixmotioncontrol": {
 "s": "rejected",
@@ -20692,6 +20816,10 @@
 "s": "rejected",
 "t": "2026-11-06"
 },
+"tc:rpa developer uipath|moveosource": {
+"s": "rejected",
+"t": "2026-11-13"
+},
 "tc:rpg developer 36747|מרטנסmertensמקבוצתמלםתים": {
 "s": "rejected",
 "t": "2026-11-09"
@@ -21076,6 +21204,10 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"tc:senior ai software engineer|comblack": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:senior ai software engineer|confidentialcareers": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -21095,6 +21227,10 @@
 "tc:senior algorithm developer computer vision ai|qpoint": {
 "s": "filtered",
 "t": "2026-10-28"
+},
+"tc:senior algorithm developer computer vision מרכז ai גלובלי בתל אביב רמת גן 1132915|svt": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:senior algorithm developer|bizyasmin": {
 "s": "filtered",
@@ -22139,6 +22275,10 @@
 "tc:senior seo manager|catonetworks": {
 "s": "filtered",
 "t": "2026-10-11"
+},
+"tc:senior site reliability gitops engineer|canonical": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:senior software ai engineer|appliedmaterials": {
 "s": "filtered",
