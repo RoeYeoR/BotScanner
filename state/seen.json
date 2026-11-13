@@ -524,6 +524,10 @@
 "s": "sent",
 "t": "2026-10-13"
 },
+"alljobs:8843853": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "alljobs:8844926": {
 "s": "rejected",
 "t": "2026-11-05"
@@ -2472,6 +2476,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"freehire:junior-project-manager-bulls-media-oj6kycnd": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "freehire:junior-project-manager-realplay-2wkmkftk": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -3331,6 +3339,10 @@
 "gh:axonius:8197691003": {
 "s": "filtered",
 "t": "2026-11-07"
+},
+"gh:axonius:8200288003": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "gh:catonetworks:4252047101": {
 "s": "filtered",
@@ -5404,6 +5416,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"gh:payoneer:8344671": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "gh:payoneer:8345420": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -6740,6 +6756,10 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"gh:torq:6261243004": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "gh:transmitsecurity:7565350002": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -7452,6 +7472,10 @@
 "s": "filtered",
 "t": "2026-09-27"
 },
+"gh:via:8766325002": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "gh:via:8766348002": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -7839,6 +7863,14 @@
 "gh:via:8939762002": {
 "s": "filtered",
 "t": "2026-11-12"
+},
+"gh:via:8940943002": {
+"s": "filtered",
+"t": "2026-11-13"
+},
+"gh:via:8940944002": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "gh:wizinc:4004237006": {
 "s": "filtered",
@@ -9028,6 +9060,10 @@
 "s": "rejected",
 "t": "2026-09-28"
 },
+"lever:walkme:2de14961-cbec-489a-ba0b-2784e923859a": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "lever:walkme:3ff0c9af-6dff-4596-b222-b3bf95416356": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -10004,6 +10040,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"li-job:4455785795": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "li-job:4455788926": {
 "s": "rejected",
 "t": "2026-10-24"
@@ -10279,6 +10319,10 @@
 "li-job:4462879520": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"li-job:4462892716": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "li-job:4462900105": {
 "s": "sent",
@@ -11076,6 +11120,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"li-job:4471780247": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "li-job:4471850898": {
 "s": "rejected",
 "t": "2026-09-28"
@@ -11087,6 +11135,10 @@
 "li-job:4471930179": {
 "s": "rejected",
 "t": "2026-09-29"
+},
+"li-job:4471962923": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "li-job:4472033965": {
 "s": "filtered",
@@ -12435,6 +12487,10 @@
 "li-job:4479416735": {
 "s": "filtered",
 "t": "2026-10-21"
+},
+"li-job:4479441188": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "li-job:4479444630": {
 "s": "filtered",
@@ -14676,9 +14732,17 @@
 "s": "rejected",
 "t": "2026-11-12"
 },
+"li-job:4488513016": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "li-job:4488515773": {
 "s": "filtered",
 "t": "2026-11-12"
+},
+"li-job:4488526109": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "li-job:4488530868": {
 "s": "filtered",
@@ -14896,6 +14960,10 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"li-job:4489093434": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "li-job:4489095264": {
 "s": "filtered",
 "t": "2026-11-13"
@@ -14944,8 +15012,16 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"li-job:4489252452": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "li-job:4489255244": {
 "s": "filtered",
+"t": "2026-11-13"
+},
+"li-job:4489260144": {
+"s": "rejected",
 "t": "2026-11-13"
 },
 "li-job:4489262642": {
@@ -15040,6 +15116,14 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"li-job:4490019400": {
+"s": "rejected",
+"t": "2026-11-13"
+},
+"li-job:4490023010": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "li-job:4490028991": {
 "s": "filtered",
 "t": "2026-11-12"
@@ -15072,6 +15156,10 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"li-job:4490343133": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "li-job:4490357020": {
 "s": "filtered",
 "t": "2026-11-13"
@@ -15102,6 +15190,10 @@
 },
 "li-job:4490598380": {
 "s": "filtered",
+"t": "2026-11-13"
+},
+"li-job:4490710604": {
+"s": "rejected",
 "t": "2026-11-13"
 },
 "li-post:7507791510407426048": {
@@ -15812,6 +15904,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"tc:ai gtm engineer|jazz": {
+"s": "rejected",
+"t": "2026-11-13"
+},
 "tc:ai harness engineer|jobgether": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -16027,6 +16123,10 @@
 "tc:ai solutions developer|comblack": {
 "s": "filtered",
 "t": "2026-10-13"
+},
+"tc:ai solutions engineer|confidential": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:ai solutions engineer|sygnia": {
 "s": "sent",
@@ -17016,6 +17116,10 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"tc:corporate secretary india|payoneer": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:creative dsp engineer|vexara": {
 "s": "rejected",
 "t": "2026-11-09"
@@ -17688,6 +17792,10 @@
 "s": "filtered",
 "t": "2026-10-23"
 },
+"tc:engineering compute student|altera": {
+"s": "rejected",
+"t": "2026-11-13"
+},
 "tc:engineering manager partnerships|melio": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -17715,6 +17823,10 @@
 "tc:enterprise account executive florida|axonius": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:enterprise account executive pacnw|axonius": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:enterprise account executive|finout": {
 "s": "filtered",
@@ -18624,6 +18736,10 @@
 "s": "rejected",
 "t": "2026-10-11"
 },
+"tc:graduate student|galileemedicalcenternahariya": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:graduate talent scientist|canonical": {
 "s": "filtered",
 "t": "2026-11-10"
@@ -18855,6 +18971,10 @@
 "tc:inside sales representative|champro": {
 "s": "filtered",
 "t": "2026-10-11"
+},
+"tc:integration developer|comblack": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:integration engineer|payoneer": {
 "s": "filtered",
@@ -19343,6 +19463,10 @@
 "tc:junior project manager air defense systems|mprest": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:junior project manager|bullsmedia": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:junior project manager|realplay": {
 "s": "filtered",
@@ -19896,6 +20020,10 @@
 "s": "filtered",
 "t": "2026-11-10"
 },
+"tc:named accounts regional sales manager socal|torq": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:navigation algorithm developer|starbirdai": {
 "s": "rejected",
 "t": "2026-11-12"
@@ -20075,6 +20203,10 @@
 "tc:phy algorithms senior engineer ai ml|parallelwireless": {
 "s": "filtered",
 "t": "2026-10-23"
+},
+"tc:physical ai engineer robot learning|beewise": {
+"s": "rejected",
+"t": "2026-11-13"
 },
 "tc:physical design engineering student|intel": {
 "s": "rejected",
@@ -21100,6 +21232,10 @@
 "s": "filtered",
 "t": "2026-11-10"
 },
+"tc:senior ai engineer and agentic platforms network architecture|nvidia": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:senior ai engineer cortex xsoar xsiam|paloaltonetworks": {
 "s": "filtered",
 "t": "2026-10-28"
@@ -21288,6 +21424,10 @@
 "s": "filtered",
 "t": "2026-10-25"
 },
+"tc:senior applied scientist personalization personalization strategic initiatives science|amazon": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:senior applied scientist|truelogicai": {
 "s": "filtered",
 "t": "2026-10-26"
@@ -21307,6 +21447,10 @@
 "tc:senior backend developer java|appliedmaterials": {
 "s": "filtered",
 "t": "2026-11-06"
+},
+"tc:senior backend developer python|aisap": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:senior backend developer|payoneer": {
 "s": "filtered",
@@ -21400,6 +21544,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:senior backend engineer|rhinofederatedcomputing": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:senior backend engineer|rubrik": {
 "s": "filtered",
 "t": "2026-10-24"
@@ -21491,6 +21639,10 @@
 "tc:senior c sw engineer|iaiaerospaceindustries": {
 "s": "filtered",
 "t": "2026-10-24"
+},
+"tc:senior cloud applications engineer hybrid|akamai": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:senior compliance product manager|gthsoftware": {
 "s": "filtered",
@@ -22380,6 +22532,10 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"tc:senior software engineer cato apps team ai|catonetworks": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:senior software engineer chip design|nvidia": {
 "s": "filtered",
 "t": "2026-10-24"
@@ -22588,6 +22744,10 @@
 "s": "filtered",
 "t": "2026-10-25"
 },
+"tc:senior software engineer|flōoptics": {
+"s": "filtered",
+"t": "2026-11-13"
+},
 "tc:senior software engineer|jfrog": {
 "s": "filtered",
 "t": "2026-11-12"
@@ -22767,6 +22927,10 @@
 "tc:senior vice president global solution advisory|walkme": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"tc:senior vice president of sales asia pacific japan apj|walkme": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:senior vision algorithm engineer|uveye": {
 "s": "filtered",
@@ -23635,6 +23799,10 @@
 "tc:student developer sap btp ccs|sap": {
 "s": "rejected",
 "t": "2026-10-11"
+},
+"tc:student inspector|waxmangroup": {
+"s": "filtered",
+"t": "2026-11-13"
 },
 "tc:student position engineer for applications team|siemensdigitalindustriessoftware": {
 "s": "rejected",
