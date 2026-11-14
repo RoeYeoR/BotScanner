@@ -9504,6 +9504,10 @@
 "s": "sent",
 "t": "2026-09-29"
 },
+"li-job:4418919560": {
+"s": "filtered",
+"t": "2026-11-14"
+},
 "li-job:4419004926": {
 "s": "filtered",
 "t": "2026-10-28"
@@ -10111,6 +10115,10 @@
 "li-job:4455905865": {
 "s": "filtered",
 "t": "2026-10-24"
+},
+"li-job:4455907039": {
+"s": "filtered",
+"t": "2026-11-14"
 },
 "li-job:4455907127": {
 "s": "sent",
@@ -13768,6 +13776,10 @@
 "s": "filtered",
 "t": "2026-10-28"
 },
+"li-job:4484378602": {
+"s": "filtered",
+"t": "2026-11-14"
+},
 "li-job:4484390239": {
 "s": "filtered",
 "t": "2026-11-12"
@@ -14804,6 +14816,10 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"li-job:4488598810": {
+"s": "filtered",
+"t": "2026-11-14"
+},
 "li-job:4488667385": {
 "s": "rejected",
 "t": "2026-11-11"
@@ -14984,9 +15000,21 @@
 "s": "filtered",
 "t": "2026-11-09"
 },
+"li-job:4488904953": {
+"s": "rejected",
+"t": "2026-11-14"
+},
 "li-job:4488916437": {
 "s": "sent",
 "t": "2026-11-13"
+},
+"li-job:4488917482": {
+"s": "filtered",
+"t": "2026-11-14"
+},
+"li-job:4488979745": {
+"s": "filtered",
+"t": "2026-11-14"
 },
 "li-job:4489016307": {
 "s": "rejected",
@@ -15080,6 +15108,22 @@
 "s": "rejected",
 "t": "2026-11-12"
 },
+"li-job:4489285080": {
+"s": "filtered",
+"t": "2026-11-14"
+},
+"li-job:4489319892": {
+"s": "filtered",
+"t": "2026-11-14"
+},
+"li-job:4489338586": {
+"s": "filtered",
+"t": "2026-11-14"
+},
+"li-job:4489341393": {
+"s": "sent",
+"t": "2026-11-14"
+},
 "li-job:4489432647": {
 "s": "filtered",
 "t": "2026-11-10"
@@ -15112,9 +15156,17 @@
 "s": "filtered",
 "t": "2026-11-14"
 },
+"li-job:4489575829": {
+"s": "filtered",
+"t": "2026-11-14"
+},
 "li-job:4489622866": {
 "s": "filtered",
 "t": "2026-11-10"
+},
+"li-job:4489887385": {
+"s": "filtered",
+"t": "2026-11-14"
 },
 "li-job:4489928066": {
 "s": "rejected",
@@ -15266,6 +15318,18 @@
 },
 "li-job:4490761264": {
 "s": "rejected",
+"t": "2026-11-14"
+},
+"li-job:4491065937": {
+"s": "filtered",
+"t": "2026-11-14"
+},
+"li-job:4491073571": {
+"s": "filtered",
+"t": "2026-11-14"
+},
+"li-job:4491076457": {
+"s": "filtered",
 "t": "2026-11-14"
 },
 "li-post:7507791510407426048": {
@@ -15704,6 +15768,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:agentic software engineer|nuvei": {
+"s": "filtered",
+"t": "2026-11-14"
+},
 "tc:ai agent builder|payoneer": {
 "s": "sent",
 "t": "2026-10-20"
@@ -16076,6 +16144,10 @@
 "s": "rejected",
 "t": "2026-09-29"
 },
+"tc:ai platform software engineer team leader|clarotyforhealthcare": {
+"s": "filtered",
+"t": "2026-11-14"
+},
 "tc:ai platform software engineer|drivenets": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -16247,6 +16319,10 @@
 "tc:ai transformation eng|sensos": {
 "s": "sent",
 "t": "2026-11-04"
+},
+"tc:ai transformation product manager|appliedmaterials": {
+"s": "filtered",
+"t": "2026-11-14"
 },
 "tc:algorithm developer computer vision image processing|nova": {
 "s": "rejected",
@@ -16751,6 +16827,10 @@
 "tc:backend node js developer|abra": {
 "s": "rejected",
 "t": "2026-10-25"
+},
+"tc:backend platform engineer|clarotyforhealthcare": {
+"s": "rejected",
+"t": "2026-11-14"
 },
 "tc:backend software developer|checkpointsoftware": {
 "s": "rejected",
@@ -18640,6 +18720,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"tc:full stack team lead|exodigo": {
+"s": "filtered",
+"t": "2026-11-14"
+},
 "tc:full stack team lead|jeenai": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -18731,6 +18815,10 @@
 "tc:genai security researcher|aliceformerlyactivefence": {
 "s": "filtered",
 "t": "2026-11-08"
+},
+"tc:general counsel remote|canonical": {
+"s": "filtered",
+"t": "2026-11-14"
 },
 "tc:generative ai developer|yaelkorentec": {
 "s": "filtered",
@@ -18956,6 +19044,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:head of product ai therapy|ourritual": {
+"s": "filtered",
+"t": "2026-11-14"
+},
 "tc:head of real estate|discountbankבנקדיסקונט": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -19131,6 +19223,10 @@
 "tc:is qa engineer|jfrog": {
 "s": "filtered",
 "t": "2026-10-21"
+},
+"tc:it helpdesk technician|orian": {
+"s": "filtered",
+"t": "2026-11-14"
 },
 "tc:it infrastructure cloud engineer|moonactive": {
 "s": "rejected",
@@ -19748,6 +19844,10 @@
 "s": "filtered",
 "t": "2026-10-22"
 },
+"tc:junior web developer entry level|signalz": {
+"s": "sent",
+"t": "2026-11-14"
+},
 "tc:junior wireless soc design verification engineer|apple": {
 "s": "filtered",
 "t": "2026-11-09"
@@ -19763,6 +19863,10 @@
 "tc:lab technician optical m f 7 00am 3 30pm 3 30pm 12 00am|abbopticalgroup": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:lead backend software engineer architect|walterbacon": {
+"s": "filtered",
+"t": "2026-11-14"
 },
 "tc:lead c software engineer|appliedmaterials": {
 "s": "filtered",
@@ -20820,6 +20924,10 @@
 "s": "rejected",
 "t": "2026-10-13"
 },
+"tc:quantitative developer java|millennium": {
+"s": "filtered",
+"t": "2026-11-14"
+},
 "tc:quantitative developer|worldquant": {
 "s": "sent",
 "t": "2026-10-28"
@@ -21219,6 +21327,10 @@
 "tc:sdk eth software engineer networking|nvidia": {
 "s": "rejected",
 "t": "2026-10-20"
+},
+"tc:security data analyst|clarotyforhealthcare": {
+"s": "filtered",
+"t": "2026-11-14"
 },
 "tc:security engineer product production infrastructure|wiz": {
 "s": "filtered",
@@ -22092,6 +22204,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:senior full stack engineer|exodigo": {
+"s": "filtered",
+"t": "2026-11-14"
+},
 "tc:senior full stack engineer|locusview": {
 "s": "filtered",
 "t": "2026-11-08"
@@ -22468,6 +22584,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:senior product manager|korroai": {
+"s": "filtered",
+"t": "2026-11-14"
+},
 "tc:senior product manager|taboola": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -22567,6 +22687,10 @@
 "tc:senior software developer|nvidia": {
 "s": "filtered",
 "t": "2026-10-20"
+},
+"tc:senior software development engineer aws agentic ai|amazonwebservicesaws": {
+"s": "filtered",
+"t": "2026-11-14"
 },
 "tc:senior software development engineer aws elasticache elasticache|amazonwebservicesaws": {
 "s": "filtered",
@@ -24615,6 +24739,10 @@
 "tc:מנהל ת חשבונות ג וניור|מעוףתחוםפיננסי": {
 "s": "filtered",
 "t": "2026-10-11"
+},
+"tc:מנהל ת חשבונות חברת נדל ן תל אביב|cityandmore": {
+"s": "filtered",
+"t": "2026-11-14"
 },
 "tc:מנהל ת לוגיסטיקה nono group|nonogroup": {
 "s": "filtered",
