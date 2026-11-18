@@ -1088,6 +1088,10 @@
 "s": "rejected",
 "t": "2026-11-16"
 },
+"alljobs:8899173": {
+"s": "rejected",
+"t": "2026-11-18"
+},
 "alljobs:8899377": {
 "s": "filtered",
 "t": "2026-11-15"
@@ -1119,6 +1123,10 @@
 "alljobs:8902384": {
 "s": "filtered",
 "t": "2026-11-16"
+},
+"alljobs:8902695": {
+"s": "filtered",
+"t": "2026-11-18"
 },
 "alljobs:8902834": {
 "s": "rejected",
@@ -1166,6 +1174,10 @@
 },
 "alljobs:8906241": {
 "s": "filtered",
+"t": "2026-11-18"
+},
+"alljobs:8906857": {
+"s": "sent",
 "t": "2026-11-18"
 },
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
@@ -2372,6 +2384,10 @@
 "s": "rejected",
 "t": "2026-10-28"
 },
+"freehire:data-tagging-uveye-4ihtcmw7": {
+"s": "filtered",
+"t": "2026-11-18"
+},
 "freehire:deep-learning-algorithm-engineer-imagen-ai-vcrrxomc": {
 "s": "rejected",
 "t": "2026-09-28"
@@ -2684,6 +2700,10 @@
 "s": "rejected",
 "t": "2026-09-29"
 },
+"freehire:junior-electronics-technician-in-production-acs-motion-control-nj76xy4x": {
+"s": "filtered",
+"t": "2026-11-18"
+},
 "freehire:junior-embedded-software-engineer-robotics-platforms-temporary-maytronics-xwlmvq5t": {
 "s": "filtered",
 "t": "2026-09-29"
@@ -2712,9 +2732,17 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"freehire:junior-in-house-content-creator-ugc-specialist-guardio-ewnemg7k": {
+"s": "filtered",
+"t": "2026-11-18"
+},
 "freehire:junior-it-inmanage-mwqemtrp": {
 "s": "filtered",
 "t": "2026-11-17"
+},
+"freehire:junior-it-inmanage-ojhq7zx3": {
+"s": "filtered",
+"t": "2026-11-18"
 },
 "freehire:junior-it-specialist-245096-experis-israel-7nbtb3qv": {
 "s": "filtered",
@@ -2796,6 +2824,10 @@
 "s": "rejected",
 "t": "2026-10-25"
 },
+"freehire:junior-qa-engineer-manual-cust2mate-x2shfz7l": {
+"s": "rejected",
+"t": "2026-11-18"
+},
 "freehire:junior-qa-inmanage-zd4dzsrp": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -2843,6 +2875,10 @@
 "freehire:junior-software-engineer-guardz-laijkl4x": {
 "s": "sent",
 "t": "2026-10-21"
+},
+"freehire:junior-software-test-practical-engineer-imagry-rfmmnrtq": {
+"s": "rejected",
+"t": "2026-11-18"
 },
 "freehire:junior-switch-system-validation-engineer-xsight-labs-25cf6asb": {
 "s": "filtered",
@@ -2955,6 +2991,10 @@
 "freehire:ml-engineer-cyera-ux3kv3nt": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"freehire:ml-engineer-jobgether-4iuszqbf": {
+"s": "rejected",
+"t": "2026-11-18"
 },
 "freehire:mnhl-t-pvp-ap-g-v-mlvn-mshrh-mlah-rhvbvt-estee-lauder-cxhhgzvn": {
 "s": "filtered",
@@ -3240,7 +3280,15 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"freehire:tkhnay-hndsay-ahzkh-lm-rkhvt-yytsvr-mtkdmvt-vishay-precision-group-v2h3p6rc": {
+"s": "filtered",
+"t": "2026-11-18"
+},
 "freehire:transfer-pricing-consultant-jb-674-pwc-israel-rbsjq2sm": {
+"s": "filtered",
+"t": "2026-11-18"
+},
+"freehire:treasury-analyst-check-point-software-technologies-3pfdrgex": {
 "s": "filtered",
 "t": "2026-11-18"
 },
@@ -6960,6 +7008,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"gh:taboola:8242964": {
+"s": "filtered",
+"t": "2026-11-18"
+},
 "gh:taboola:8242968": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -7257,6 +7309,18 @@
 "t": "2026-11-17"
 },
 "gh:torq:6264880004": {
+"s": "filtered",
+"t": "2026-11-18"
+},
+"gh:torq:6265435004": {
+"s": "filtered",
+"t": "2026-11-18"
+},
+"gh:torq:6265557004": {
+"s": "filtered",
+"t": "2026-11-18"
+},
+"gh:torq:6265594004": {
 "s": "filtered",
 "t": "2026-11-18"
 },
@@ -9139,6 +9203,10 @@
 "gh:wizinc:4728651006": {
 "s": "filtered",
 "t": "2026-11-11"
+},
+"gh:wizinc:4730112006": {
+"s": "filtered",
+"t": "2026-11-18"
 },
 "gh:yotpo:6879751": {
 "s": "filtered",
@@ -16324,6 +16392,14 @@
 "s": "rejected",
 "t": "2026-11-17"
 },
+"li-job:4491860529": {
+"s": "rejected",
+"t": "2026-11-18"
+},
+"li-job:4491876597": {
+"s": "rejected",
+"t": "2026-11-18"
+},
 "li-job:4492016783": {
 "s": "filtered",
 "t": "2026-11-18"
@@ -18984,6 +19060,10 @@
 "s": "rejected",
 "t": "2026-09-29"
 },
+"tc:data tagging|uveye": {
+"s": "filtered",
+"t": "2026-11-18"
+},
 "tc:data team lead|similarweb": {
 "s": "filtered",
 "t": "2026-11-09"
@@ -20132,6 +20212,10 @@
 "s": "sent",
 "t": "2026-10-22"
 },
+"tc:full stack engineer|riskified": {
+"s": "rejected",
+"t": "2026-11-18"
+},
 "tc:full stack engineer|scaleops": {
 "s": "rejected",
 "t": "2026-11-12"
@@ -20524,6 +20608,10 @@
 "s": "filtered",
 "t": "2026-10-20"
 },
+"tc:head of ad tech development|taboola": {
+"s": "filtered",
+"t": "2026-11-18"
+},
 "tc:head of ai data science 26035|yaelgroup": {
 "s": "filtered",
 "t": "2026-11-15"
@@ -20579,6 +20667,10 @@
 "tc:head of operations multi branch restaurants|jobgether": {
 "s": "filtered",
 "t": "2026-09-30"
+},
+"tc:head of partner marketing|wiz": {
+"s": "filtered",
+"t": "2026-11-18"
 },
 "tc:head of pricing maternity cover|appsflyer": {
 "s": "filtered",
@@ -21104,6 +21196,10 @@
 "s": "rejected",
 "t": "2026-09-29"
 },
+"tc:junior electronics technician in production|acsmotioncontrol": {
+"s": "filtered",
+"t": "2026-11-18"
+},
 "tc:junior embedded c developer|yaelkorentec": {
 "s": "rejected",
 "t": "2026-09-28"
@@ -21196,6 +21292,10 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"tc:junior in house content creator ugc specialist|guardio": {
+"s": "filtered",
+"t": "2026-11-18"
+},
 "tc:junior infrastructure software engineer|דיאלוג": {
 "s": "rejected",
 "t": "2026-11-05"
@@ -21214,6 +21314,14 @@
 },
 "tc:junior it specialist 245096|experis": {
 "s": "filtered",
+"t": "2026-11-18"
+},
+"tc:junior it|inmanage": {
+"s": "filtered",
+"t": "2026-11-18"
+},
+"tc:junior java developer ai|sqlink": {
+"s": "sent",
 "t": "2026-11-18"
 },
 "tc:junior java developer|confidental": {
@@ -21328,6 +21436,10 @@
 "s": "rejected",
 "t": "2026-10-25"
 },
+"tc:junior qa engineer manual|cust2mate": {
+"s": "rejected",
+"t": "2026-11-18"
+},
 "tc:junior qa tester automation|browzwear": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -21423,6 +21535,10 @@
 "tc:junior software linux integration engineer os team|mobileye": {
 "s": "rejected",
 "t": "2026-11-09"
+},
+"tc:junior software test practical engineer|imagry": {
+"s": "rejected",
+"t": "2026-11-18"
 },
 "tc:junior supply chain planner|oddity": {
 "s": "filtered",
@@ -21875,6 +21991,10 @@
 "tc:ml engineer|cyera": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:ml engineer|jobgether": {
+"s": "rejected",
+"t": "2026-11-18"
 },
 "tc:ml software engineer data plane|annapurnalabs": {
 "s": "rejected",
@@ -22836,6 +22956,10 @@
 "s": "filtered",
 "t": "2026-11-10"
 },
+"tc:regional sales manager france|torq": {
+"s": "filtered",
+"t": "2026-11-18"
+},
 "tc:regional sales manager sled midwest|torq": {
 "s": "filtered",
 "t": "2026-11-10"
@@ -22988,6 +23112,10 @@
 "s": "filtered",
 "t": "2026-11-08"
 },
+"tc:sales engineer federal sales|torq": {
+"s": "filtered",
+"t": "2026-11-18"
+},
 "tc:sales engineer madrid|catonetworks": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -22995,6 +23123,10 @@
 "tc:sales engineer nantes|catonetworks": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"tc:sales engineer socal|torq": {
+"s": "filtered",
+"t": "2026-11-18"
 },
 "tc:sales engineer|catonetworks": {
 "s": "filtered",
@@ -25508,6 +25640,10 @@
 "s": "rejected",
 "t": "2026-11-07"
 },
+"tc:software engineer iii waze|google": {
+"s": "rejected",
+"t": "2026-11-18"
+},
 "tc:software engineer in exposure analysis and response exar|akamai": {
 "s": "sent",
 "t": "2026-10-23"
@@ -26364,6 +26500,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:treasury analyst|checkpointsoftware": {
+"s": "filtered",
+"t": "2026-11-18"
+},
 "tc:treasury analyst|payoneer": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -26508,6 +26648,10 @@
 "s": "rejected",
 "t": "2026-11-18"
 },
+"tc:דרוש ה backend developer עבור חברת cyber בהרצליה פיתוח|techtalent": {
+"s": "rejected",
+"t": "2026-11-18"
+},
 "tc:דרוש ה devops engineer llm לחטיבת ai בהראל|הראלביטוחופיננסים": {
 "s": "rejected",
 "t": "2026-10-07"
@@ -26607,6 +26751,10 @@
 "tc:חשב ת nono group|nonogroup": {
 "s": "filtered",
 "t": "2026-11-12"
+},
+"tc:טכנאי הנדסאי אחזקה למערכות ייצור מתקדמות|vishayprecisiongroup": {
+"s": "filtered",
+"t": "2026-11-18"
 },
 "tc:ל yit דרוש ה בודק ת qa ג וניור ית עם ניסיון בבדיקות web|ידיעותאחרונות": {
 "s": "rejected",
@@ -26723,6 +26871,10 @@
 "tc:מהנדס ת תוכנה אפליקציות rt|iaiaerospaceindustries": {
 "s": "filtered",
 "t": "2026-10-24"
+},
+"tc:מהנדסים ות ג וניור מתחילים את הקריירה בביצוע ישר בלב הפרויקט|אלעדגיוסוהשמה": {
+"s": "filtered",
+"t": "2026-11-18"
 },
 "tc:מומחה ai|iaiaerospaceindustries": {
 "s": "rejected",
