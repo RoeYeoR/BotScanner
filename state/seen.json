@@ -1192,6 +1192,18 @@
 "s": "filtered",
 "t": "2026-11-19"
 },
+"alljobs:8909144": {
+"s": "filtered",
+"t": "2026-11-19"
+},
+"alljobs:8909261": {
+"s": "filtered",
+"t": "2026-11-19"
+},
+"alljobs:8909337": {
+"s": "rejected",
+"t": "2026-11-19"
+},
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -1980,6 +1992,10 @@
 "s": "rejected",
 "t": "2026-11-04"
 },
+"drushim:38897316": {
+"s": "rejected",
+"t": "2026-11-19"
+},
 "drushim:38901325": {
 "s": "rejected",
 "t": "2026-11-04"
@@ -2064,6 +2080,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"drushim:38985685": {
+"s": "rejected",
+"t": "2026-11-19"
+},
 "drushim:38998662": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -2135,6 +2155,10 @@
 "drushim:39063927": {
 "s": "filtered",
 "t": "2026-11-11"
+},
+"drushim:39064155": {
+"s": "sent",
+"t": "2026-11-19"
 },
 "drushim:39069247": {
 "s": "filtered",
@@ -2359,6 +2383,10 @@
 "freehire:computer-vision-engineer-aerial-autonomy-eyesatop-gluwen2z": {
 "s": "filtered",
 "t": "2026-10-27"
+},
+"freehire:computer-vision-engineer-drs-rada-technologies-jdc3zxli": {
+"s": "rejected",
+"t": "2026-11-19"
 },
 "freehire:computer-vision-engineer-exodigo-uldltipg": {
 "s": "filtered",
@@ -2664,6 +2692,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"freehire:junior-ai-implementation-enablement-specialist-1007786-elad-software-systems-j4xr4ut5": {
+"s": "rejected",
+"t": "2026-11-19"
+},
 "freehire:junior-ai-implementation-specialist-enlight-ei4ob3v4": {
 "s": "filtered",
 "t": "2026-11-16"
@@ -2700,6 +2732,10 @@
 "s": "filtered",
 "t": "2026-09-29"
 },
+"freehire:junior-construction-project-manager-manpower-tbo-israel-qoouv5ne": {
+"s": "filtered",
+"t": "2026-11-19"
+},
 "freehire:junior-content-editorial-manager-boldwin-r3arfiwv": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -2719,6 +2755,10 @@
 "freehire:junior-data-analyst-drs-rada-technologies-vum7o7lq": {
 "s": "filtered",
 "t": "2026-10-11"
+},
+"freehire:junior-data-engineer-entry-level-career-path-leading-to-future-employment-infinitylabs-r-d-zvictvch": {
+"s": "rejected",
+"t": "2026-11-19"
 },
 "freehire:junior-data-scientist-mize-vi4ulakv": {
 "s": "rejected",
@@ -2915,6 +2955,10 @@
 "freehire:junior-software-developer-nanox-j6trye2w": {
 "s": "sent",
 "t": "2026-10-19"
+},
+"freehire:junior-software-engineer-ai-driven-development-career-path-haifa-infinitylabs-r-d-lg6wxls3": {
+"s": "rejected",
+"t": "2026-11-19"
 },
 "freehire:junior-software-engineer-entry-level-career-path-haifa-northern-israel-infinitylabs-r-d-7v4lm7jy": {
 "s": "rejected",
@@ -3695,6 +3739,14 @@
 "gh:appsflyer:8949591002": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"gh:appsflyer:8951220002": {
+"s": "filtered",
+"t": "2026-11-19"
+},
+"gh:appsflyer:8951255002": {
+"s": "filtered",
+"t": "2026-11-19"
 },
 "gh:axonius:7699687003": {
 "s": "filtered",
@@ -4556,6 +4608,10 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"gh:catonetworks:5041536101": {
+"s": "filtered",
+"t": "2026-11-19"
+},
 "gh:forter:6347082002": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -4719,6 +4775,10 @@
 "gh:forter:8932731002": {
 "s": "filtered",
 "t": "2026-11-06"
+},
+"gh:forter:8935945002": {
+"s": "filtered",
+"t": "2026-11-19"
 },
 "gh:jfrog:6638800": {
 "s": "filtered",
@@ -8524,6 +8584,10 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"gh:via:8951205002": {
+"s": "filtered",
+"t": "2026-11-19"
+},
 "gh:wizinc:4004237006": {
 "s": "filtered",
 "t": "2026-10-13"
@@ -9199,6 +9263,10 @@
 "gh:wizinc:4721157006": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"gh:wizinc:4721409006": {
+"s": "filtered",
+"t": "2026-11-19"
 },
 "gh:wizinc:4721575006": {
 "s": "filtered",
@@ -14268,6 +14336,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"li-job:4483060895": {
+"s": "sent",
+"t": "2026-11-19"
+},
 "li-job:4483136503": {
 "s": "filtered",
 "t": "2026-10-24"
@@ -14492,6 +14564,10 @@
 "s": "sent",
 "t": "2026-11-09"
 },
+"li-job:4483898372": {
+"s": "rejected",
+"t": "2026-11-19"
+},
 "li-job:4484049075": {
 "s": "filtered",
 "t": "2026-10-28"
@@ -14579,6 +14655,10 @@
 "li-job:4484699343": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"li-job:4484706316": {
+"s": "sent",
+"t": "2026-11-19"
 },
 "li-job:4484917934": {
 "s": "filtered",
@@ -16524,6 +16604,22 @@
 "s": "filtered",
 "t": "2026-11-17"
 },
+"li-job:4491619541": {
+"s": "filtered",
+"t": "2026-11-19"
+},
+"li-job:4491621365": {
+"s": "filtered",
+"t": "2026-11-19"
+},
+"li-job:4491626001": {
+"s": "rejected",
+"t": "2026-11-19"
+},
+"li-job:4491627401": {
+"s": "filtered",
+"t": "2026-11-19"
+},
 "li-job:4491718566": {
 "s": "filtered",
 "t": "2026-11-17"
@@ -16577,6 +16673,14 @@
 "t": "2026-11-19"
 },
 "li-job:4492149032": {
+"s": "filtered",
+"t": "2026-11-19"
+},
+"li-job:4492174600": {
+"s": "filtered",
+"t": "2026-11-19"
+},
+"li-job:4492196031": {
 "s": "filtered",
 "t": "2026-11-19"
 },
@@ -18352,6 +18456,10 @@
 "s": "filtered",
 "t": "2026-11-15"
 },
+"tc:back end developer|sela": {
+"s": "filtered",
+"t": "2026-11-19"
+},
 "tc:back end developer|varolio": {
 "s": "rejected",
 "t": "2026-10-28"
@@ -18903,6 +19011,10 @@
 "tc:computer vision engineer|corephotonics": {
 "s": "filtered",
 "t": "2026-11-10"
+},
+"tc:computer vision engineer|drsrada": {
+"s": "rejected",
+"t": "2026-11-19"
 },
 "tc:computer vision engineer|exodigo": {
 "s": "filtered",
@@ -19472,6 +19584,10 @@
 "s": "rejected",
 "t": "2026-10-28"
 },
+"tc:devops engineer|catonetworks": {
+"s": "filtered",
+"t": "2026-11-19"
+},
 "tc:devops engineer|gness": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -19892,6 +20008,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:executive assistant cto product|wiz": {
+"s": "filtered",
+"t": "2026-11-19"
+},
 "tc:experience python developer|mobileye": {
 "s": "sent",
 "t": "2026-11-09"
@@ -20048,6 +20168,10 @@
 "s": "rejected",
 "t": "2026-10-24"
 },
+"tc:forward deployed engineering|moblers": {
+"s": "rejected",
+"t": "2026-11-19"
+},
 "tc:forward deployed engineer|allstarsit": {
 "s": "filtered",
 "t": "2026-11-17"
@@ -20127,6 +20251,10 @@
 "tc:frontend developer|lawyal": {
 "s": "rejected",
 "t": "2026-10-25"
+},
+"tc:frontend developer|sela": {
+"s": "filtered",
+"t": "2026-11-19"
 },
 "tc:frontend engineer|ergonextinsurance": {
 "s": "rejected",
@@ -20232,6 +20360,10 @@
 "s": "rejected",
 "t": "2026-11-05"
 },
+"tc:full stack developer maternity leave replacement 8 months|earnix": {
+"s": "sent",
+"t": "2026-11-19"
+},
 "tc:full stack developer mid level|calmark": {
 "s": "rejected",
 "t": "2026-10-25"
@@ -20239,6 +20371,10 @@
 "tc:full stack developer net nodejs angular|codevalue": {
 "s": "filtered",
 "t": "2026-10-20"
+},
+"tc:full stack developer net react|moveosource": {
+"s": "filtered",
+"t": "2026-11-19"
 },
 "tc:full stack developer php laravel react|moveosource": {
 "s": "filtered",
@@ -21292,6 +21428,10 @@
 "s": "sent",
 "t": "2026-10-13"
 },
+"tc:junior ai implementation enablement specialist 1007786|eladsoftwaresystems": {
+"s": "rejected",
+"t": "2026-11-19"
+},
 "tc:junior ai implementation specialist|enlight": {
 "s": "filtered",
 "t": "2026-11-16"
@@ -21388,6 +21528,10 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"tc:junior construction project manager|manpowertbo": {
+"s": "filtered",
+"t": "2026-11-19"
+},
 "tc:junior content editorial manager|boldwin": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -21415,6 +21559,10 @@
 "tc:junior data analyst|drsrada": {
 "s": "filtered",
 "t": "2026-10-11"
+},
+"tc:junior data engineer entry level career path leading to future employment|infinitylabsrd": {
+"s": "rejected",
+"t": "2026-11-19"
 },
 "tc:junior data operations|thingortwo": {
 "s": "filtered",
@@ -21779,6 +21927,10 @@
 "tc:junior software developer|nanox": {
 "s": "sent",
 "t": "2026-10-19"
+},
+"tc:junior software engineer ai driven development career path haifa|infinitylabsrd": {
+"s": "rejected",
+"t": "2026-11-19"
 },
 "tc:junior software engineer career path for natural sciences graduates|infinitylabsrd": {
 "s": "sent",
@@ -22579,6 +22731,10 @@
 "tc:platform enablement ai engineer|payoneer": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"tc:pre post sales engineer|goldjobsמביניםבאנשים": {
+"s": "filtered",
+"t": "2026-11-19"
 },
 "tc:pre sales ai consultant|walkme": {
 "s": "filtered",
@@ -23396,9 +23552,17 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:sales development representative maternity leave cover|appsflyer": {
+"s": "filtered",
+"t": "2026-11-19"
+},
 "tc:sales development representative tel aviv|agora": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:sales development representative|appsflyer": {
+"s": "filtered",
+"t": "2026-11-19"
 },
 "tc:sales development representative|catonetworks": {
 "s": "filtered",
@@ -25464,6 +25628,10 @@
 "s": "filtered",
 "t": "2026-10-13"
 },
+"tc:senior solutions consultant|forter": {
+"s": "filtered",
+"t": "2026-11-19"
+},
 "tc:senior solutions engineer israel remote|grafanalabs": {
 "s": "filtered",
 "t": "2026-10-24"
@@ -26012,6 +26180,10 @@
 "s": "filtered",
 "t": "2026-09-29"
 },
+"tc:software engineer lll cloud machine learning compute services|google": {
+"s": "rejected",
+"t": "2026-11-19"
+},
 "tc:software engineer mid backend ai engineer|nielseniq": {
 "s": "rejected",
 "t": "2026-10-11"
@@ -26156,9 +26328,17 @@
 "s": "sent",
 "t": "2026-10-19"
 },
+"tc:software engineer|genesys": {
+"s": "filtered",
+"t": "2026-11-19"
+},
 "tc:software engineer|gotfriends": {
 "s": "filtered",
 "t": "2026-10-25"
+},
+"tc:software engineer|harmaninternational": {
+"s": "sent",
+"t": "2026-11-19"
 },
 "tc:software engineer|harmony": {
 "s": "filtered",
