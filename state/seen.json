@@ -2368,6 +2368,10 @@
 "s": "filtered",
 "t": "2026-10-23"
 },
+"freehire:ciso-as-a-service-intensity-global-group-rgqylgai": {
+"s": "filtered",
+"t": "2026-11-21"
+},
 "freehire:civil-laborer-finish-excavating-fa2uvwgc": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -17356,9 +17360,21 @@
 "s": "filtered",
 "t": "2026-11-20"
 },
+"li-post:7527390532319440896": {
+"s": "filtered",
+"t": "2026-11-21"
+},
+"li-post:7527417495138484224": {
+"s": "filtered",
+"t": "2026-11-21"
+},
 "li-post:7527438192132923392": {
 "s": "rejected",
 "t": "2026-11-16"
+},
+"li-post:7527614036562042880": {
+"s": "filtered",
+"t": "2026-11-21"
 },
 "li-post:7527644508759678976": {
 "s": "filtered",
@@ -17435,6 +17451,14 @@
 "li-post:7529003008689610770": {
 "s": "rejected",
 "t": "2026-11-20"
+},
+"li-post:7529406027042209792": {
+"s": "filtered",
+"t": "2026-11-21"
+},
+"li-post:7529499380928704512": {
+"s": "rejected",
+"t": "2026-11-21"
 },
 "tc:2026 graduate software dev engineer|amazonwebservicesaws": {
 "s": "sent",
@@ -19087,6 +19111,10 @@
 "tc:chip validation software engineer|annapurnalabs": {
 "s": "filtered",
 "t": "2026-10-23"
+},
+"tc:ciso as a service|intensityglobalgroup": {
+"s": "filtered",
+"t": "2026-11-21"
 },
 "tc:ciso information security cybersecurity manager 5521|ingima": {
 "s": "filtered",
