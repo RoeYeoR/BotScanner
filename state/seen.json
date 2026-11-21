@@ -2608,6 +2608,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"freehire:fullstack-engineer-ai-product-we-are-tims-xna3abmw": {
+"s": "sent",
+"t": "2026-11-21"
+},
 "freehire:fy27-intern-fpga-intern-hod-hasharon-israel-qualcomm-xu6alzjy": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -2803,6 +2807,10 @@
 "freehire:junior-developer-issue-resolution-morning-7yumdt26": {
 "s": "rejected",
 "t": "2026-09-29"
+},
+"freehire:junior-devops-engineer-cyabra-2zjq5t6w": {
+"s": "rejected",
+"t": "2026-11-21"
 },
 "freehire:junior-devops-engineer-cyolo-qz2vgohz": {
 "s": "rejected",
@@ -10288,6 +10296,10 @@
 "s": "filtered",
 "t": "2026-10-24"
 },
+"li-job:4412563583": {
+"s": "rejected",
+"t": "2026-11-21"
+},
 "li-job:4412669616": {
 "s": "rejected",
 "t": "2026-10-23"
@@ -11463,6 +11475,10 @@
 "li-job:4466197878": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"li-job:4466247393": {
+"s": "filtered",
+"t": "2026-11-21"
 },
 "li-job:4466253596": {
 "s": "rejected",
@@ -12975,6 +12991,10 @@
 "li-job:4477913064": {
 "s": "filtered",
 "t": "2026-10-13"
+},
+"li-job:4477968625": {
+"s": "filtered",
+"t": "2026-11-21"
 },
 "li-job:4477971688": {
 "s": "filtered",
@@ -14724,6 +14744,10 @@
 "s": "filtered",
 "t": "2026-11-19"
 },
+"li-job:4484586224": {
+"s": "filtered",
+"t": "2026-11-21"
+},
 "li-job:4484644279": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -14772,6 +14796,10 @@
 "s": "sent",
 "t": "2026-11-19"
 },
+"li-job:4484861038": {
+"s": "sent",
+"t": "2026-11-21"
+},
 "li-job:4484917934": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -14795,6 +14823,10 @@
 "li-job:4484969290": {
 "s": "filtered",
 "t": "2026-11-17"
+},
+"li-job:4484991366": {
+"s": "filtered",
+"t": "2026-11-21"
 },
 "li-job:4485044849": {
 "s": "filtered",
@@ -14843,6 +14875,10 @@
 "li-job:4485099821": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"li-job:4485110375": {
+"s": "filtered",
+"t": "2026-11-21"
 },
 "li-job:4485194783": {
 "s": "sent",
@@ -16832,6 +16868,10 @@
 "s": "filtered",
 "t": "2026-11-19"
 },
+"li-job:4492425703": {
+"s": "filtered",
+"t": "2026-11-21"
+},
 "li-job:4492429320": {
 "s": "filtered",
 "t": "2026-11-19"
@@ -16848,6 +16888,14 @@
 "s": "filtered",
 "t": "2026-11-20"
 },
+"li-job:4492731749": {
+"s": "filtered",
+"t": "2026-11-21"
+},
+"li-job:4492800760": {
+"s": "rejected",
+"t": "2026-11-21"
+},
 "li-job:4492814986": {
 "s": "filtered",
 "t": "2026-11-20"
@@ -16859,6 +16907,10 @@
 "li-job:4492913012": {
 "s": "sent",
 "t": "2026-11-20"
+},
+"li-job:4493273992": {
+"s": "rejected",
+"t": "2026-11-21"
 },
 "li-post:7507791510407426048": {
 "s": "filtered",
@@ -18208,6 +18260,10 @@
 "s": "sent",
 "t": "2026-10-19"
 },
+"tc:ai solutions integration specialist|yaelkorentec": {
+"s": "filtered",
+"t": "2026-11-21"
+},
 "tc:ai solutions specialist|jfrog": {
 "s": "sent",
 "t": "2026-09-28"
@@ -18683,6 +18739,10 @@
 "tc:automotive service technician|gustafsonford": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:avionics systems engineering student|elbitsystems": {
+"s": "rejected",
+"t": "2026-11-21"
 },
 "tc:avp sales|wiz": {
 "s": "filtered",
@@ -20080,6 +20140,10 @@
 "s": "rejected",
 "t": "2026-10-20"
 },
+"tc:embedded software developer tel aviv|qualcomm": {
+"s": "rejected",
+"t": "2026-11-21"
+},
 "tc:embedded software engineer efa annapurna|amazonwebservicesaws": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -20423,6 +20487,10 @@
 "tc:food server|tinygrocer": {
 "s": "filtered",
 "t": "2026-11-19"
+},
+"tc:forward deployed ai engineer|altiuscapital": {
+"s": "rejected",
+"t": "2026-11-21"
 },
 "tc:forward deployed ai engineer|soulmyndai": {
 "s": "sent",
@@ -21043,6 +21111,10 @@
 "tc:fullstack developer|aransoftware": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:fullstack engineer ai product|wearetims": {
+"s": "sent",
+"t": "2026-11-21"
 },
 "tc:fullstack engineer cdp|fullpath": {
 "s": "rejected",
@@ -21903,6 +21975,10 @@
 "tc:junior devops engineer|bringits": {
 "s": "rejected",
 "t": "2026-11-12"
+},
+"tc:junior devops engineer|cyabra": {
+"s": "rejected",
+"t": "2026-11-21"
 },
 "tc:junior devops engineer|cyolo": {
 "s": "rejected",
@@ -23368,6 +23444,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:product manager|silverfort": {
+"s": "filtered",
+"t": "2026-11-21"
+},
 "tc:product manager|similarweb": {
 "s": "filtered",
 "t": "2026-10-13"
@@ -24784,6 +24864,10 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"tc:senior developer agentic ai|daisy": {
+"s": "filtered",
+"t": "2026-11-21"
+},
 "tc:senior developer net react|moveogroup": {
 "s": "filtered",
 "t": "2026-11-08"
@@ -25060,6 +25144,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"tc:senior full stack engineer|sailpoint": {
+"s": "filtered",
+"t": "2026-11-21"
+},
 "tc:senior full stack engineer|secondnature": {
 "s": "filtered",
 "t": "2026-10-20"
@@ -25103,6 +25191,10 @@
 "tc:senior full stack product engineer|deepbrief": {
 "s": "filtered",
 "t": "2026-11-16"
+},
+"tc:senior full stack software engineer payments|houzz": {
+"s": "filtered",
+"t": "2026-11-21"
 },
 "tc:senior full stack software engineer|silverfort": {
 "s": "filtered",
@@ -26476,6 +26568,10 @@
 "s": "rejected",
 "t": "2026-11-14"
 },
+"tc:software engineer ii search ai answers quality|google": {
+"s": "sent",
+"t": "2026-11-21"
+},
 "tc:software engineer iii aix inputs|google": {
 "s": "rejected",
 "t": "2026-09-29"
@@ -27180,6 +27276,10 @@
 "s": "filtered",
 "t": "2026-09-29"
 },
+"tc:system chip validation intern|marvelltechnology": {
+"s": "filtered",
+"t": "2026-11-21"
+},
 "tc:system developer|malamteam": {
 "s": "filtered",
 "t": "2026-10-25"
@@ -27303,6 +27403,10 @@
 "tc:technical product expert us public sector east coast|wiz": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:technical product manager apono|1password": {
+"s": "filtered",
+"t": "2026-11-21"
 },
 "tc:technical product manager|finout": {
 "s": "filtered",
