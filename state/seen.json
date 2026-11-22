@@ -1184,6 +1184,10 @@
 "s": "sent",
 "t": "2026-11-18"
 },
+"alljobs:8906984": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "alljobs:8907220": {
 "s": "sent",
 "t": "2026-11-19"
@@ -1211,6 +1215,10 @@
 "alljobs:8909568": {
 "s": "filtered",
 "t": "2026-11-20"
+},
+"alljobs:8910332": {
+"s": "rejected",
+"t": "2026-11-22"
 },
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
@@ -2148,6 +2156,10 @@
 "s": "sent",
 "t": "2026-11-10"
 },
+"drushim:39045687": {
+"s": "sent",
+"t": "2026-11-22"
+},
 "drushim:39048024": {
 "s": "rejected",
 "t": "2026-11-11"
@@ -2208,6 +2220,14 @@
 "s": "rejected",
 "t": "2026-11-16"
 },
+"drushim:39117032": {
+"s": "sent",
+"t": "2026-11-22"
+},
+"drushim:39117108": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "drushim:39120756": {
 "s": "rejected",
 "t": "2026-11-17"
@@ -2267,6 +2287,10 @@
 "freehire:ai-art-specialisit-superplay-3ylpcebg": {
 "s": "rejected",
 "t": "2026-11-18"
+},
+"freehire:ai-data-specialist-hebrew-rws-group-4h5irzf5": {
+"s": "rejected",
+"t": "2026-11-22"
 },
 "freehire:ai-engineer-sapiens-eiggg2ly": {
 "s": "sent",
@@ -2864,6 +2888,10 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"freehire:junior-information-technology-support-m-g-soft-megasoft-y6y4keq6": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "freehire:junior-it-inmanage-mwqemtrp": {
 "s": "filtered",
 "t": "2026-11-17"
@@ -3172,6 +3200,10 @@
 "s": "filtered",
 "t": "2026-11-09"
 },
+"freehire:performance-marketer-mainstream-consumer-subscription-app-remote-rmg-talent-demlwgtx": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "freehire:pharmacy-technician-pharm-tech-apprenticeship-walgreens-xy7xbwk6": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -3191,6 +3223,10 @@
 "freehire:physician-fresenius-medical-care-bunxxp4y": {
 "s": "filtered",
 "t": "2026-10-21"
+},
+"freehire:principal-deep-isp-ai-ml-engineer-sensors-mythic-guvat76z": {
+"s": "filtered",
+"t": "2026-11-22"
 },
 "freehire:principal-machine-learning-engineer-ping-identity-6wwxscfs": {
 "s": "filtered",
@@ -4536,6 +4572,10 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"gh:catonetworks:5007077101": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "gh:catonetworks:5008066101": {
 "s": "filtered",
 "t": "2026-10-22"
@@ -4671,6 +4711,10 @@
 "gh:catonetworks:5040224101": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"gh:catonetworks:5041073101": {
+"s": "filtered",
+"t": "2026-11-22"
 },
 "gh:catonetworks:5041536101": {
 "s": "filtered",
@@ -9900,6 +9944,14 @@
 "s": "filtered",
 "t": "2026-11-17"
 },
+"gotfriends:155598": {
+"s": "filtered",
+"t": "2026-11-22"
+},
+"gotfriends:155601": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "lever:walkme:02b322f2-c1d5-4cd2-be76-e530c159f0ac": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -14592,6 +14644,10 @@
 "s": "filtered",
 "t": "2026-10-26"
 },
+"li-job:4483534513": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "li-job:4483534697": {
 "s": "rejected",
 "t": "2026-10-26"
@@ -14879,6 +14935,10 @@
 "li-job:4485110375": {
 "s": "filtered",
 "t": "2026-11-21"
+},
+"li-job:4485193834": {
+"s": "rejected",
+"t": "2026-11-22"
 },
 "li-job:4485194783": {
 "s": "sent",
@@ -15347,6 +15407,10 @@
 "li-job:4487224921": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"li-job:4487231387": {
+"s": "rejected",
+"t": "2026-11-22"
 },
 "li-job:4487240338": {
 "s": "filtered",
@@ -16868,6 +16932,30 @@
 "s": "filtered",
 "t": "2026-11-19"
 },
+"li-job:4492327298": {
+"s": "rejected",
+"t": "2026-11-22"
+},
+"li-job:4492345613": {
+"s": "filtered",
+"t": "2026-11-22"
+},
+"li-job:4492346623": {
+"s": "filtered",
+"t": "2026-11-22"
+},
+"li-job:4492352310": {
+"s": "rejected",
+"t": "2026-11-22"
+},
+"li-job:4492352591": {
+"s": "filtered",
+"t": "2026-11-22"
+},
+"li-job:4492359103": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "li-job:4492425703": {
 "s": "filtered",
 "t": "2026-11-21"
@@ -17448,6 +17536,10 @@
 "s": "filtered",
 "t": "2026-11-17"
 },
+"li-post:7527958635390550016": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "li-post:7527958939255308288": {
 "s": "rejected",
 "t": "2026-11-17"
@@ -17463,6 +17555,18 @@
 "li-post:7528091158674214912": {
 "s": "rejected",
 "t": "2026-11-20"
+},
+"li-post:7528093728092368896": {
+"s": "filtered",
+"t": "2026-11-22"
+},
+"li-post:7528132325440856064": {
+"s": "filtered",
+"t": "2026-11-22"
+},
+"li-post:7528160288966250496": {
+"s": "rejected",
+"t": "2026-11-22"
 },
 "li-post:7528175310609997826": {
 "s": "rejected",
@@ -17795,6 +17899,10 @@
 "tc:ai data scientist|animabiotech": {
 "s": "rejected",
 "t": "2026-10-20"
+},
+"tc:ai data specialist hebrew|rwsgroup": {
+"s": "rejected",
+"t": "2026-11-22"
 },
 "tc:ai deep learning researcher|elbitsystems": {
 "s": "rejected",
@@ -18704,6 +18812,14 @@
 "s": "filtered",
 "t": "2026-11-08"
 },
+"tc:automation developer|sqlinkgroup": {
+"s": "rejected",
+"t": "2026-11-22"
+},
+"tc:automation engineer networking|catonetworks": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "tc:automation engineer student position|earnix": {
 "s": "filtered",
 "t": "2026-11-17"
@@ -18799,6 +18915,10 @@
 "tc:backend developer jb 5570|recruitx": {
 "s": "filtered",
 "t": "2026-11-12"
+},
+"tc:backend developer node js|extreme": {
+"s": "filtered",
+"t": "2026-11-22"
 },
 "tc:backend developer r d and innovation center|deloitte": {
 "s": "rejected",
@@ -19591,6 +19711,10 @@
 "tc:data center technician early talent|nebiusinfraandplatformearlytalentprogram": {
 "s": "filtered",
 "t": "2026-11-09"
+},
+"tc:data engineer 243878|experis": {
+"s": "filtered",
+"t": "2026-11-22"
 },
 "tc:data engineer ai core data|wix": {
 "s": "rejected",
@@ -20716,6 +20840,10 @@
 "s": "sent",
 "t": "2026-10-13"
 },
+"tc:full stack developer junior לארגון פיננסי מוביל|עידורמחשבים": {
+"s": "rejected",
+"t": "2026-11-22"
+},
 "tc:full stack developer junior|qpoint": {
 "s": "rejected",
 "t": "2026-11-05"
@@ -21272,6 +21400,10 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"tc:go developer|gotfriends": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "tc:graduate backend software engineer upnext program|ergonextinsurance": {
 "s": "sent",
 "t": "2026-10-11"
@@ -21479,6 +21611,10 @@
 "tc:help desk support|logonsoftware": {
 "s": "filtered",
 "t": "2026-10-26"
+},
+"tc:high performance computing hpc engineer|tairc": {
+"s": "rejected",
+"t": "2026-11-22"
 },
 "tc:home care aide|addushomecare": {
 "s": "filtered",
@@ -22100,6 +22236,10 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"tc:junior information technology support|mgsoftmegasoft": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "tc:junior infrastructure software engineer|דיאלוג": {
 "s": "rejected",
 "t": "2026-11-05"
@@ -22387,6 +22527,10 @@
 "tc:junior system infrastructure engineer|final": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:junior system integration engineer|parallelwireless": {
+"s": "rejected",
+"t": "2026-11-22"
 },
 "tc:junior tech recruiter|logonsoftware": {
 "s": "filtered",
@@ -22744,6 +22888,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:manufacturing software process engineer camera sensing systems|yaelkorentec": {
+"s": "rejected",
+"t": "2026-11-22"
+},
 "tc:marketing analyst|naturalintelligence": {
 "s": "filtered",
 "t": "2026-10-13"
@@ -23084,6 +23232,10 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"tc:performance marketer mainstream consumer subscription app remote|rmgtalent": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "tc:pharmacy technician pharm tech apprenticeship|walgreens": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -23215,6 +23367,10 @@
 "tc:principal data scientist|aliceformerlyactivefence": {
 "s": "filtered",
 "t": "2026-11-08"
+},
+"tc:principal deep isp ai ml engineer sensors|mythic": {
+"s": "filtered",
+"t": "2026-11-22"
 },
 "tc:principal engineer aws agentic ai|amazonwebservicesaws": {
 "s": "filtered",
@@ -26200,6 +26356,10 @@
 "s": "filtered",
 "t": "2026-11-13"
 },
+"tc:senior video creator producer|catonetworks": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "tc:senior vision algorithm engineer|uveye": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -27268,6 +27428,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:system analyst|confidental": {
+"s": "filtered",
+"t": "2026-11-22"
+},
 "tc:system analyst|nogamy": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -27923,6 +28087,10 @@
 "tc:מחפשת כוכב ת סושיאל תוכן וקהילה lego|torgroup": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:מיישם ת priority ומנתח ת מערכות מידע erp wms|reisz": {
+"s": "filtered",
+"t": "2026-11-22"
 },
 "tc:מיישם ת מערכות מידע junior לבוגרי ות תעשייה וניהול|topsoftטופסופטהשמהומיקורחוץ": {
 "s": "filtered",
