@@ -1232,6 +1232,10 @@
 "s": "rejected",
 "t": "2026-11-23"
 },
+"alljobs:8913066": {
+"s": "filtered",
+"t": "2026-11-25"
+},
 "alljobs:8913314": {
 "s": "filtered",
 "t": "2026-11-23"
@@ -2348,9 +2352,17 @@
 "s": "rejected",
 "t": "2026-11-24"
 },
+"drushim:39193716": {
+"s": "rejected",
+"t": "2026-11-25"
+},
 "drushim:39194457": {
 "s": "rejected",
 "t": "2026-11-24"
+},
+"drushim:39196528": {
+"s": "rejected",
+"t": "2026-11-25"
 },
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
@@ -2496,6 +2508,10 @@
 "s": "rejected",
 "t": "2026-10-13"
 },
+"freehire:c-team-leader-for-machine-learning-computer-vision-rail-vision-dqp7h5t2": {
+"s": "filtered",
+"t": "2026-11-25"
+},
 "freehire:caregiver-european-service-at-home-inc-kpjgnlth": {
 "s": "filtered",
 "t": "2026-11-10"
@@ -2543,6 +2559,10 @@
 "freehire:cloud-security-engineer-microsoft-365-quantum-machines-qqapclne": {
 "s": "rejected",
 "t": "2026-11-09"
+},
+"freehire:computer-science-graduate-matrix-l5ndecnx": {
+"s": "filtered",
+"t": "2026-11-25"
 },
 "freehire:computer-vision-engineer-aerial-autonomy-eyesatop-fa-006-khcsu57m": {
 "s": "filtered",
@@ -2884,9 +2904,17 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"freehire:it-infrastructure-cloud-specialist-243990-experis-israel-2ni37km4": {
+"s": "filtered",
+"t": "2026-11-25"
+},
 "freehire:it-junior-dealhub-ai-iudcgr4m": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"freehire:it-operations-support-graduate-engineer-ericsson-worldwide-rmbgstuy": {
+"s": "filtered",
+"t": "2026-11-25"
 },
 "freehire:it-service-desk-specialist-papaya-global-invhm2fd": {
 "s": "filtered",
@@ -2983,6 +3011,10 @@
 "freehire:junior-business-data-analyst-superplay-v7627byo": {
 "s": "filtered",
 "t": "2026-09-29"
+},
+"freehire:junior-business-development-manager-ormash-group-kbvtst-avrmsh-i5qpr6ea": {
+"s": "filtered",
+"t": "2026-11-25"
 },
 "freehire:junior-construction-project-manager-manpower-tbo-israel-qoouv5ne": {
 "s": "filtered",
@@ -3476,6 +3508,10 @@
 "s": "sent",
 "t": "2026-09-28"
 },
+"freehire:mvmhh-yt-tshtyvt-vpltpvrmvt-bynh-mlakhvtyt-ai-ops-one-technologies-c325heph": {
+"s": "rejected",
+"t": "2026-11-25"
+},
 "freehire:netsuite-implementer-deloitte-co2kd5wr": {
 "s": "filtered",
 "t": "2026-11-17"
@@ -3499,6 +3535,10 @@
 "freehire:order-fulfillment-hp-c6dheuwk": {
 "s": "filtered",
 "t": "2026-11-24"
+},
+"freehire:payroll-and-finance-supervisor-plus-mlm-shkhr-malam-payroll-plus-lneyhjxz": {
+"s": "filtered",
+"t": "2026-11-25"
 },
 "freehire:performance-marketer-mainstream-consumer-subscription-app-remote-rmg-talent-demlwgtx": {
 "s": "filtered",
@@ -3651,6 +3691,10 @@
 "freehire:security-officer-six-senses-shaharut-kimpton-hotels-restaurants-kyez3u23": {
 "s": "filtered",
 "t": "2026-09-30"
+},
+"freehire:security-operation-engineer-secops-confidential-company-2dqhc7mp": {
+"s": "rejected",
+"t": "2026-11-25"
 },
 "freehire:senior-ai-ml-engineer-darrow-ovtr2maz": {
 "s": "filtered",
@@ -3835,6 +3879,10 @@
 "freehire:us-tax-consultant-deloitte-5kpj6h63": {
 "s": "filtered",
 "t": "2026-11-23"
+},
+"freehire:warehouse-worker-arrow-trq5ftuq": {
+"s": "filtered",
+"t": "2026-11-25"
 },
 "freehire:we-re-hiring-medical-representatives-4004-gefen-recruitment-gpn-hshmvt-5oagf55z": {
 "s": "filtered",
@@ -6808,6 +6856,10 @@
 "s": "filtered",
 "t": "2026-11-19"
 },
+"gh:riskified:8938980002": {
+"s": "filtered",
+"t": "2026-11-25"
+},
 "gh:riskified:8939215002": {
 "s": "filtered",
 "t": "2026-11-20"
@@ -9136,9 +9188,21 @@
 "s": "filtered",
 "t": "2026-11-20"
 },
+"gh:via:8958907002": {
+"s": "filtered",
+"t": "2026-11-25"
+},
+"gh:via:8958920002": {
+"s": "filtered",
+"t": "2026-11-25"
+},
 "gh:via:8959702002": {
 "s": "filtered",
 "t": "2026-11-24"
+},
+"gh:via:8960037002": {
+"s": "filtered",
+"t": "2026-11-25"
 },
 "gh:wizinc:4004237006": {
 "s": "filtered",
@@ -19948,6 +20012,10 @@
 "s": "rejected",
 "t": "2026-10-11"
 },
+"tc:c team leader for machine learning computer vision|railvision": {
+"s": "filtered",
+"t": "2026-11-25"
+},
 "tc:caregiver|europeanserviceathome": {
 "s": "filtered",
 "t": "2026-11-10"
@@ -20147,6 +20215,10 @@
 "tc:compliance training specialist|payoneer": {
 "s": "filtered",
 "t": "2026-10-27"
+},
+"tc:computer science graduate|matrix": {
+"s": "filtered",
+"t": "2026-11-25"
 },
 "tc:computer vision ai algorithm engineer|medtronic": {
 "s": "rejected",
@@ -22640,9 +22712,17 @@
 "s": "rejected",
 "t": "2026-10-24"
 },
+"tc:it infrastructure cloud specialist 243990|experis": {
+"s": "filtered",
+"t": "2026-11-25"
+},
 "tc:it junior|dealhubai": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"tc:it operations support graduate engineer|ericssonworldwide": {
+"s": "filtered",
+"t": "2026-11-25"
 },
 "tc:it security engineer|riskified": {
 "s": "filtered",
@@ -22887,6 +22967,10 @@
 "tc:junior business data analyst|superplay": {
 "s": "filtered",
 "t": "2026-09-29"
+},
+"tc:junior business development manager|ormashgroupקבוצתאורמש": {
+"s": "filtered",
+"t": "2026-11-25"
 },
 "tc:junior c developer בוגרי מדעי המחשב הנדסת תוכנה|peaxtalent": {
 "s": "rejected",
@@ -24180,6 +24264,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:partner enablement operations manager|riskified": {
+"s": "filtered",
+"t": "2026-11-25"
+},
 "tc:partner sales manager|jfrog": {
 "s": "filtered",
 "t": "2026-11-23"
@@ -24223,6 +24311,10 @@
 "tc:payroll analyst india americas|payoneer": {
 "s": "filtered",
 "t": "2026-11-20"
+},
+"tc:payroll and finance supervisor|plusמלםשכרmalampayrollplus": {
+"s": "filtered",
+"t": "2026-11-25"
 },
 "tc:people admin operations coordinator|bringoz": {
 "s": "filtered",
@@ -25375,6 +25467,10 @@
 "tc:security officer six senses shaharut|kimptonhotelsrestaurants": {
 "s": "filtered",
 "t": "2026-09-30"
+},
+"tc:security operation engineer secops|confidentialcompany": {
+"s": "rejected",
+"t": "2026-11-25"
 },
 "tc:security operations specialist|wiz": {
 "s": "filtered",
@@ -28904,6 +29000,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:warehouse worker|arrow": {
+"s": "filtered",
+"t": "2026-11-25"
+},
 "tc:we re hiring medical representatives 4004|gefenrecruitmentגפןהשמות": {
 "s": "filtered",
 "t": "2026-11-22"
@@ -29263,6 +29363,10 @@
 "tc:מומחה ית סטטיסטיקה לתהליכי ייצור ואיכות|nishaנישה": {
 "s": "filtered",
 "t": "2026-10-22"
+},
+"tc:מומחה ית תשתיות ופלטפורמות בינה מלאכותית ai ops|one": {
+"s": "rejected",
+"t": "2026-11-25"
 },
 "tc:מזכיר ה ג וניור למשרה חלקית|ayeletech": {
 "s": "filtered",
