@@ -2368,6 +2368,10 @@
 "s": "filtered",
 "t": "2026-11-19"
 },
+"drushim:39139775": {
+"s": "rejected",
+"t": "2026-11-28"
+},
 "drushim:39140459": {
 "s": "rejected",
 "t": "2026-11-19"
@@ -2448,6 +2452,10 @@
 "s": "rejected",
 "t": "2026-11-26"
 },
+"drushim:39224933": {
+"s": "rejected",
+"t": "2026-11-28"
+},
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -2463,6 +2471,10 @@
 "freehire:a-level-automotive-service-technician-gustafson-ford-aznhpfd5": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"freehire:a003-instructor-de-ingles-modalidad-virtual-senati-r2sjlute": {
+"s": "filtered",
+"t": "2026-11-28"
 },
 "freehire:account-executive-product-sales-specialist-identity-uki-rubrik-2glq7s3x": {
 "s": "filtered",
@@ -2640,6 +2652,10 @@
 "s": "filtered",
 "t": "2026-11-25"
 },
+"freehire:calibration-control-manager-all-genders-in-vollzeit-unbefristet-abbvie-pmv6sxnz": {
+"s": "filtered",
+"t": "2026-11-28"
+},
 "freehire:cap-fleuriste-en-apprentissage-h-f-ascor-communication-2poceszm": {
 "s": "filtered",
 "t": "2026-11-28"
@@ -2699,6 +2715,10 @@
 "freehire:cloud-security-engineer-microsoft-365-quantum-machines-qqapclne": {
 "s": "rejected",
 "t": "2026-11-09"
+},
+"freehire:commercial-e-terrain-articles-d-equitation-niveau-anglais-b1-amplhire-7wlfwjjf": {
+"s": "filtered",
+"t": "2026-11-28"
 },
 "freehire:computer-science-graduate-matrix-l5ndecnx": {
 "s": "filtered",
@@ -2849,6 +2869,10 @@
 "t": "2026-11-26"
 },
 "freehire:desarrollador-a-python-machine-learning-mlops-teletrabajo-sci-serviclients-cg32syhd": {
+"s": "filtered",
+"t": "2026-11-28"
+},
+"freehire:desarrollador-ab-initio-jr-modalidad-remota-ids-comercial-7t3xcodb": {
 "s": "filtered",
 "t": "2026-11-28"
 },
@@ -3267,6 +3291,14 @@
 "freehire:junior-business-development-manager-ormash-group-kbvtst-avrmsh-i5qpr6ea": {
 "s": "filtered",
 "t": "2026-11-25"
+},
+"freehire:junior-cash-application-clerk-edenred-brasil-tggqnvvv": {
+"s": "filtered",
+"t": "2026-11-28"
+},
+"freehire:junior-cash-collector-edenred-7jxvlhl4": {
+"s": "filtered",
+"t": "2026-11-28"
 },
 "freehire:junior-components-engineer-1358-rad-7pyeheak": {
 "s": "rejected",
@@ -3732,6 +3764,10 @@
 "s": "filtered",
 "t": "2026-11-09"
 },
+"freehire:junior-video-editor-m-w-d-mammutmarsch-x73kp4m4": {
+"s": "filtered",
+"t": "2026-11-28"
+},
 "freehire:junior-vlsi-engineer-sw-dv-xsight-labs-s5vdjeqe": {
 "s": "rejected",
 "t": "2026-11-20"
@@ -4108,6 +4144,10 @@
 "s": "filtered",
 "t": "2026-11-23"
 },
+"freehire:safety-specialist-thermo-fisher-scientific-lfrub56l": {
+"s": "filtered",
+"t": "2026-11-28"
+},
 "freehire:sales-associate-thetileshop1-benpjjjc": {
 "s": "filtered",
 "t": "2026-10-20"
@@ -4184,6 +4224,10 @@
 "s": "filtered",
 "t": "2026-11-24"
 },
+"freehire:senior-applied-researcher-second-nature-mniafxvn": {
+"s": "filtered",
+"t": "2026-11-28"
+},
 "freehire:senior-backend-engineer-ai-ml-systems-stampli-7xksobeo": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -4211,6 +4255,10 @@
 "freehire:senior-embedded-researcher-planet-nine-b2dscsu3": {
 "s": "filtered",
 "t": "2026-11-10"
+},
+"freehire:senior-full-stack-developer-elixir-phoenix-liveview-remote-allocator-one-oonkolly": {
+"s": "filtered",
+"t": "2026-11-28"
 },
 "freehire:senior-iam-operations-engineer-epam-systems-rh3r7gam": {
 "s": "filtered",
@@ -4247,6 +4295,14 @@
 "freehire:senior-ml-engineer-email-security-jobgether-pteo4io5": {
 "s": "filtered",
 "t": "2026-10-26"
+},
+"freehire:senior-ml-engineer-for-aml-project-jimmy-technologies-2dbpcfi6": {
+"s": "filtered",
+"t": "2026-11-28"
+},
+"freehire:senior-ml-engineer-jimmy-technologies-7byjqtg7": {
+"s": "filtered",
+"t": "2026-11-28"
 },
 "freehire:senior-ml-engineer-social-discovery-group-mfcqq77g": {
 "s": "filtered",
@@ -4307,6 +4363,10 @@
 "freehire:software-development-engineer-aws-agentic-ai-amazon-jkoyjkjd": {
 "s": "rejected",
 "t": "2026-11-11"
+},
+"freehire:software-development-engineer-in-test-ii-akamai-technologies-e7dufcog": {
+"s": "filtered",
+"t": "2026-11-28"
 },
 "freehire:software-engineer-c-net-1-3-years-nervio-gkh7lsza": {
 "s": "sent",
@@ -18552,6 +18612,10 @@
 "s": "filtered",
 "t": "2026-11-27"
 },
+"li-job:4496048291": {
+"s": "filtered",
+"t": "2026-11-28"
+},
 "li-post:7507791510407426048": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -19287,6 +19351,10 @@
 "tc:a level automotive service technician|gustafsonford": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:a003 instructor de inglés modalidad virtual|senati": {
+"s": "filtered",
+"t": "2026-11-28"
 },
 "tc:account executive emerging products|riskified": {
 "s": "filtered",
@@ -20976,6 +21044,10 @@
 "s": "filtered",
 "t": "2026-11-25"
 },
+"tc:calibration control manager all genders in vollzeit unbefristet|abbvie": {
+"s": "filtered",
+"t": "2026-11-28"
+},
 "tc:cap fleuriste en apprentissage h f|ascorcommunication": {
 "s": "filtered",
 "t": "2026-11-28"
@@ -21163,6 +21235,10 @@
 "tc:commercial channel partnership manager|riskified": {
 "s": "filtered",
 "t": "2026-11-25"
+},
+"tc:commercial e terrain articles d équitation niveau anglais b1|amplhire": {
+"s": "filtered",
+"t": "2026-11-28"
 },
 "tc:commercial legal counsel|catonetworks": {
 "s": "filtered",
@@ -21857,6 +21933,10 @@
 "t": "2026-11-26"
 },
 "tc:desarrollador a python machine learning mlops teletrabajo|sciserviclients": {
+"s": "filtered",
+"t": "2026-11-28"
+},
+"tc:desarrollador ab initio jr modalidad remota|idscomercial": {
 "s": "filtered",
 "t": "2026-11-28"
 },
@@ -24144,6 +24224,14 @@
 "s": "rejected",
 "t": "2026-10-27"
 },
+"tc:junior cash application clerk|edenredbrasil": {
+"s": "filtered",
+"t": "2026-11-28"
+},
+"tc:junior cash collector|edenred": {
+"s": "filtered",
+"t": "2026-11-28"
+},
 "tc:junior components engineer 1358|rad": {
 "s": "rejected",
 "t": "2026-11-27"
@@ -24907,6 +24995,10 @@
 "tc:junior user acquisition manager|moonactive": {
 "s": "filtered",
 "t": "2026-10-25"
+},
+"tc:junior video editor m w d|mammutmarsch": {
+"s": "filtered",
+"t": "2026-11-28"
 },
 "tc:junior vlsi engineer sw dv|xsightlabs": {
 "s": "rejected",
@@ -26244,6 +26336,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:prototyping architect prototyping team|amazonwebservicesaws": {
+"s": "filtered",
+"t": "2026-11-28"
+},
 "tc:pt facility maintenance worker|villageofantioch": {
 "s": "filtered",
 "t": "2026-10-21"
@@ -26647,6 +26743,10 @@
 "tc:rt software engineer|iaiaerospaceindustries": {
 "s": "filtered",
 "t": "2026-11-08"
+},
+"tc:safety specialist|thermofisherscientific": {
+"s": "filtered",
+"t": "2026-11-28"
 },
 "tc:sales associate|thetileshop1": {
 "s": "filtered",
@@ -27236,6 +27336,10 @@
 "s": "filtered",
 "t": "2026-10-26"
 },
+"tc:senior applied researcher|secondnature": {
+"s": "filtered",
+"t": "2026-11-28"
+},
 "tc:senior applied scientist agentic ai nlp|dream": {
 "s": "filtered",
 "t": "2026-10-25"
@@ -27752,6 +27856,10 @@
 "s": "filtered",
 "t": "2026-11-24"
 },
+"tc:senior full stack developer elixir phoenix liveview remote|allocatorone": {
+"s": "filtered",
+"t": "2026-11-28"
+},
 "tc:senior full stack developer net react 1008377|eladsoftwaresystems": {
 "s": "filtered",
 "t": "2026-11-24"
@@ -28192,6 +28300,10 @@
 "s": "filtered",
 "t": "2026-10-26"
 },
+"tc:senior ml engineer for aml project|jimmy": {
+"s": "filtered",
+"t": "2026-11-28"
+},
 "tc:senior ml engineer search optimization agentic search|fdetimes": {
 "s": "filtered",
 "t": "2026-11-07"
@@ -28203,6 +28315,10 @@
 "tc:senior ml engineer search optimization agentic search|tavily": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"tc:senior ml engineer|jimmy": {
+"s": "filtered",
+"t": "2026-11-28"
 },
 "tc:senior ml engineer|socialdiscoverygroup": {
 "s": "filtered",
@@ -29243,6 +29359,10 @@
 "tc:software development engineer elastic block storage server durability engine|amazonwebservicesaws": {
 "s": "filtered",
 "t": "2026-10-22"
+},
+"tc:software development engineer in test ii|akamai": {
+"s": "filtered",
+"t": "2026-11-28"
 },
 "tc:software development engineer shopping personalization ai amazon stores|amazon": {
 "s": "filtered",
