@@ -1316,9 +1316,29 @@
 "s": "filtered",
 "t": "2026-11-29"
 },
+"alljobs:8921648": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "alljobs:8922268": {
 "s": "filtered",
 "t": "2026-11-29"
+},
+"alljobs:8922850": {
+"s": "filtered",
+"t": "2026-11-30"
+},
+"alljobs:8922867": {
+"s": "rejected",
+"t": "2026-11-30"
+},
+"alljobs:8923328": {
+"s": "filtered",
+"t": "2026-11-30"
+},
+"alljobs:8923925": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
@@ -2580,6 +2600,14 @@
 "s": "rejected",
 "t": "2026-11-26"
 },
+"freehire:ai-safety-specialist-fully-remote-up-to-25-hr-mercor-hrszw4yo": {
+"s": "filtered",
+"t": "2026-11-30"
+},
+"freehire:ai-safety-specialist-fully-remote-upto-22-hr-mercor-ztc5utty": {
+"s": "rejected",
+"t": "2026-11-30"
+},
 "freehire:ai-software-engineer-deloitte-dvcoevkt": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -2672,6 +2700,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"freehire:blue-team-security-specialist-sporty-group-mlclpwlo": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "freehire:bridge-structural-engineer-baxter-woodman-hzfenslr": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -2731,6 +2763,10 @@
 "freehire:cdl-a-otr-truck-driver-transport-national-ikjjxfbu": {
 "s": "filtered",
 "t": "2026-10-23"
+},
+"freehire:chemistry-phd-expert-fully-remote-upto-52-hr-part-time-mercor-s4et4el2": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "freehire:ciso-as-a-service-intensity-global-group-rgqylgai": {
 "s": "filtered",
@@ -2880,6 +2916,10 @@
 "s": "filtered",
 "t": "2026-11-26"
 },
+"freehire:data-science-graduate-visa-yappuh2s": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "freehire:data-tagging-uveye-4ihtcmw7": {
 "s": "filtered",
 "t": "2026-11-18"
@@ -2959,6 +2999,10 @@
 "freehire:drvsh-h-vbd-t-ltpkyd-admynystrtyby-htsy-mshrh-arazim-ltd-a22pfjyt": {
 "s": "filtered",
 "t": "2026-11-23"
+},
+"freehire:electronics-engineer-vald-b6jwquk5": {
+"s": "rejected",
+"t": "2026-11-30"
 },
 "freehire:embedded-software-engineer-amazon-abhdxu4s": {
 "s": "rejected",
@@ -3284,6 +3328,10 @@
 "s": "filtered",
 "t": "2026-11-28"
 },
+"freehire:jr-accounting-associate-manay-cpa-accounting-tax-services-n4cpqd2z": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "freehire:jr-financial-controller-particle-zobbbndr": {
 "s": "filtered",
 "t": "2026-09-29"
@@ -3387,6 +3435,10 @@
 "freehire:junior-cash-collector-edenred-7jxvlhl4": {
 "s": "filtered",
 "t": "2026-11-28"
+},
+"freehire:junior-cash-collector-edenred-brasil-jynd5oq2": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "freehire:junior-components-engineer-1358-rad-7pyeheak": {
 "s": "rejected",
@@ -3523,6 +3575,10 @@
 "freehire:junior-finance-analyst-skapion-qbzkcthm": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"freehire:junior-finance-billing-associate-ledgy-tlrrulog": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "freehire:junior-finance-support-specialist-kostal-group-4cphiy6r": {
 "s": "filtered",
@@ -3683,6 +3739,10 @@
 "freehire:junior-product-designer-supercom-46-00a-rsfk2qpt": {
 "s": "filtered",
 "t": "2026-11-10"
+},
+"freehire:junior-product-marketing-specialist-w-m-d-milwaukee-zubehor-milwaukee-poland-puqoxugd": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "freehire:junior-product-owner-treat-fegkrtzz": {
 "s": "filtered",
@@ -3864,6 +3924,10 @@
 "s": "filtered",
 "t": "2026-11-26"
 },
+"freehire:junior-third-party-risk-management-analyst-tprm-l11-grupo-tecdata-engineering-cpso65uz": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "freehire:junior-travel-expenses-processor-edenred-brasil-de2l7t44": {
 "s": "filtered",
 "t": "2026-11-29"
@@ -3939,6 +4003,10 @@
 "freehire:lidar-annotation-specialists-2d-3d-commerciaux-d-elite-qqim5wya": {
 "s": "filtered",
 "t": "2026-11-23"
+},
+"freehire:localization-support-specialist-future-group-translation-services-rnjbhex4": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "freehire:lpbf-engineer-entry-level-245745-experis-israel-4ms6w3zi": {
 "s": "rejected",
@@ -4060,6 +4128,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"freehire:ml-engineer-fetcherr-vi5mm6ek": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "freehire:ml-engineer-jobgether-4iuszqbf": {
 "s": "rejected",
 "t": "2026-11-18"
@@ -4067,6 +4139,10 @@
 "freehire:ml-engineer-pigment-g5emiscf": {
 "s": "sent",
 "t": "2026-11-19"
+},
+"freehire:ml-ops-engineer-island-fbxzpayb": {
+"s": "sent",
+"t": "2026-11-30"
 },
 "freehire:mlgzn-yt-tsvvt-tama-r-m-w-agricultural-cooperative-society-ltd-yujqwpyf": {
 "s": "filtered",
@@ -4123,6 +4199,10 @@
 "freehire:order-fulfillment-hp-c6dheuwk": {
 "s": "filtered",
 "t": "2026-11-24"
+},
+"freehire:order-management-specialist-hitachi-vozybqpj": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "freehire:payroll-and-finance-supervisor-plus-mlm-shkhr-malam-payroll-plus-lneyhjxz": {
 "s": "filtered",
@@ -4460,6 +4540,10 @@
 "s": "filtered",
 "t": "2026-11-29"
 },
+"freehire:senior-paraplanner-client-service-manager-australian-financial-planning-xpl-direct-to-business-cpxdms76": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "freehire:senior-pega-developer-initium-software-om3shj2q": {
 "s": "filtered",
 "t": "2026-11-24"
@@ -4467,6 +4551,10 @@
 "freehire:senior-platform-engineer-azure-infrastructure-epam-systems-haavgrm4": {
 "s": "filtered",
 "t": "2026-11-27"
+},
+"freehire:senior-programmer-experto-tecnico-sisnet-grupo-tecdata-engineering-vffqqzfu": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "freehire:senior-radio-frequency-engineer-sales-experts-executive-recruiters-gfpotsyx": {
 "s": "filtered",
@@ -4600,9 +4688,21 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"freehire:todo-remoto-7hrs-al-dia-sueldo-base-s-1230-comisiones-s-1500-a-mas-sin-tope-trabaja-desde-casa-grupo-a365-im4cnoij": {
+"s": "filtered",
+"t": "2026-11-30"
+},
+"freehire:trabaja-desde-casa-10am-a-6pm-clientes-interesados-asesor-de-ventas-gana-hasta-mas-de-s-2500-todo-remoto-grupo-a365-z22t3yvk": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "freehire:trabaja-en-casa-2pm-a-10pm-asesor-comercial-gana-s-1230-s-1800-en-comisiones-planilla-pagos-quincenales-descansa-sabados-o-domingos-grupo-a365-rqlfu36o": {
 "s": "filtered",
 "t": "2026-11-28"
+},
+"freehire:trabaja-en-casa-asesor-de-ventas-clientes-potenciales-gana-mas-de-s-1800-planilla-bono-pagos-quincenales-descansa-sabado-o-domingos-grupo-a365-sbgspwtn": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "freehire:trabaja-remoto-atencion-al-cliente-con-o-sin-experiencia-turno-tarde-mdy-contact-center-eksjne67": {
 "s": "filtered",
@@ -4631,6 +4731,10 @@
 "freehire:vendedor-a-de-canal-moderno-para-bosch-home-confort-m-h-d-bosch-avswq6ix": {
 "s": "filtered",
 "t": "2026-11-26"
+},
+"freehire:video-editor-winona-ps7iit6t": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "freehire:vzr-t-pytvh-mvtsrym-lmvtg-lyyp-junior-mshrh-zmnyt-super-pharm-do4pvl6l": {
 "s": "rejected",
@@ -5167,6 +5271,10 @@
 "gh:catonetworks:4352164101": {
 "s": "filtered",
 "t": "2026-09-29"
+},
+"gh:catonetworks:4380202101": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "gh:catonetworks:4490328101": {
 "s": "filtered",
@@ -6083,6 +6191,10 @@
 "gh:forter:8935945002": {
 "s": "filtered",
 "t": "2026-11-19"
+},
+"gh:forter:8963288002": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "gh:jfrog:6638800": {
 "s": "filtered",
@@ -7428,6 +7540,10 @@
 "s": "filtered",
 "t": "2026-11-25"
 },
+"gh:payoneer:8398580": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "gh:payoneer:8401763": {
 "s": "filtered",
 "t": "2026-11-23"
@@ -7447,6 +7563,10 @@
 "gh:payoneer:8419266": {
 "s": "filtered",
 "t": "2026-11-29"
+},
+"gh:payoneer:8428283": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "gh:riskified:8443767002": {
 "s": "filtered",
@@ -8891,6 +9011,10 @@
 "gh:torq:6269351004": {
 "s": "filtered",
 "t": "2026-11-24"
+},
+"gh:torq:6273389004": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "gh:transmitsecurity:7565350002": {
 "s": "filtered",
@@ -11435,6 +11559,10 @@
 "lever:walkme:8571ed62-c649-47e3-af7b-bd0418b67d7a": {
 "s": "filtered",
 "t": "2026-09-27"
+},
+"lever:walkme:88c5a5c5-2037-4413-90bf-f777e88fa29f": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "lever:walkme:8a6a1463-8425-4161-a504-9378cc83a903": {
 "s": "filtered",
@@ -20116,6 +20244,10 @@
 "s": "sent",
 "t": "2026-11-04"
 },
+"tc:ai inference engineer|island": {
+"s": "sent",
+"t": "2026-11-30"
+},
 "tc:ai infrastructure engineer intern|marvelltechnology": {
 "s": "rejected",
 "t": "2026-09-30"
@@ -20295,6 +20427,14 @@
 "tc:ai researcher|zealot": {
 "s": "filtered",
 "t": "2026-11-24"
+},
+"tc:ai safety specialist fully remote up to 25 hr|mercor": {
+"s": "filtered",
+"t": "2026-11-30"
+},
+"tc:ai safety specialist fully remote upto 22 hr|mercor": {
+"s": "rejected",
+"t": "2026-11-30"
 },
 "tc:ai security applied ai researcher|catonetworks": {
 "s": "filtered",
@@ -21172,6 +21312,10 @@
 "s": "filtered",
 "t": "2026-09-29"
 },
+"tc:blue team security specialist|sportygroup": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "tc:bluespine ai engineer|team8": {
 "s": "rejected",
 "t": "2026-10-21"
@@ -21223,6 +21367,10 @@
 "tc:business development associate|geoedge": {
 "s": "filtered",
 "t": "2026-10-23"
+},
+"tc:business development manager apac|payoneer": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "tc:business development manager|riskified": {
 "s": "filtered",
@@ -21403,6 +21551,10 @@
 "tc:charm security senior full stack software engineer|team8": {
 "s": "filtered",
 "t": "2026-10-21"
+},
+"tc:chemistry phd expert fully remote upto 52 hr part time|mercor": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "tc:chief executive officer|maofמעוף": {
 "s": "filtered",
@@ -22032,6 +22184,10 @@
 "s": "sent",
 "t": "2026-11-06"
 },
+"tc:data science graduate|visa": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "tc:data science internship opportunities|microsoft": {
 "s": "filtered",
 "t": "2026-10-20"
@@ -22563,6 +22719,10 @@
 "tc:edge computer vision engineer|orcaai": {
 "s": "rejected",
 "t": "2026-10-11"
+},
+"tc:electronics engineer|vald": {
+"s": "rejected",
+"t": "2026-11-30"
 },
 "tc:embedded ai software student computer vision edge ai|gentex": {
 "s": "rejected",
@@ -23324,6 +23484,10 @@
 "s": "filtered",
 "t": "2026-10-22"
 },
+"tc:full stack developer|אלעדמערכות": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "tc:full stack developer|דיאלוג": {
 "s": "rejected",
 "t": "2026-11-15"
@@ -23811,6 +23975,10 @@
 "tc:global talent acquisition partner|payoneer": {
 "s": "filtered",
 "t": "2026-11-12"
+},
+"tc:global travel operations|catonetworks": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "tc:go developer|gotfriends": {
 "s": "filtered",
@@ -24416,6 +24584,10 @@
 "s": "filtered",
 "t": "2026-11-28"
 },
+"tc:jr accounting associate|manaycpaaccountingtaxservices": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "tc:jr cad engineer|nuvotontechnology": {
 "s": "rejected",
 "t": "2026-10-22"
@@ -24607,6 +24779,10 @@
 "tc:junior cash collector|edenred": {
 "s": "filtered",
 "t": "2026-11-28"
+},
+"tc:junior cash collector|edenredbrasil": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "tc:junior components engineer 1358|rad": {
 "s": "rejected",
@@ -24819,6 +24995,10 @@
 "tc:junior finance analyst|skapion": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:junior finance billing associate|ledgy": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "tc:junior finance support specialist|kostalgroup": {
 "s": "filtered",
@@ -25071,6 +25251,10 @@
 "tc:junior product designer|supercom4600a": {
 "s": "filtered",
 "t": "2026-11-10"
+},
+"tc:junior product marketing specialist w m d milwaukee zubehör|milwaukeepoland": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "tc:junior product owner|treat": {
 "s": "filtered",
@@ -25384,6 +25568,10 @@
 "s": "filtered",
 "t": "2026-11-26"
 },
+"tc:junior third party risk management analyst tprm l11|grupotecdataengineering": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "tc:junior travel expenses processor|edenredbrasil": {
 "s": "filtered",
 "t": "2026-11-29"
@@ -25539,6 +25727,10 @@
 "tc:local technical partner site lead israel|bessservice": {
 "s": "filtered",
 "t": "2026-11-13"
+},
+"tc:localization support specialist|futuregrouptranslationservices": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "tc:loss adjuster|ronenpolatlossadjusters": {
 "s": "filtered",
@@ -25900,6 +26092,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:ml engineer|fetcherr": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "tc:ml engineer|jobgether": {
 "s": "rejected",
 "t": "2026-11-18"
@@ -26116,6 +26312,10 @@
 "s": "filtered",
 "t": "2026-11-24"
 },
+"tc:order management specialist|hitachi": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "tc:outcome customer engineer google cloud platform delivery|google": {
 "s": "filtered",
 "t": "2026-10-26"
@@ -26139,6 +26339,10 @@
 "tc:partner sales manager|jfrog": {
 "s": "filtered",
 "t": "2026-11-23"
+},
+"tc:partner solution advisor|walkme": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "tc:partner solution engineer|appsflyer": {
 "s": "filtered",
@@ -28240,6 +28444,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"tc:senior field marketing manager west central|torq": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "tc:senior field operations manager emea|catonetworks": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -28704,6 +28912,10 @@
 "s": "filtered",
 "t": "2026-09-29"
 },
+"tc:senior manager growth strategy|payoneer": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "tc:senior manager partner solutions engineering gsi|wiz": {
 "s": "filtered",
 "t": "2026-09-30"
@@ -28795,6 +29007,10 @@
 "tc:senior outsystems developer|movilgesitconsulting": {
 "s": "filtered",
 "t": "2026-11-29"
+},
+"tc:senior paraplanner client service manager australian financial planning xpl|directtobusiness": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "tc:senior partner sales manager melbourne|jfrog": {
 "s": "filtered",
@@ -28955,6 +29171,10 @@
 "tc:senior professional services devops engineer|jfrog": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:senior programmer experto técnico sisnet|grupotecdataengineering": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "tc:senior project manager|ngsoft": {
 "s": "filtered",
@@ -31000,6 +31220,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:technical support engineer english mandarin|forter": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "tc:technical support engineer skillbridge on the job training|axonius": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -31044,9 +31268,21 @@
 "s": "filtered",
 "t": "2026-11-20"
 },
+"tc:todo remoto 7hrs al día sueldo base s 1230 comisiones s 1500 a más sin tope trabaja desde casa|grupoa365": {
+"s": "filtered",
+"t": "2026-11-30"
+},
+"tc:trabaja desde casa 10am a 6pm clientes interesados asesor de ventas gana hasta más de s 2500 todo remoto|grupoa365": {
+"s": "filtered",
+"t": "2026-11-30"
+},
 "tc:trabaja en casa 2pm a 10pm asesor comercial gana s 1230 s 1800 en comisiones planilla pagos quincenales descansa sábados o domingos|grupoa365": {
 "s": "filtered",
 "t": "2026-11-28"
+},
+"tc:trabaja en casa asesor de ventas clientes potenciales gana más de s 1800 planilla bono pagos quincenales descansa sábado o domingos|grupoa365": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "tc:trabaja remoto atención al cliente con o sin experiencia turno tarde|mdycontactcenter": {
 "s": "filtered",
@@ -31123,6 +31359,10 @@
 "tc:vice president intelligence impact|jobgether": {
 "s": "filtered",
 "t": "2026-11-06"
+},
+"tc:video editor|winona": {
+"s": "filtered",
+"t": "2026-11-30"
 },
 "tc:vp fp a|forter": {
 "s": "filtered",
