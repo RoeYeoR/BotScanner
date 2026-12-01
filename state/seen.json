@@ -1340,6 +1340,14 @@
 "s": "filtered",
 "t": "2026-11-30"
 },
+"alljobs:8924140": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"alljobs:8924175": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -2316,6 +2324,10 @@
 "s": "filtered",
 "t": "2026-11-11"
 },
+"drushim:39064022": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "drushim:39064155": {
 "s": "sent",
 "t": "2026-11-19"
@@ -2552,6 +2564,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"freehire:accounts-payable-clerk-entry-level-opportunity-canonical-bfkryzem": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:adjunct-faculty-accounting-dominican-university-lmejlzm4": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -2600,13 +2616,37 @@
 "s": "rejected",
 "t": "2026-11-26"
 },
+"freehire:ai-safety-specialist-fully-remote-up-to-22-hr-mercor-zct4nr32": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:ai-safety-specialist-fully-remote-up-to-25-hr-mercor-hrszw4yo": {
 "s": "filtered",
 "t": "2026-11-30"
 },
+"freehire:ai-safety-specialist-fully-remote-up-to-45-hr-mercor-pp3akdxt": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:ai-safety-specialist-fully-remote-upto-22-hr-mercor-ztc5utty": {
 "s": "rejected",
 "t": "2026-11-30"
+},
+"freehire:ai-safety-specialist-fully-remote-upto-25-hr-mercor-nxtkrx33": {
+"s": "rejected",
+"t": "2026-12-01"
+},
+"freehire:ai-safety-specialist-fully-remote-upto-35-hr-mercor-7cftxppp": {
+"s": "rejected",
+"t": "2026-12-01"
+},
+"freehire:ai-safety-specialist-fully-remote-upto-45-hr-mercor-x2xyqlsh": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"freehire:ai-safety-specialist-fully-remote-upto-62-hr-mercor-6md64n53": {
+"s": "rejected",
+"t": "2026-12-01"
 },
 "freehire:ai-software-engineer-deloitte-dvcoevkt": {
 "s": "filtered",
@@ -2627,6 +2667,10 @@
 "freehire:algorithm-engineer-medulla-mzuu3j65": {
 "s": "filtered",
 "t": "2026-11-20"
+},
+"freehire:analytical-evaluator-ai-feedback-mercor-xdxy7qt7": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:application-engineer-software-practical-engineer-yael-korentec-technologies-perijqfz": {
 "s": "rejected",
@@ -2652,6 +2696,10 @@
 "s": "filtered",
 "t": "2026-11-20"
 },
+"freehire:associate-product-manager-graduate-agricultural-implements-kubota-corporation-6cbxi7fc": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:associate-site-manager-johnson-johnson-oheyh5em": {
 "s": "filtered",
 "t": "2026-11-18"
@@ -2672,9 +2720,17 @@
 "s": "filtered",
 "t": "2026-11-15"
 },
+"freehire:astrophysics-software-designer-expert-mercor-4kdggjfk": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:audit-intern-financial-sector-deloitte-urniyexd": {
 "s": "filtered",
 "t": "2026-11-17"
+},
+"freehire:audit-intern-jerusalem-office-deloitte-zn7zkuco": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:automotive-cashier-curriemotorsautogroup-oudzelnf": {
 "s": "filtered",
@@ -2711,6 +2767,14 @@
 "freehire:business-data-analyst-pango-5z3xsnst": {
 "s": "filtered",
 "t": "2026-11-23"
+},
+"freehire:business-developer-f-h-paca-lydia-xin3y4gz": {
+"s": "rejected",
+"t": "2026-12-01"
+},
+"freehire:business-development-representative-bdr-coverflex-h6ajs52k": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:business-development-representative-full-time-or-part-time-turnkey-consulting-ircxrcpn": {
 "s": "filtered",
@@ -2784,6 +2848,10 @@
 "s": "filtered",
 "t": "2026-10-22"
 },
+"freehire:clinical-ai-manager-navina-k7eunllp": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:clinical-lab-assistant-ii-full-time-days-northwesternmedicine-wxb5m7tc": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -2807,6 +2875,10 @@
 "freehire:cloud-security-engineer-microsoft-365-quantum-machines-qqapclne": {
 "s": "rejected",
 "t": "2026-11-09"
+},
+"freehire:commerce-specialist-fully-remote-upto-98-hr-mercor-prmlyshf": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:commercial-e-terrain-articles-d-equitation-niveau-anglais-b1-amplhire-7wlfwjjf": {
 "s": "filtered",
@@ -2832,6 +2904,10 @@
 "s": "filtered",
 "t": "2026-10-23"
 },
+"freehire:computer-vision-engineer-fully-remote-upto-135-hr-mercor-s4zsjcbm": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:computer-vision-engineer-kinetic-drone-interception-regulus-n7z2oa4z": {
 "s": "rejected",
 "t": "2026-09-29"
@@ -2840,6 +2916,18 @@
 "s": "filtered",
 "t": "2026-11-16"
 },
+"freehire:consultor-a-de-gobernanza-y-riesgos-en-inteligencia-artificial-knowmad-mood-receziqa": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"freehire:consultor-a-senior-de-gobernanza-e-inteligencia-artificial-knowmad-mood-kaxu4fid": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"freehire:consumer-planning-specialist-fully-remote-upto-120-hr-mercor-smar5z2e": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:cook-2-clubcorp-ucdjij5f": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -2847,6 +2935,10 @@
 "freehire:cook-2-invited-oqbrz56r": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"freehire:cosmology-specialist-fully-remote-upto-100-hr-mercor-sapjtew4": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:creative-social-media-manager-applift-tvl5tncx": {
 "s": "filtered",
@@ -2891,6 +2983,10 @@
 "freehire:danish-speaking-digital-services-support-specialist-kats-recruitment-vjn3jyqw": {
 "s": "filtered",
 "t": "2026-11-26"
+},
+"freehire:danish-speaking-travel-agent-remote-in-greece-eco-plus-solutions-ab-uv7dzhdp": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:data-analyst-stageone-ventures-6zfacclj": {
 "s": "filtered",
@@ -2996,9 +3092,17 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"freehire:document-reviewer-fully-remote-upto-160-hr-mercor-zd55ajhf": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:drvsh-h-vbd-t-ltpkyd-admynystrtyby-htsy-mshrh-arazim-ltd-a22pfjyt": {
 "s": "filtered",
 "t": "2026-11-23"
+},
+"freehire:egocentric-video-analyst-fully-remote-upto-25-hr-mercor-emvzovep": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:electronics-engineer-vald-b6jwquk5": {
 "s": "rejected",
@@ -3268,6 +3372,10 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"freehire:integration-salesforce-devops-specialist-abra-information-technologies-xs6j2okr": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:integration-salesforce-devops-specialist-abra-z2cmiiga": {
 "s": "filtered",
 "t": "2026-11-26"
@@ -3331,6 +3439,10 @@
 "freehire:jr-accounting-associate-manay-cpa-accounting-tax-services-n4cpqd2z": {
 "s": "filtered",
 "t": "2026-11-30"
+},
+"freehire:jr-admin-specialist-document-classification-remote-philippines-magentiq-4rdl4v3l": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:jr-financial-controller-particle-zobbbndr": {
 "s": "filtered",
@@ -3479,6 +3591,10 @@
 "freehire:junior-customer-success-manager-mazebolt-ej7tifzu": {
 "s": "filtered",
 "t": "2026-11-13"
+},
+"freehire:junior-customs-manager-helsing-ouy4u6rl": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:junior-data-analyst-biscience-6xtn6v7g": {
 "s": "filtered",
@@ -3716,6 +3832,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"freehire:junior-performance-marketing-manager-all-genders-workerhero-jcxqprcf": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:junior-pmo-technology-projects-log-on-software-leary2ga": {
 "s": "filtered",
 "t": "2026-11-26"
@@ -3924,6 +4044,10 @@
 "s": "filtered",
 "t": "2026-11-26"
 },
+"freehire:junior-telco-engineer-tieto-tech-consulting-m-f-d-tieto-xstmf5k3": {
+"s": "rejected",
+"t": "2026-12-01"
+},
 "freehire:junior-third-party-risk-management-analyst-tprm-l11-grupo-tecdata-engineering-cpso65uz": {
 "s": "filtered",
 "t": "2026-11-30"
@@ -3931,6 +4055,10 @@
 "freehire:junior-travel-expenses-processor-edenred-brasil-de2l7t44": {
 "s": "filtered",
 "t": "2026-11-29"
+},
+"freehire:junior-travel-expenses-processor-edenred-lsy5nxbw": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:junior-treasury-assistant-rapyd-hbjp7xa4": {
 "s": "filtered",
@@ -4084,6 +4212,14 @@
 "s": "rejected",
 "t": "2026-11-26"
 },
+"freehire:major-account-manage-public-germany-check-point-software-technologies-tlj4xk7p": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"freehire:manager-machine-learning-engineering-checkout-affirm-ay7zovf6": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:marketing-advertising-specialist-jobsseek-pazixmyn": {
 "s": "filtered",
 "t": "2026-11-23"
@@ -4168,6 +4304,10 @@
 "s": "filtered",
 "t": "2026-11-29"
 },
+"freehire:music-evaluator-fully-remote-upto-17-hr-mercor-w56bzwup": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:mvmhh-yt-tshtyvt-vpltpvrmvt-bynh-mlakhvtyt-ai-ops-one-technologies-c325heph": {
 "s": "rejected",
 "t": "2026-11-25"
@@ -4179,6 +4319,10 @@
 "freehire:netsuite-implementer-deloitte-co2kd5wr": {
 "s": "filtered",
 "t": "2026-11-17"
+},
+"freehire:oferta-de-empleo-junior-privacy-data-protection-analyst-dpia-dtia-l11-grupo-tecdata-engineering-h3fimd2h": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:offer-manager-home-solutions-schneider-electric-wh7ilszp": {
 "s": "filtered",
@@ -4235,6 +4379,10 @@
 "freehire:physician-fresenius-medical-care-bunxxp4y": {
 "s": "filtered",
 "t": "2026-10-21"
+},
+"freehire:platform-strategist-fully-remote-upto-160-hr-mercor-xkyqdqde": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:preproduction-coordinator-remote-india-wordbank-4nqxijtb": {
 "s": "filtered",
@@ -4335,6 +4483,14 @@
 "freehire:remote-people-ops-intern-internship-program-scopic-32af7uf7": {
 "s": "filtered",
 "t": "2026-11-28"
+},
+"freehire:remote-sales-rep-1-medtronic-maljmb6q": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"freehire:remote-sales-rep-2-medtronic-u7ycwhh6": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:remote-staff-engineer-frontend-leader-react-next-js-jobs-in-js-e37mjedv": {
 "s": "filtered",
@@ -4480,6 +4636,10 @@
 "s": "filtered",
 "t": "2026-11-27"
 },
+"freehire:senior-information-security-engineer-f-h-lydia-sg3lwdgq": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:senior-infrastructure-architect-maof-m-vp-wtdgjbps": {
 "s": "filtered",
 "t": "2026-11-18"
@@ -4503,6 +4663,10 @@
 "freehire:senior-material-procurement-manager-nvidia-cca54ocq": {
 "s": "filtered",
 "t": "2026-11-27"
+},
+"freehire:senior-media-buyer-dating-remote-adhoq-io-cmbrubct": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:senior-microsoft-dynamics-365-crm-developer-inventyou-it-consulting-7ml5nmh4": {
 "s": "filtered",
@@ -4624,6 +4788,10 @@
 "s": "filtered",
 "t": "2026-11-24"
 },
+"freehire:staff-machine-learning-engineer-credit-international-ml-affirm-ryhgya3t": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "freehire:staff-machine-learning-engineer-l4-twilio-42bysuo5": {
 "s": "filtered",
 "t": "2026-11-24"
@@ -4639,6 +4807,14 @@
 "freehire:sub-contractor-machine-learning-engineer-samsung-electronics-eoz3b4qf": {
 "s": "filtered",
 "t": "2026-10-27"
+},
+"freehire:surgical-technical-sales-representative-shanghai-medtronic-pkzyorlx": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"freehire:sw-engineer-kubernetes-golang-q-tech-frmif6dd": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "freehire:system-engineer-bird-aerosystems-sxutzqpd": {
 "s": "rejected",
@@ -6019,6 +6195,10 @@
 "gh:catonetworks:5042664101": {
 "s": "filtered",
 "t": "2026-11-24"
+},
+"gh:catonetworks:5045187101": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "gh:catonetworks:5049560101": {
 "s": "filtered",
@@ -7568,6 +7748,10 @@
 "s": "filtered",
 "t": "2026-11-30"
 },
+"gh:payoneer:8429753": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "gh:riskified:8443767002": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -7823,6 +8007,10 @@
 "gh:riskified:8945253002": {
 "s": "filtered",
 "t": "2026-11-24"
+},
+"gh:riskified:8960596002": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "gh:riskified:8961781002": {
 "s": "filtered",
@@ -8800,6 +8988,10 @@
 "s": "filtered",
 "t": "2026-11-23"
 },
+"gh:taboola:8417124": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "gh:torq:5796560004": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -9120,6 +9312,14 @@
 "s": "filtered",
 "t": "2026-11-25"
 },
+"gh:transmitsecurity:8960896002": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"gh:transmitsecurity:8961085002": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "gh:via:4114323002": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -9295,6 +9495,10 @@
 "gh:via:8327606002": {
 "s": "filtered",
 "t": "2026-09-27"
+},
+"gh:via:8330207002": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "gh:via:8334684002": {
 "s": "filtered",
@@ -10200,6 +10404,10 @@
 "s": "filtered",
 "t": "2026-11-26"
 },
+"gh:via:8965878002": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "gh:wizinc:4004237006": {
 "s": "filtered",
 "t": "2026-10-13"
@@ -10243,6 +10451,10 @@
 "gh:wizinc:4615172006": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"gh:wizinc:4615184006": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "gh:wizinc:4615211006": {
 "s": "filtered",
@@ -10972,6 +11184,10 @@
 "s": "filtered",
 "t": "2026-11-11"
 },
+"gh:wizinc:4729560006": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "gh:wizinc:4730112006": {
 "s": "filtered",
 "t": "2026-11-18"
@@ -11095,6 +11311,10 @@
 "gh:yotpo:8412583": {
 "s": "filtered",
 "t": "2026-11-24"
+},
+"gh:yotpo:8431688": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "gotfriends:119480": {
 "s": "filtered",
@@ -19012,6 +19232,14 @@
 "s": "sent",
 "t": "2026-11-29"
 },
+"li-job:4496344028": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"li-job:4496548823": {
+"s": "sent",
+"t": "2026-12-01"
+},
 "li-post:7507791510407426048": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -19820,6 +20048,10 @@
 "s": "filtered",
 "t": "2026-10-13"
 },
+"tc:accounts payable clerk entry level opportunity|canonical": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:accounts payable specialist|forter": {
 "s": "filtered",
 "t": "2026-10-23"
@@ -20428,13 +20660,37 @@
 "s": "filtered",
 "t": "2026-11-24"
 },
+"tc:ai safety specialist fully remote up to 22 hr|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:ai safety specialist fully remote up to 25 hr|mercor": {
 "s": "filtered",
 "t": "2026-11-30"
 },
+"tc:ai safety specialist fully remote up to 45 hr|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:ai safety specialist fully remote upto 22 hr|mercor": {
 "s": "rejected",
 "t": "2026-11-30"
+},
+"tc:ai safety specialist fully remote upto 25 hr|mercor": {
+"s": "rejected",
+"t": "2026-12-01"
+},
+"tc:ai safety specialist fully remote upto 35 hr|mercor": {
+"s": "rejected",
+"t": "2026-12-01"
+},
+"tc:ai safety specialist fully remote upto 45 hr|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"tc:ai safety specialist fully remote upto 62 hr|mercor": {
+"s": "rejected",
+"t": "2026-12-01"
 },
 "tc:ai security applied ai researcher|catonetworks": {
 "s": "filtered",
@@ -20724,6 +20980,10 @@
 "s": "rejected",
 "t": "2026-11-24"
 },
+"tc:analytical evaluator ai feedback|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:analytics engineer|aidoc": {
 "s": "rejected",
 "t": "2026-10-19"
@@ -20964,6 +21224,10 @@
 "s": "filtered",
 "t": "2026-11-20"
 },
+"tc:associate product manager graduate agricultural implements|kubota": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:associate publisher account manager smb u s canada|taboola": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -21016,6 +21280,10 @@
 "s": "filtered",
 "t": "2026-11-15"
 },
+"tc:astrophysics software designer expert|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:ate engineer|emerson": {
 "s": "rejected",
 "t": "2026-11-12"
@@ -21035,6 +21303,10 @@
 "tc:audit intern financial sector|deloitte": {
 "s": "filtered",
 "t": "2026-11-17"
+},
+"tc:audit intern jerusalem office|deloitte": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:automation developer|mobilegroup": {
 "s": "filtered",
@@ -21364,6 +21636,10 @@
 "s": "filtered",
 "t": "2026-11-23"
 },
+"tc:business developer f h paca|lydia": {
+"s": "rejected",
+"t": "2026-12-01"
+},
 "tc:business development associate|geoedge": {
 "s": "filtered",
 "t": "2026-10-23"
@@ -21375,6 +21651,10 @@
 "tc:business development manager|riskified": {
 "s": "filtered",
 "t": "2026-11-19"
+},
+"tc:business development representative bdr|coverflex": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:business development representative full time or part time|turnkeyconsulting": {
 "s": "filtered",
@@ -21612,6 +21892,10 @@
 "s": "filtered",
 "t": "2026-10-22"
 },
+"tc:clinical ai manager|navina": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:clinical ai specialist|vizai": {
 "s": "rejected",
 "t": "2026-11-05"
@@ -21675,6 +21959,10 @@
 "tc:cobol developer for a leading organization 5505|ingima": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:commerce specialist fully remote upto 98 hr|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:commercial account executive brazil|catonetworks": {
 "s": "filtered",
@@ -21776,6 +22064,10 @@
 "s": "filtered",
 "t": "2026-11-17"
 },
+"tc:computer vision engineer fully remote upto 135 hr|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:computer vision engineer kinetic drone interception|regulus": {
 "s": "rejected",
 "t": "2026-09-29"
@@ -21815,6 +22107,18 @@
 "tc:construction manager|gornyenergyprofessionalprojectmanagementforrenewableenergyconstructionprojects": {
 "s": "filtered",
 "t": "2026-10-23"
+},
+"tc:consultor a de gobernanza y riesgos en inteligencia artificial|knowmadmood": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"tc:consultor a senior de gobernanza e inteligencia artificial|knowmadmood": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"tc:consumer planning specialist fully remote upto 120 hr|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:content strategist ugc engineer|jobgether": {
 "s": "rejected",
@@ -21863,6 +22167,10 @@
 "tc:corporate secretary india|payoneer": {
 "s": "filtered",
 "t": "2026-11-13"
+},
+"tc:cosmology specialist fully remote upto 100 hr|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:country director|thementorinitiative": {
 "s": "filtered",
@@ -22027,6 +22335,10 @@
 "tc:danish speaking digital services support specialist|katsrecruitment": {
 "s": "filtered",
 "t": "2026-11-26"
+},
+"tc:danish speaking travel agent remote in greece|ecoplussolutionsab": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:data ai engineer|pentera": {
 "s": "filtered",
@@ -22284,6 +22596,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:deal desk and revenue operations manager|transmitsecurity": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:deal desk manager|similarweb": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -22459,6 +22775,10 @@
 "tc:devops engineer kfar netter israel|qualcomm": {
 "s": "rejected",
 "t": "2026-09-28"
+},
+"tc:devops engineer nyc|wiz": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:devops engineering student|intel": {
 "s": "rejected",
@@ -22692,6 +23012,10 @@
 "s": "filtered",
 "t": "2026-11-24"
 },
+"tc:document reviewer fully remote upto 160 hr|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:dotnet developer|optimum": {
 "s": "rejected",
 "t": "2026-10-11"
@@ -22719,6 +23043,10 @@
 "tc:edge computer vision engineer|orcaai": {
 "s": "rejected",
 "t": "2026-10-11"
+},
+"tc:egocentric video analyst fully remote upto 25 hr|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:electronics engineer|vald": {
 "s": "rejected",
@@ -22919,6 +23247,10 @@
 "tc:enterprise sdr west|catonetworks": {
 "s": "filtered",
 "t": "2026-10-28"
+},
+"tc:enterprise sdr|catonetworks": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:enterprise support engineer apac|jamf": {
 "s": "filtered",
@@ -23219,6 +23551,10 @@
 "tc:founding software engineer skunkworks|aitworldwidelogistics": {
 "s": "sent",
 "t": "2026-10-20"
+},
+"tc:fraud data analyst|riskified": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:freight agent freight broker|vame": {
 "s": "filtered",
@@ -23712,6 +24048,10 @@
 "s": "rejected",
 "t": "2026-11-04"
 },
+"tc:full stack engineer|upwindsecurity": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:full stack engineer|yaelkorentec": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -23968,6 +24308,10 @@
 "s": "filtered",
 "t": "2026-10-26"
 },
+"tc:global program manager commercial cross sell|payoneer": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:global sales business development manager|nishaexecutive": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -24091,6 +24435,10 @@
 "tc:gtm enablement program manager ai content infrastructure|wiz": {
 "s": "filtered",
 "t": "2026-10-22"
+},
+"tc:gtm engineer|lumana": {
+"s": "sent",
+"t": "2026-12-01"
 },
 "tc:gtm engineer|panorays": {
 "s": "rejected",
@@ -24388,6 +24736,10 @@
 "s": "filtered",
 "t": "2026-11-26"
 },
+"tc:integration salesforce devops specialist|abrainformation": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:integration salesforce devops specialis|abra": {
 "s": "filtered",
 "t": "2026-11-26"
@@ -24587,6 +24939,10 @@
 "tc:jr accounting associate|manaycpaaccountingtaxservices": {
 "s": "filtered",
 "t": "2026-11-30"
+},
+"tc:jr admin specialist document classification remote philippines|magentiq": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:jr cad engineer|nuvotontechnology": {
 "s": "rejected",
@@ -24839,6 +25195,10 @@
 "tc:junior customer success manager|mazebolt": {
 "s": "filtered",
 "t": "2026-11-13"
+},
+"tc:junior customs manager|helsing": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:junior data analyst python sql|similarweb": {
 "s": "filtered",
@@ -25228,6 +25588,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:junior performance marketing manager all genders|workerhero": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:junior pmo technology projects|logonsoftware": {
 "s": "filtered",
 "t": "2026-11-26"
@@ -25568,9 +25932,17 @@
 "s": "filtered",
 "t": "2026-11-26"
 },
+"tc:junior telco engineer tieto tech consulting m f d|tieto": {
+"s": "rejected",
+"t": "2026-12-01"
+},
 "tc:junior third party risk management analyst tprm l11|grupotecdataengineering": {
 "s": "filtered",
 "t": "2026-11-30"
+},
+"tc:junior travel expenses processor|edenred": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:junior travel expenses processor|edenredbrasil": {
 "s": "filtered",
@@ -25932,6 +26304,10 @@
 "s": "filtered",
 "t": "2026-11-11"
 },
+"tc:major account manage public germany|checkpointsoftware": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:major accounts regional sales manager canada|torq": {
 "s": "filtered",
 "t": "2026-11-10"
@@ -25971,6 +26347,10 @@
 "tc:manager financial systems|axonius": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:manager machine learning engineering checkout|affirm": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:manager of applied ai solutions support engineering|wiz": {
 "s": "filtered",
@@ -26136,6 +26516,10 @@
 "s": "rejected",
 "t": "2026-10-19"
 },
+"tc:music evaluator fully remote upto 17 hr|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:médecin généraliste indépendant téléconsultation marché français|helfy": {
 "s": "filtered",
 "t": "2026-11-09"
@@ -26227,6 +26611,10 @@
 "tc:observability platform team lead|gong": {
 "s": "filtered",
 "t": "2026-11-19"
+},
+"tc:oferta de empleo junior privacy data protection analyst dpia dtia l11|grupotecdataengineering": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:offer manager home solutions|schneiderelectric": {
 "s": "filtered",
@@ -26463,6 +26851,10 @@
 "tc:platform enablement ai engineer|payoneer": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"tc:platform strategist fully remote upto 160 hr|mercor": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:pre post sales engineer|goldjobsמביניםבאנשים": {
 "s": "filtered",
@@ -27275,6 +27667,14 @@
 "tc:remote people ops intern internship program|scopic": {
 "s": "filtered",
 "t": "2026-11-28"
+},
+"tc:remote sales rep 1|medtronic": {
+"s": "filtered",
+"t": "2026-12-01"
+},
+"tc:remote sales rep 2|medtronic": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:remote staff engineer frontend leader react next js|jobsinjs": {
 "s": "filtered",
@@ -28812,6 +29212,10 @@
 "s": "filtered",
 "t": "2026-10-28"
 },
+"tc:senior information security engineer f h|lydia": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:senior infrastructure architect|maofמעוף": {
 "s": "filtered",
 "t": "2026-11-18"
@@ -28931,6 +29335,10 @@
 "tc:senior material procurement manager|nvidia": {
 "s": "filtered",
 "t": "2026-11-27"
+},
+"tc:senior media buyer dating remote|adhoqio": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:senior microsoft dynamics 365 crm developer 37830|מרטנסmertensמקבוצתמלםתים": {
 "s": "filtered",
@@ -29251,6 +29659,10 @@
 "tc:senior sales engineer|catonetworks": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:senior sales engineer|transmitsecurity": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:senior salesforce developer|matrix": {
 "s": "filtered",
@@ -29767,6 +30179,10 @@
 "tc:senior support engineer|appsflyer": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"tc:senior support systems engineer|wiz": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:senior sw backend engineer|appliedmaterials": {
 "s": "filtered",
@@ -30800,6 +31216,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"tc:staff machine learning engineer credit international ml|affirm": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:staff machine learning engineer l4|twilio": {
 "s": "filtered",
 "t": "2026-11-24"
@@ -30964,6 +31384,10 @@
 "s": "filtered",
 "t": "2026-11-06"
 },
+"tc:surgical technical sales representative shanghai|medtronic": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:sw automation student annapurna labs|annapurnalabs": {
 "s": "filtered",
 "t": "2026-11-15"
@@ -30983,6 +31407,10 @@
 "tc:sw engineer frontend infra|yotpo": {
 "s": "rejected",
 "t": "2026-11-16"
+},
+"tc:sw engineer kubernetes golang|qtech": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:sysadmin ג וניור לחברה מובילה שכר 11k 13k|jobspace": {
 "s": "filtered",
@@ -31324,6 +31752,10 @@
 "s": "rejected",
 "t": "2026-10-25"
 },
+"tc:upmarket customer success manager|yotpo": {
+"s": "filtered",
+"t": "2026-12-01"
+},
 "tc:us tax consultant|deloitte": {
 "s": "filtered",
 "t": "2026-11-23"
@@ -31363,6 +31795,10 @@
 "tc:video editor|winona": {
 "s": "filtered",
 "t": "2026-11-30"
+},
+"tc:vp enterprise sales emea|taboola": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:vp fp a|forter": {
 "s": "filtered",
@@ -31443,6 +31879,10 @@
 "tc:אינטגרטור ית|iaiaerospaceindustries": {
 "s": "filtered",
 "t": "2026-10-23"
+},
+"tc:איש qa ג וניור לצפון|ayeletech": {
+"s": "filtered",
+"t": "2026-12-01"
 },
 "tc:איש מכירות טכני ת משרת ג וניור|זוקושילובים": {
 "s": "filtered",
