@@ -2684,6 +2684,10 @@
 "s": "rejected",
 "t": "2026-11-22"
 },
+"freehire:ai-engineer-forward-deployed-engineering-ai-fde-databricks-2t3hrf4j": {
+"s": "filtered",
+"t": "2026-12-04"
+},
 "freehire:ai-engineer-i-weekday-yc-w21-wkudnyug": {
 "s": "rejected",
 "t": "2026-11-26"
@@ -3435,6 +3439,10 @@
 "freehire:entry-level-machine-operator-1st-shift-perfect-plastic-printing-q2bbimif": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"freehire:entry-level-sales-callers-4-per-hour-snappycx-mlbmidx5": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "freehire:entry-level-sap-crm-abra-ur6pfl2a": {
 "s": "filtered",
@@ -4800,6 +4808,10 @@
 "s": "filtered",
 "t": "2026-11-09"
 },
+"freehire:medical-billing-specialist-ar-and-charge-entry-sourcefit-ko4g3bri": {
+"s": "filtered",
+"t": "2026-12-04"
+},
 "freehire:mgyys-t-tkhnvlvgy-t-junior-lla-nysyvn-kvdm-bgyvs-log-on-software-qq3mzu2u": {
 "s": "filtered",
 "t": "2026-12-03"
@@ -5603,6 +5615,10 @@
 "freehire:student-verification-engineer-xsight-labs-ohvpxrdv": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"freehire:stvdnt-yt-lmhlkt-hkhymyh-scodix-3uf5msyw": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "freehire:sub-contractor-machine-learning-engineer-samsung-electronics-eoz3b4qf": {
 "s": "filtered",
@@ -7752,6 +7768,10 @@
 "s": "filtered",
 "t": "2026-12-04"
 },
+"gh:jfrog:8440638": {
+"s": "filtered",
+"t": "2026-12-04"
+},
 "gh:melio:6270088003": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -8659,6 +8679,10 @@
 "gh:payoneer:8414114": {
 "s": "filtered",
 "t": "2026-11-26"
+},
+"gh:payoneer:8416786": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "gh:payoneer:8418744": {
 "s": "filtered",
@@ -9949,6 +9973,10 @@
 "t": "2026-12-01"
 },
 "gh:taboola:8440575": {
+"s": "filtered",
+"t": "2026-12-04"
+},
+"gh:taboola:8441669": {
 "s": "filtered",
 "t": "2026-12-04"
 },
@@ -11404,6 +11432,10 @@
 "s": "filtered",
 "t": "2026-12-03"
 },
+"gh:via:8972054002": {
+"s": "filtered",
+"t": "2026-12-04"
+},
 "gh:wizinc:4004237006": {
 "s": "filtered",
 "t": "2026-10-13"
@@ -12215,6 +12247,10 @@
 "gh:wizinc:4733538006": {
 "s": "filtered",
 "t": "2026-12-03"
+},
+"gh:wizinc:4733594006": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "gh:yotpo:6879751": {
 "s": "filtered",
@@ -20172,6 +20208,10 @@
 "s": "rejected",
 "t": "2026-11-26"
 },
+"li-job:4495485534": {
+"s": "filtered",
+"t": "2026-12-04"
+},
 "li-job:4495503022": {
 "s": "rejected",
 "t": "2026-11-27"
@@ -20212,6 +20252,10 @@
 "s": "filtered",
 "t": "2026-11-29"
 },
+"li-job:4495798432": {
+"s": "rejected",
+"t": "2026-12-04"
+},
 "li-job:4496048291": {
 "s": "filtered",
 "t": "2026-11-28"
@@ -20251,6 +20295,22 @@
 "li-job:4496548823": {
 "s": "sent",
 "t": "2026-12-01"
+},
+"li-job:4496937566": {
+"s": "rejected",
+"t": "2026-12-04"
+},
+"li-job:4498124526": {
+"s": "filtered",
+"t": "2026-12-04"
+},
+"li-job:4498125498": {
+"s": "filtered",
+"t": "2026-12-04"
+},
+"li-job:4498173210": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "li-post:7507791510407426048": {
 "s": "filtered",
@@ -21303,6 +21363,10 @@
 "tc:ai engineer cortex agenitx|paloaltonetworks": {
 "s": "rejected",
 "t": "2026-11-16"
+},
+"tc:ai engineer forward deployed engineering ai fde|databricks": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "tc:ai engineer i|weekdayycw21": {
 "s": "rejected",
@@ -24536,6 +24600,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:entry level sales callers 4 per hour|snappycx": {
+"s": "filtered",
+"t": "2026-12-04"
+},
 "tc:entry level sap crm|abra": {
 "s": "filtered",
 "t": "2026-11-19"
@@ -25096,6 +25164,10 @@
 "s": "sent",
 "t": "2026-11-04"
 },
+"tc:full stack developer|deloitte": {
+"s": "filtered",
+"t": "2026-12-04"
+},
 "tc:full stack developer|iaiaerospaceindustries": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -25223,6 +25295,10 @@
 "tc:full stack engineer|conntour": {
 "s": "sent",
 "t": "2026-10-19"
+},
+"tc:full stack engineer|ecoplant": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "tc:full stack engineer|evergreenfinance": {
 "s": "filtered",
@@ -25467,6 +25543,10 @@
 "tc:fullstack node angular|compie": {
 "s": "filtered",
 "t": "2026-11-29"
+},
+"tc:fullstack node js angular|compie": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "tc:fy27 ai driven test automation engineering intern|qualcomm": {
 "s": "rejected",
@@ -27948,6 +28028,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:marketing operations manager|jfrog": {
+"s": "filtered",
+"t": "2026-12-04"
+},
 "tc:marketing operations manager|similarweb": {
 "s": "filtered",
 "t": "2026-10-20"
@@ -27979,6 +28063,10 @@
 "tc:mechanical engineer|nishaנישה": {
 "s": "filtered",
 "t": "2026-11-15"
+},
+"tc:medical billing specialist ar and charge entry|sourcefit": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "tc:merchandise manage|tenengroup": {
 "s": "filtered",
@@ -28371,6 +28459,10 @@
 "tc:payments product manager|riskified": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:payroll analyst apac|payoneer": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "tc:payroll analyst europe|payoneer": {
 "s": "filtered",
@@ -29332,6 +29424,10 @@
 "s": "filtered",
 "t": "2026-11-25"
 },
+"tc:regional vice president sales nordics|wiz": {
+"s": "filtered",
+"t": "2026-12-04"
+},
 "tc:regional vice president strategic solution engineering central|jfrog": {
 "s": "filtered",
 "t": "2026-10-13"
@@ -29635,6 +29731,10 @@
 "tc:salesforce developer|extreme": {
 "s": "filtered",
 "t": "2026-10-26"
+},
+"tc:salesforce developer|logonsoftware": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "tc:salesforce developer|nuvei": {
 "s": "filtered",
@@ -32708,6 +32808,10 @@
 "s": "rejected",
 "t": "2026-10-13"
 },
+"tc:software engineer|innovidbymediaocean": {
+"s": "rejected",
+"t": "2026-12-04"
+},
 "tc:software engineer|iscar": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -32919,6 +33023,10 @@
 "tc:sourcing analyst|gehealthcare": {
 "s": "filtered",
 "t": "2026-11-24"
+},
+"tc:sox itgc expert|taboola": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "tc:sox specialist|taboola": {
 "s": "filtered",
@@ -34392,6 +34500,10 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"tc:מפתח ת תוכנה לכלי תחקור|iaiaerospaceindustries": {
+"s": "rejected",
+"t": "2026-12-04"
+},
 "tc:מפתח ת תוכניות הדרכה טכנולוגיות לנוער bu usa|עמותתבנתיביאודי": {
 "s": "rejected",
 "t": "2026-11-05"
@@ -34419,6 +34531,10 @@
 "tc:סוכנ ת ביטוח ג וניור לסוכנות מובילה בראשון לציון|כיווןהשמההביתשלךלקריירה": {
 "s": "filtered",
 "t": "2026-11-15"
+},
+"tc:סטודנט ית למחלקת הכימיה|scodix": {
+"s": "filtered",
+"t": "2026-12-04"
 },
 "tc:סטודנט ית לפיתוח ui|rafaeladvanceddefensesystems": {
 "s": "filtered",
