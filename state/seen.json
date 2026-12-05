@@ -2964,6 +2964,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"freehire:business-analyst-mainframe-cobol-payments-grupo-tecdata-engineering-pmflmzf4": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "freehire:business-data-analyst-pango-5z3xsnst": {
 "s": "filtered",
 "t": "2026-11-23"
@@ -3152,6 +3156,14 @@
 "s": "filtered",
 "t": "2026-12-01"
 },
+"freehire:consultor-funcional-banca-mainframe-optimizacion-batch-grupo-tecdata-engineering-vabwdreb": {
+"s": "filtered",
+"t": "2026-12-05"
+},
+"freehire:consultor-salesforce-service-cloud-voice-grupo-tecdata-engineering-2t4acoou": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "freehire:consultor-tecnico-senior-de-microsoft-365-y-power-platform-grupo-tecdata-engineering-2nlyhbgy": {
 "s": "filtered",
 "t": "2026-12-02"
@@ -3248,6 +3260,10 @@
 "s": "filtered",
 "t": "2026-12-01"
 },
+"freehire:data-analyst-junior-grupo-tecdata-engineering-d3235c6m": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "freehire:data-analyst-stageone-ventures-6zfacclj": {
 "s": "filtered",
 "t": "2026-11-09"
@@ -3339,6 +3355,10 @@
 "freehire:devops-engineer-edge-and-developer-experience-remote-eligible-in-bulgaria-smartsheet-cqo7txb3": {
 "s": "rejected",
 "t": "2026-12-02"
+},
+"freehire:devops-engineer-sre-grupo-tecdata-engineering-bmfxtg7r": {
+"s": "rejected",
+"t": "2026-12-05"
 },
 "freehire:digital-clinical-supply-planning-specialist-icon-zlzgrukn": {
 "s": "filtered",
@@ -3596,6 +3616,14 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"freehire:g-vnyvr-yt-abtht-aykhvt-qms-isms-meddev-soft-gywxdavn": {
+"s": "filtered",
+"t": "2026-12-05"
+},
+"freehire:generalist-expert-mercor-5pn4r2yu": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "freehire:glasvezellasser-besix-iz4viqnw": {
 "s": "filtered",
 "t": "2026-11-29"
@@ -3724,9 +3752,17 @@
 "s": "filtered",
 "t": "2026-11-29"
 },
+"freehire:information-analyst-genero-cyber-security-akqocf65": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "freehire:information-technology-help-desk-jobsseek-2ihicp73": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"freehire:ingeniero-devops-senior-grupo-tecdata-engineering-xdnqdqul": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "freehire:inside-sales-representative-champro-7govqyqf": {
 "s": "filtered",
@@ -4012,6 +4048,10 @@
 "s": "filtered",
 "t": "2026-12-02"
 },
+"freehire:junior-customer-success-manager-brandshield-ffonu7rl": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "freehire:junior-customer-success-manager-commit-gd5ly4dc": {
 "s": "filtered",
 "t": "2026-10-21"
@@ -4135,6 +4175,10 @@
 "freehire:junior-embedded-software-integration-engineer-mentee-robotics-lyg64zab": {
 "s": "rejected",
 "t": "2026-11-05"
+},
+"freehire:junior-expansion-account-executive-nextiva-indyty6n": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "freehire:junior-finance-analyst-skapion-qbzkcthm": {
 "s": "filtered",
@@ -4824,6 +4868,10 @@
 "s": "filtered",
 "t": "2026-11-27"
 },
+"freehire:microsoft-power-platform-grupo-tecdata-engineering-kjcs6eub": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "freehire:ml-engineer-cover-hxezf5nf": {
 "s": "rejected",
 "t": "2026-11-25"
@@ -5023,6 +5071,10 @@
 "freehire:postdoctoral-researcher-ben-gurion-university-of-the-negev-vqtrnitg": {
 "s": "filtered",
 "t": "2026-12-04"
+},
+"freehire:power-platform-consultant-grupo-tecdata-engineering-qqxx3tmq": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "freehire:preproduction-coordinator-remote-india-wordbank-4nqxijtb": {
 "s": "filtered",
@@ -5236,6 +5288,10 @@
 "s": "filtered",
 "t": "2026-11-22"
 },
+"freehire:sales-engineer-remote-apac-tuxcare-asoexfrt": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "freehire:sales-executive-cyprus-e-commerce-saas-base-poland-45qxv74k": {
 "s": "filtered",
 "t": "2026-11-28"
@@ -5255,6 +5311,10 @@
 "freehire:sap-successfactors-ec-time-off-time-tracking-consultant-1-foundever-ynkwvko2": {
 "s": "filtered",
 "t": "2026-12-02"
+},
+"freehire:sap-support-specialist-compie-technologies-gsdzoxmm": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "freehire:scientific-expert-fully-remote-upto-54-hr-part-time-mercor-fzxntsaz": {
 "s": "filtered",
@@ -5544,6 +5604,14 @@
 "s": "filtered",
 "t": "2026-12-02"
 },
+"freehire:software-engineering-intern-texas-instruments-2qflpnlr": {
+"s": "rejected",
+"t": "2026-12-05"
+},
+"freehire:software-engineering-intern-texas-instruments-india-vtgeobsw": {
+"s": "rejected",
+"t": "2026-12-05"
+},
 "freehire:solutions-architect-java-aws-apis-100-remoto-solo-residentes-espana-knowmad-mood-2jnblask": {
 "s": "filtered",
 "t": "2026-12-03"
@@ -5652,6 +5720,14 @@
 "s": "filtered",
 "t": "2026-12-04"
 },
+"freehire:team-lead-tecnico-java-aws-machine-learning-grupo-tecdata-engineering-tw4a4pou": {
+"s": "filtered",
+"t": "2026-12-05"
+},
+"freehire:team-lead-tecnico-java-aws-ml-grupo-tecdata-engineering-heuhgct4": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "freehire:team8-ai-native-vc-associate-cybersecurity-ai-infrastructure-team8-s5hqu4cn": {
 "s": "rejected",
 "t": "2026-12-03"
@@ -5692,6 +5768,10 @@
 "s": "filtered",
 "t": "2026-11-27"
 },
+"freehire:threat-assessment-manager-australia-concentric-fohm2toz": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "freehire:tkhnay-hndsay-ahzkh-lm-rkhvt-yytsvr-mtkdmvt-vishay-precision-group-inc-vpg-2xasocjc": {
 "s": "filtered",
 "t": "2026-11-27"
@@ -5704,6 +5784,10 @@
 "s": "filtered",
 "t": "2026-12-02"
 },
+"freehire:todo-en-casa-asesor-de-ventas-clientes-potenciales-gana-mas-de-s-1800-planilla-bono-pagos-quincenales-descansa-sabado-o-domingos-grupo-a365-cv4wv465": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "freehire:todo-remoto-7hrs-al-dia-sueldo-base-s-1230-comisiones-s-1500-a-mas-sin-tope-trabaja-desde-casa-grupo-a365-im4cnoij": {
 "s": "filtered",
 "t": "2026-11-30"
@@ -5711,6 +5795,10 @@
 "freehire:todo-remoto-asesor-call-center-gana-hasta-mas-de-s-2000-bono-de-internet-trabaja-desde-casa-grupo-a365-lfw2ulmn": {
 "s": "filtered",
 "t": "2026-12-03"
+},
+"freehire:todo-remoto-asesor-call-center-gana-hasta-mas-de-s-2500-bono-de-internet-trabaja-desde-casa-grupo-a365-rqgotwyx": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "freehire:todo-remoto-asesor-de-ventas-clientes-potenciales-gana-mas-de-s-1800-planilla-bono-pagos-quincenales-descansa-sabado-o-domingos-grupo-a365-szg7zzci": {
 "s": "filtered",
@@ -7111,6 +7199,10 @@
 "gh:catonetworks:5055285101": {
 "s": "filtered",
 "t": "2026-12-02"
+},
+"gh:catonetworks:5059485101": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "gh:forter:6347082002": {
 "s": "filtered",
@@ -14200,6 +14292,10 @@
 "s": "filtered",
 "t": "2026-10-24"
 },
+"li-job:4464185919": {
+"s": "rejected",
+"t": "2026-12-05"
+},
 "li-job:4464327329": {
 "s": "filtered",
 "t": "2026-09-29"
@@ -20252,6 +20348,10 @@
 "s": "filtered",
 "t": "2026-11-29"
 },
+"li-job:4495709350": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "li-job:4495798432": {
 "s": "rejected",
 "t": "2026-12-04"
@@ -20300,6 +20400,18 @@
 "s": "rejected",
 "t": "2026-12-04"
 },
+"li-job:4497301138": {
+"s": "rejected",
+"t": "2026-12-05"
+},
+"li-job:4497549321": {
+"s": "rejected",
+"t": "2026-12-05"
+},
+"li-job:4497753055": {
+"s": "rejected",
+"t": "2026-12-05"
+},
 "li-job:4498124526": {
 "s": "filtered",
 "t": "2026-12-04"
@@ -20308,9 +20420,25 @@
 "s": "filtered",
 "t": "2026-12-04"
 },
+"li-job:4498163436": {
+"s": "filtered",
+"t": "2026-12-05"
+},
+"li-job:4498163484": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "li-job:4498173210": {
 "s": "filtered",
 "t": "2026-12-04"
+},
+"li-job:4498213962": {
+"s": "rejected",
+"t": "2026-12-05"
+},
+"li-job:4498822814": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "li-post:7507791510407426048": {
 "s": "filtered",
@@ -22700,6 +22828,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:behavioral threat assessment manager australia remote|concentric": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:benchmarking evaluation researcher|tairc": {
 "s": "filtered",
 "t": "2026-11-27"
@@ -22828,6 +22960,10 @@
 "s": "sent",
 "t": "2026-10-25"
 },
+"tc:business analyst mainframe cobol payments|grupotecdataengineering": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:business analyst|yanoljagoglobal": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -22935,6 +23071,10 @@
 "tc:c developer|mprest": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:c developer|yaelkorentec": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "tc:c embedded real time developer hadera|dhinternationalschool": {
 "s": "rejected",
@@ -23356,6 +23496,14 @@
 "s": "filtered",
 "t": "2026-12-01"
 },
+"tc:consultor funcional banca mainframe optimización batch|grupotecdataengineering": {
+"s": "filtered",
+"t": "2026-12-05"
+},
+"tc:consultor salesforce service cloud voice|grupotecdataengineering": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:consultor técnico senior de microsoft 365 y power platform|grupotecdataengineering": {
 "s": "filtered",
 "t": "2026-12-02"
@@ -23644,6 +23792,10 @@
 "s": "filtered",
 "t": "2026-11-20"
 },
+"tc:data analyst junior|grupotecdataengineering": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:data analyst|appsflyer": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -23703,6 +23855,10 @@
 "tc:data engineer expert|onedatai": {
 "s": "filtered",
 "t": "2026-11-12"
+},
+"tc:data engineer intern|amazon": {
+"s": "rejected",
+"t": "2026-12-05"
 },
 "tc:data engineer leading company 5373|ingima": {
 "s": "rejected",
@@ -24080,6 +24236,10 @@
 "s": "filtered",
 "t": "2026-12-01"
 },
+"tc:devops engineer sre|grupotecdataengineering": {
+"s": "rejected",
+"t": "2026-12-05"
+},
 "tc:devops engineering student|intel": {
 "s": "rejected",
 "t": "2026-10-28"
@@ -24151,6 +24311,10 @@
 "tc:digital system analyst|peakinnovation": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:digital systems analyst 38292|מרטנסmertensמקבוצתמלםתים": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "tc:digital systems analyst web mobile leading company 5375|ingima": {
 "s": "filtered",
@@ -24623,6 +24787,10 @@
 "tc:erp developer priority erp|confidential": {
 "s": "rejected",
 "t": "2026-10-21"
+},
+"tc:erp developer|challengegroup": {
+"s": "rejected",
+"t": "2026-12-05"
 },
 "tc:erp implementation specialists menahel4u|menahel4u": {
 "s": "filtered",
@@ -25616,6 +25784,10 @@
 "s": "filtered",
 "t": "2026-11-14"
 },
+"tc:generalist expert|mercor": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:generative ai developer|yaelkorentec": {
 "s": "filtered",
 "t": "2026-10-21"
@@ -25639,6 +25811,10 @@
 "tc:generative ai engineer|compie": {
 "s": "filtered",
 "t": "2026-09-29"
+},
+"tc:generative ai engineer|confidental": {
+"s": "rejected",
+"t": "2026-12-05"
 },
 "tc:generative ai engineer|kaltura": {
 "s": "filtered",
@@ -26104,6 +26280,10 @@
 "s": "filtered",
 "t": "2026-11-20"
 },
+"tc:information analyst|generocybersecurity": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:information technology help desk|jobsseek": {
 "s": "filtered",
 "t": "2026-11-18"
@@ -26111,6 +26291,10 @@
 "tc:infrastructure operations engineer|jobgether": {
 "s": "rejected",
 "t": "2026-11-10"
+},
+"tc:ingeniero devops senior|grupotecdataengineering": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "tc:innovation partnerships manager|taboola": {
 "s": "filtered",
@@ -26688,6 +26872,10 @@
 "s": "filtered",
 "t": "2026-12-03"
 },
+"tc:junior customer success manager|brandshield": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:junior customer success manager|commit": {
 "s": "filtered",
 "t": "2026-10-21"
@@ -26871,6 +27059,10 @@
 "tc:junior erp business applications specialist|פוליטקסטכנולוגיות": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"tc:junior expansion account executive|nextiva": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "tc:junior field support engineer|mornex": {
 "s": "filtered",
@@ -28084,6 +28276,10 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"tc:microsoft power platform|grupotecdataengineering": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:mid enterprise account executive brazil|wiz": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -28203,6 +28399,10 @@
 "tc:named accounts regional sales manager socal|torq": {
 "s": "filtered",
 "t": "2026-11-13"
+},
+"tc:national partners channel se|catonetworks": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "tc:navigation algorithm developer|starbirdai": {
 "s": "rejected",
@@ -28587,6 +28787,10 @@
 "tc:postdoctoral researcher|bengurionuniversityofthenegev": {
 "s": "filtered",
 "t": "2026-12-04"
+},
+"tc:power platform consultant|grupotecdataengineering": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "tc:pre post sales engineer|goldjobsמביניםבאנשים": {
 "s": "filtered",
@@ -29664,6 +29868,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:sales engineer remote apac|tuxcare": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:sales engineer socal|torq": {
 "s": "filtered",
 "t": "2026-11-18"
@@ -29784,6 +29992,10 @@
 "s": "rejected",
 "t": "2026-11-25"
 },
+"tc:sap crm financing systems implementer 26191|yaelgroup": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:sap developer|sqlinkgroup": {
 "s": "rejected",
 "t": "2026-11-05"
@@ -29795,6 +30007,10 @@
 "tc:sap successfactors ec time off time tracking consultant 1|foundever": {
 "s": "filtered",
 "t": "2026-12-02"
+},
+"tc:sap support specialist|compie": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "tc:sapiens emerge developer 38001|מרטנסmertensמקבוצתמלםתים": {
 "s": "filtered",
@@ -31980,6 +32196,10 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"tc:senior software engineer|voyantis": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:senior software integration engineer|payoneer": {
 "s": "filtered",
 "t": "2026-10-25"
@@ -32596,6 +32816,10 @@
 "s": "rejected",
 "t": "2026-11-07"
 },
+"tc:software engineer iii pinpoint journalists suite|google": {
+"s": "rejected",
+"t": "2026-12-05"
+},
 "tc:software engineer iii waze|google": {
 "s": "rejected",
 "t": "2026-11-18"
@@ -32712,6 +32936,14 @@
 "s": "rejected",
 "t": "2026-11-04"
 },
+"tc:software engineering intern|texasinstruments": {
+"s": "rejected",
+"t": "2026-12-05"
+},
+"tc:software engineering intern|texasinstrumentsindia": {
+"s": "rejected",
+"t": "2026-12-05"
+},
 "tc:software engineering manager|riskified": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -32747,6 +32979,10 @@
 "tc:software engineer|checkpointsoftware": {
 "s": "filtered",
 "t": "2026-11-10"
+},
+"tc:software engineer|chilebusinessapartments": {
+"s": "rejected",
+"t": "2026-12-05"
 },
 "tc:software engineer|circeus": {
 "s": "filtered",
@@ -33472,6 +33708,14 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"tc:team lead técnico java aws machine learning|grupotecdataengineering": {
+"s": "filtered",
+"t": "2026-12-05"
+},
+"tc:team lead técnico java aws ml|grupotecdataengineering": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:team manager player coach enterprise sales emea|similarweb": {
 "s": "filtered",
 "t": "2026-10-23"
@@ -33680,6 +33924,10 @@
 "s": "filtered",
 "t": "2026-11-20"
 },
+"tc:todo en casa asesor de ventas clientes potenciales gana más de s 1800 planilla bono pagos quincenales descansa sábado o domingos|grupoa365": {
+"s": "filtered",
+"t": "2026-12-05"
+},
 "tc:todo remoto 7hrs al día sueldo base s 1230 comisiones s 1500 a más sin tope trabaja desde casa|grupoa365": {
 "s": "filtered",
 "t": "2026-11-30"
@@ -33687,6 +33935,10 @@
 "tc:todo remoto asesor call center gana hasta más de s 2000 bono de internet trabaja desde casa|grupoa365": {
 "s": "filtered",
 "t": "2026-12-03"
+},
+"tc:todo remoto asesor call center gana hasta más de s 2500 bono de internet trabaja desde casa|grupoa365": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "tc:todo remoto asesor de ventas clientes potenciales gana más de s 1800 planilla bono pagos quincenales descansa sábado o domingos|grupoa365": {
 "s": "filtered",
@@ -33943,6 +34195,10 @@
 "tc:ברוקר ית ג וניור ית לחברה בהרצליה|חברהחסויה": {
 "s": "filtered",
 "t": "2026-10-20"
+},
+"tc:ג וניור ית אבטחת איכות qms isms|meddevsoft": {
+"s": "filtered",
+"t": "2026-12-05"
 },
 "tc:דובר ת לעיריית הוד השרון|עירייתהודהשרוןhodhasharonmunicipality": {
 "s": "filtered",
