@@ -1376,6 +1376,10 @@
 "s": "filtered",
 "t": "2026-12-04"
 },
+"alljobs:8930314": {
+"s": "rejected",
+"t": "2026-12-06"
+},
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -3312,6 +3316,10 @@
 "s": "rejected",
 "t": "2026-10-11"
 },
+"freehire:deep-learning-algorithm-team-lead-object-perception-mobileye-e5wnp3v6": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "freehire:deep-learning-algorithms-engineer-corephotonics-ltd-q57oubg2": {
 "s": "rejected",
 "t": "2026-11-25"
@@ -3455,6 +3463,10 @@
 "freehire:enterprise-support-engineer-apac-jamf-fg5ell5p": {
 "s": "filtered",
 "t": "2026-11-25"
+},
+"freehire:entry-clerk-assistant-west-ashley-high-school-fqqemac3": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "freehire:entry-level-customer-service-associate-tilton-3rd-mach-1-stores-draeda4r": {
 "s": "filtered",
@@ -3763,6 +3775,10 @@
 "freehire:information-technology-help-desk-jobsseek-2ihicp73": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"freehire:information-technology-security-engineer-one-technologies-5zvcfm6y": {
+"s": "rejected",
+"t": "2026-12-06"
 },
 "freehire:ingeniero-devops-senior-grupo-tecdata-engineering-xdnqdqul": {
 "s": "filtered",
@@ -4508,6 +4524,10 @@
 "s": "filtered",
 "t": "2026-11-12"
 },
+"freehire:junior-saas-sales-executive-conqum-systems-nsg6u6sf": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "freehire:junior-sales-development-representative-m-w-d-imsm-mb7kooxx": {
 "s": "filtered",
 "t": "2026-12-04"
@@ -4755,6 +4775,10 @@
 "freehire:machine-learning-developer-kela-technologies-uqtd45tn": {
 "s": "rejected",
 "t": "2026-10-07"
+},
+"freehire:machine-learning-engineer-26186-yael-group-ulops7ln": {
+"s": "sent",
+"t": "2026-12-06"
 },
 "freehire:machine-learning-engineer-agentic-ai-apple-qfkm3pyh": {
 "s": "rejected",
@@ -5236,6 +5260,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"freehire:research-engineer-qodo-735iccg2": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "freehire:research-specialist-domain-expert-mercor-vftmyvsd": {
 "s": "filtered",
 "t": "2026-12-02"
@@ -5563,6 +5591,10 @@
 "freehire:senior-staff-machine-learning-engineer-generative-ai-zoox-2jcynyqg": {
 "s": "filtered",
 "t": "2026-11-25"
+},
+"freehire:senior-strategy-planning-manager-ai-digital-lantaavs": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "freehire:senior-tax-specialist-o-i-xeq2qi6i": {
 "s": "filtered",
@@ -8820,6 +8852,10 @@
 "s": "filtered",
 "t": "2026-12-04"
 },
+"gh:payoneer:8438298": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "gh:payoneer:8441880": {
 "s": "filtered",
 "t": "2026-12-04"
@@ -10075,6 +10111,10 @@
 "gh:taboola:8406199": {
 "s": "filtered",
 "t": "2026-11-23"
+},
+"gh:taboola:8414090": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "gh:taboola:8417124": {
 "s": "filtered",
@@ -20416,9 +20456,17 @@
 "s": "rejected",
 "t": "2026-12-05"
 },
+"li-job:4496185554": {
+"s": "rejected",
+"t": "2026-12-06"
+},
 "li-job:4496344028": {
 "s": "filtered",
 "t": "2026-12-01"
+},
+"li-job:4496410287": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "li-job:4496548823": {
 "s": "sent",
@@ -20487,6 +20535,10 @@
 "li-job:4498822814": {
 "s": "filtered",
 "t": "2026-12-05"
+},
+"li-job:4498927451": {
+"s": "rejected",
+"t": "2026-12-06"
 },
 "li-post:7507791510407426048": {
 "s": "filtered",
@@ -21132,6 +21184,50 @@
 "s": "filtered",
 "t": "2026-11-28"
 },
+"li-post:7533102688096423937": {
+"s": "filtered",
+"t": "2026-12-06"
+},
+"li-post:7533189553235521536": {
+"s": "filtered",
+"t": "2026-12-06"
+},
+"li-post:7533241041437646848": {
+"s": "filtered",
+"t": "2026-12-06"
+},
+"li-post:7533437422001598464": {
+"s": "rejected",
+"t": "2026-12-06"
+},
+"li-post:7533468042727714817": {
+"s": "filtered",
+"t": "2026-12-06"
+},
+"li-post:7533478352364445696": {
+"s": "rejected",
+"t": "2026-12-06"
+},
+"li-post:7533791772234162176": {
+"s": "rejected",
+"t": "2026-12-06"
+},
+"li-post:7533844919904497664": {
+"s": "filtered",
+"t": "2026-12-06"
+},
+"li-post:7533915253269774336": {
+"s": "filtered",
+"t": "2026-12-06"
+},
+"li-post:7534074017507332096": {
+"s": "sent",
+"t": "2026-12-06"
+},
+"li-post:7534234497324675073": {
+"s": "rejected",
+"t": "2026-12-06"
+},
 "tc:2026 graduate software dev engineer|amazonwebservicesaws": {
 "s": "sent",
 "t": "2026-10-22"
@@ -21755,6 +21851,10 @@
 "tc:ai lead|sqlink": {
 "s": "filtered",
 "t": "2026-10-28"
+},
+"tc:ai loop engineer|searchapi": {
+"s": "rejected",
+"t": "2026-12-06"
 },
 "tc:ai manager|tnuva": {
 "s": "filtered",
@@ -24148,6 +24248,10 @@
 "s": "rejected",
 "t": "2026-10-11"
 },
+"tc:deep learning algorithm team lead object perception|mobileye": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:deep learning algorithms engineer|corephotonics": {
 "s": "rejected",
 "t": "2026-11-25"
@@ -24808,6 +24912,10 @@
 "s": "filtered",
 "t": "2026-11-25"
 },
+"tc:entry clerk assistant|westashleyhighschool": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:entry level customer service associate tilton 3rd|mach1stores": {
 "s": "filtered",
 "t": "2026-09-29"
@@ -25363,6 +25471,10 @@
 "tc:full stack developer relocation to prague|similarweb": {
 "s": "filtered",
 "t": "2026-11-24"
+},
+"tc:full stack developer לצוות data r d בבנק מוביל באזור המרכז|jobist": {
+"s": "rejected",
+"t": "2026-12-06"
 },
 "tc:full stack developers 300|triollafromdesigntoproductlaunch": {
 "s": "rejected",
@@ -26180,6 +26292,10 @@
 "s": "filtered",
 "t": "2026-11-14"
 },
+"tc:head of product taboola news|taboola": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:head of real estate|discountbankבנקדיסקונט": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -26355,6 +26471,10 @@
 "tc:information technology help desk|jobsseek": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"tc:information technology security engineer|one": {
+"s": "rejected",
+"t": "2026-12-06"
 },
 "tc:infrastructure operations engineer|jobgether": {
 "s": "rejected",
@@ -27588,6 +27708,10 @@
 "s": "filtered",
 "t": "2026-10-25"
 },
+"tc:junior saas sales executive|conqumsystems": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:junior sales development representative m w d|imsm": {
 "s": "filtered",
 "t": "2026-12-04"
@@ -28043,6 +28167,10 @@
 "tc:machine learning developer|kela": {
 "s": "rejected",
 "t": "2026-10-07"
+},
+"tc:machine learning engineer 26186|yaelgroup": {
+"s": "sent",
+"t": "2026-12-06"
 },
 "tc:machine learning engineer agentic ai|apple": {
 "s": "rejected",
@@ -29036,6 +29164,10 @@
 "s": "filtered",
 "t": "2026-11-04"
 },
+"tc:principal software engineer|payoneer": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:principal technical director ecology|slrconsulting": {
 "s": "filtered",
 "t": "2026-11-29"
@@ -29759,6 +29891,10 @@
 "tc:research engineer network|catonetworks": {
 "s": "filtered",
 "t": "2026-09-29"
+},
+"tc:research engineer|qodo": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "tc:research lead|mosaicai": {
 "s": "filtered",
@@ -32376,6 +32512,10 @@
 "s": "filtered",
 "t": "2026-11-09"
 },
+"tc:senior strategy planning manager|aidigital": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:senior support engineer|appsflyer": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -33995,6 +34135,10 @@
 "tc:technical support team lead|impactnetworksgroup": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"tc:technical systems analyst digital|logonsoftware": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "tc:territory representative|medtronic": {
 "s": "filtered",
