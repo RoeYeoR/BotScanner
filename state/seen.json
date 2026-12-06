@@ -1360,6 +1360,10 @@
 "s": "filtered",
 "t": "2026-12-02"
 },
+"alljobs:8925199": {
+"s": "rejected",
+"t": "2026-12-06"
+},
 "alljobs:8927393": {
 "s": "filtered",
 "t": "2026-12-03"
@@ -1377,6 +1381,10 @@
 "t": "2026-12-04"
 },
 "alljobs:8930314": {
+"s": "rejected",
+"t": "2026-12-06"
+},
+"alljobs:8931920": {
 "s": "rejected",
 "t": "2026-12-06"
 },
@@ -2368,6 +2376,10 @@
 "s": "sent",
 "t": "2026-11-19"
 },
+"drushim:39066758": {
+"s": "sent",
+"t": "2026-12-06"
+},
 "drushim:39066891": {
 "s": "rejected",
 "t": "2026-11-24"
@@ -2676,6 +2688,10 @@
 "s": "filtered",
 "t": "2026-11-29"
 },
+"freehire:ai-architecture-lead-hunter-nfsx4cgf": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "freehire:ai-art-specialisit-superplay-3ylpcebg": {
 "s": "rejected",
 "t": "2026-11-18"
@@ -2979,6 +2995,10 @@
 "freehire:business-data-analyst-pango-5z3xsnst": {
 "s": "filtered",
 "t": "2026-11-23"
+},
+"freehire:business-data-analyst-pango-tqj377hl": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "freehire:business-developer-f-h-paca-lydia-xin3y4gz": {
 "s": "rejected",
@@ -3408,6 +3428,10 @@
 "s": "filtered",
 "t": "2026-11-23"
 },
+"freehire:e-commerce-growth-coordinator-liss-i73aoylf": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "freehire:e-commerce-marketing-analyst-orbis-capital-agent-67twbd5j": {
 "s": "filtered",
 "t": "2026-12-02"
@@ -3759,6 +3783,10 @@
 "freehire:ils-junior-manager-abra-mb7on6qy": {
 "s": "filtered",
 "t": "2026-11-27"
+},
+"freehire:ils-manager-abra-information-technologies-akb7wyjm": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "freehire:ils-manager-abra-jdendcje": {
 "s": "filtered",
@@ -5323,6 +5351,10 @@
 "freehire:sales-development-representative-menahel4u-menahel4u-jol3sbsl": {
 "s": "filtered",
 "t": "2026-11-22"
+},
+"freehire:sales-development-representative-sdr-entry-into-the-tech-industry-jb-5751-recruitx-egwv25ra": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "freehire:sales-engineer-remote-apac-tuxcare-asoexfrt": {
 "s": "filtered",
@@ -8844,6 +8876,10 @@
 "s": "filtered",
 "t": "2026-12-04"
 },
+"gh:payoneer:8429123": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "gh:payoneer:8429753": {
 "s": "filtered",
 "t": "2026-12-01"
@@ -9139,6 +9175,10 @@
 "gh:riskified:8961954002": {
 "s": "filtered",
 "t": "2026-11-25"
+},
+"gh:riskified:8966741002": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "gh:similarweb:4880149": {
 "s": "filtered",
@@ -20204,6 +20244,10 @@
 "s": "filtered",
 "t": "2026-11-27"
 },
+"li-job:4493803146": {
+"s": "rejected",
+"t": "2026-12-06"
+},
 "li-job:4493804544": {
 "s": "sent",
 "t": "2026-11-26"
@@ -20235,6 +20279,10 @@
 "li-job:4493838212": {
 "s": "sent",
 "t": "2026-11-26"
+},
+"li-job:4493896135": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "li-job:4493900482": {
 "s": "sent",
@@ -20464,6 +20512,10 @@
 "s": "filtered",
 "t": "2026-12-01"
 },
+"li-job:4496400520": {
+"s": "rejected",
+"t": "2026-12-06"
+},
 "li-job:4496410287": {
 "s": "filtered",
 "t": "2026-12-06"
@@ -20499,6 +20551,18 @@
 "li-job:4497757365": {
 "s": "rejected",
 "t": "2026-12-05"
+},
+"li-job:4497789534": {
+"s": "sent",
+"t": "2026-12-06"
+},
+"li-job:4497797489": {
+"s": "rejected",
+"t": "2026-12-06"
+},
+"li-job:4498006013": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "li-job:4498124526": {
 "s": "filtered",
@@ -20537,6 +20601,22 @@
 "t": "2026-12-05"
 },
 "li-job:4498927451": {
+"s": "rejected",
+"t": "2026-12-06"
+},
+"li-job:4498950661": {
+"s": "filtered",
+"t": "2026-12-06"
+},
+"li-job:4498962438": {
+"s": "filtered",
+"t": "2026-12-06"
+},
+"li-job:4498976433": {
+"s": "filtered",
+"t": "2026-12-06"
+},
+"li-job:4498987588": {
 "s": "rejected",
 "t": "2026-12-06"
 },
@@ -21520,6 +21600,10 @@
 "s": "rejected",
 "t": "2026-11-04"
 },
+"tc:ai architecture lead|hunter": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:ai architect|gotfriends": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -21527,6 +21611,10 @@
 "tc:ai art specialisit|superplay": {
 "s": "rejected",
 "t": "2026-11-18"
+},
+"tc:ai automation implementer student position|abra": {
+"s": "rejected",
+"t": "2026-12-06"
 },
 "tc:ai automation specialist it department|birdaerosystems": {
 "s": "sent",
@@ -23248,6 +23336,10 @@
 "s": "rejected",
 "t": "2026-09-28"
 },
+"tc:c software engineer ai dsp processor simulators|ethosia": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:c software engineer nas group|infinidat": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -23263,6 +23355,10 @@
 "tc:c software engineer|mobileye": {
 "s": "sent",
 "t": "2026-11-05"
+},
+"tc:c software engineer|sqlinkgroup": {
+"s": "rejected",
+"t": "2026-12-06"
 },
 "tc:c software engineer|thales": {
 "s": "rejected",
@@ -24052,6 +24148,10 @@
 "s": "filtered",
 "t": "2026-11-27"
 },
+"tc:data engineer|riskified": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:data engineer|tairc": {
 "s": "rejected",
 "t": "2026-11-10"
@@ -24319,6 +24419,10 @@
 "tc:deployed ai product strategist|jfrog": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"tc:deployment creative technologist|sett": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "tc:deputy cdo|jobgether": {
 "s": "filtered",
@@ -24667,6 +24771,10 @@
 "tc:dynamics crm software developer 37864|מרטנסmertensמקבוצתמלםתים": {
 "s": "rejected",
 "t": "2026-10-22"
+},
+"tc:e commerce growth coordinator|liss": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "tc:e commerce marketing analyst orbis capital|agent": {
 "s": "filtered",
@@ -25104,6 +25212,10 @@
 "s": "filtered",
 "t": "2026-10-28"
 },
+"tc:financial data analyst|payoneer": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:financial systems analyst 5133|ingima": {
 "s": "filtered",
 "t": "2026-09-29"
@@ -25203,6 +25315,10 @@
 "tc:forward deployed engineer|chalk": {
 "s": "rejected",
 "t": "2026-10-21"
+},
+"tc:forward deployed engineer|codevalue": {
+"s": "rejected",
+"t": "2026-12-06"
 },
 "tc:forward deployed engineer|deloitte": {
 "s": "filtered",
@@ -26408,6 +26524,10 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"tc:ils manager|abrainformation": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:image processing engineer algorithms and architecture haifa|qualcomm": {
 "s": "rejected",
 "t": "2026-10-26"
@@ -26956,6 +27076,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:junior business data analyst|pango": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:junior business data analyst|superplay": {
 "s": "filtered",
 "t": "2026-09-29"
@@ -27311,6 +27435,10 @@
 "tc:junior full stack developer חברה גדולה במרכז הארץ|peaxtalent": {
 "s": "rejected",
 "t": "2026-11-12"
+},
+"tc:junior full stack developer|adte": {
+"s": "sent",
+"t": "2026-12-06"
 },
 "tc:junior full stack developer|artlist": {
 "s": "sent",
@@ -29716,6 +29844,10 @@
 "s": "rejected",
 "t": "2026-10-19"
 },
+"tc:realtime software engineer|jobsseek": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:reconciliation bookkeeper|payoneer": {
 "s": "filtered",
 "t": "2026-09-29"
@@ -30031,6 +30163,10 @@
 "tc:sales development representative menahel4u|menahel4u": {
 "s": "filtered",
 "t": "2026-11-22"
+},
+"tc:sales development representative sdr entry into the tech industry jb 5751|recruitx": {
+"s": "filtered",
+"t": "2026-12-06"
 },
 "tc:sales development representative tel aviv|agora": {
 "s": "filtered",
@@ -32764,6 +32900,10 @@
 "s": "rejected",
 "t": "2026-10-07"
 },
+"tc:software developer|hp": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:software developer|infinidat": {
 "s": "sent",
 "t": "2026-10-20"
@@ -33275,6 +33415,10 @@
 "tc:software engineer|innovidbymediaocean": {
 "s": "rejected",
 "t": "2026-12-04"
+},
+"tc:software engineer|inuitive": {
+"s": "rejected",
+"t": "2026-12-06"
 },
 "tc:software engineer|iscar": {
 "s": "filtered",
@@ -34780,6 +34924,10 @@
 "s": "filtered",
 "t": "2026-11-26"
 },
+"tc:מיישם ת ערוצים דיגיטליים במערכות מידע digital channels implementer|maofמעוף": {
+"s": "filtered",
+"t": "2026-12-06"
+},
 "tc:מיישמ ת ai מנוסה לחברה יצרנית בגליל המערבי|מיטבמשאביאנושותוכנהmeitavjob": {
 "s": "rejected",
 "t": "2026-10-13"
@@ -34939,6 +35087,10 @@
 "tc:מפתח ת full stack מינמום שנות ניסיון 6 7 שנים|goldoffice": {
 "s": "filtered",
 "t": "2026-11-19"
+},
+"tc:מפתח ת gcp|קונסיסטמערכות": {
+"s": "rejected",
+"t": "2026-12-06"
 },
 "tc:מפתח ת high level לאפליקציות במערכות rt embedded לצוות תוכנות מוטסות|iaiaerospaceindustries": {
 "s": "filtered",
