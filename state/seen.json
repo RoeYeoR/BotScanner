@@ -1284,6 +1284,10 @@
 "s": "rejected",
 "t": "2026-11-24"
 },
+"alljobs:8914901": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "alljobs:8914920": {
 "s": "rejected",
 "t": "2026-11-28"
@@ -1387,6 +1391,14 @@
 "alljobs:8931920": {
 "s": "rejected",
 "t": "2026-12-06"
+},
+"alljobs:8931958": {
+"s": "filtered",
+"t": "2026-12-07"
+},
+"alljobs:8932797": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
@@ -2300,6 +2312,10 @@
 "s": "sent",
 "t": "2026-12-04"
 },
+"drushim:39015591": {
+"s": "rejected",
+"t": "2026-12-07"
+},
 "drushim:39016256": {
 "s": "filtered",
 "t": "2026-11-16"
@@ -2624,6 +2640,10 @@
 "s": "rejected",
 "t": "2026-12-04"
 },
+"drushim:39325557": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -2800,6 +2820,10 @@
 "s": "rejected",
 "t": "2026-11-25"
 },
+"freehire:application-security-one-technologies-fceflgwc": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "freehire:applied-physics-phd-question-author-ai-trainer-mercor-llffo5di": {
 "s": "rejected",
 "t": "2026-12-02"
@@ -2863,6 +2887,10 @@
 "freehire:astrophysics-software-designer-expert-mercor-4kdggjfk": {
 "s": "filtered",
 "t": "2026-12-01"
+},
+"freehire:atencion-al-cliente-remoto-turno-manana-solo-hasta-las-6pm-mdy-contact-center-m3ydandu": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "freehire:audit-intern-financial-sector-deloitte-urniyexd": {
 "s": "filtered",
@@ -3420,9 +3448,17 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"freehire:docente-de-comunicaciones-y-lenguaje-modalidad-virtual-senati-uterimo4": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "freehire:document-reviewer-fully-remote-upto-160-hr-mercor-zd55ajhf": {
 "s": "filtered",
 "t": "2026-12-01"
+},
+"freehire:document-reviewer-fully-remote-upto-70-hr-mercor-iabntgyl": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "freehire:drvsh-h-vbd-t-ltpkyd-admynystrtyby-htsy-mshrh-arazim-ltd-a22pfjyt": {
 "s": "filtered",
@@ -5864,6 +5900,10 @@
 "s": "filtered",
 "t": "2026-12-05"
 },
+"freehire:todo-remoto-7hrs-al-dia-asesor-de-ventas-gana-hasta-mas-de-2500-comisones-ilimitadas-grupo-a365-kb2pn6bt": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "freehire:todo-remoto-7hrs-al-dia-sueldo-base-s-1230-comisiones-s-1500-a-mas-sin-tope-trabaja-desde-casa-grupo-a365-im4cnoij": {
 "s": "filtered",
 "t": "2026-11-30"
@@ -5879,6 +5919,10 @@
 "freehire:todo-remoto-asesor-de-ventas-clientes-potenciales-gana-mas-de-s-1800-planilla-bono-pagos-quincenales-descansa-sabado-o-domingos-grupo-a365-szg7zzci": {
 "s": "filtered",
 "t": "2026-12-04"
+},
+"freehire:todo-remoto-turno-pm-asesor-de-ventas-clientes-potenciales-gana-mas-de-s-1800-planilla-bono-pagos-quincenales-descansa-sabado-o-domingos-grupo-a365-usbf74tg": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "freehire:trabaja-desde-casa-10am-a-6pm-clientes-interesados-asesor-de-ventas-gana-hasta-mas-de-s-2500-todo-remoto-grupo-a365-z22t3yvk": {
 "s": "filtered",
@@ -7284,6 +7328,10 @@
 "s": "filtered",
 "t": "2026-12-05"
 },
+"gh:catonetworks:5059625101": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "gh:forter:6347082002": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -7463,6 +7511,10 @@
 "gh:forter:8968403002": {
 "s": "filtered",
 "t": "2026-12-04"
+},
+"gh:forter:8974107002": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "gh:jfrog:6638800": {
 "s": "filtered",
@@ -7923,6 +7975,18 @@
 "gh:jfrog:8418795": {
 "s": "filtered",
 "t": "2026-11-26"
+},
+"gh:jfrog:8419462": {
+"s": "filtered",
+"t": "2026-12-07"
+},
+"gh:jfrog:8420234": {
+"s": "filtered",
+"t": "2026-12-07"
+},
+"gh:jfrog:8420240": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "gh:jfrog:8427429": {
 "s": "filtered",
@@ -10392,6 +10456,10 @@
 "s": "filtered",
 "t": "2026-12-03"
 },
+"gh:torq:6281540004": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "gh:transmitsecurity:7565350002": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -11627,6 +11695,10 @@
 "gh:via:8972054002": {
 "s": "filtered",
 "t": "2026-12-04"
+},
+"gh:via:8973934002": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "gh:wizinc:4004237006": {
 "s": "filtered",
@@ -12928,6 +13000,10 @@
 "s": "filtered",
 "t": "2026-11-25"
 },
+"gotfriends:155626": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "gotfriends:155628": {
 "s": "filtered",
 "t": "2026-11-25"
@@ -12935,6 +13011,14 @@
 "gotfriends:155633": {
 "s": "filtered",
 "t": "2026-11-25"
+},
+"gotfriends:155645": {
+"s": "filtered",
+"t": "2026-12-07"
+},
+"gotfriends:155648": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "lever:walkme:02b322f2-c1d5-4cd2-be76-e530c159f0ac": {
 "s": "filtered",
@@ -19548,6 +19632,10 @@
 "s": "filtered",
 "t": "2026-11-16"
 },
+"li-job:4490297224": {
+"s": "rejected",
+"t": "2026-12-07"
+},
 "li-job:4490299116": {
 "s": "rejected",
 "t": "2026-11-16"
@@ -20520,9 +20608,21 @@
 "s": "filtered",
 "t": "2026-12-06"
 },
+"li-job:4496426823": {
+"s": "filtered",
+"t": "2026-12-07"
+},
+"li-job:4496466015": {
+"s": "sent",
+"t": "2026-12-07"
+},
 "li-job:4496548823": {
 "s": "sent",
 "t": "2026-12-01"
+},
+"li-job:4496711354": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "li-job:4496937566": {
 "s": "rejected",
@@ -20619,6 +20719,18 @@
 "li-job:4498987588": {
 "s": "rejected",
 "t": "2026-12-06"
+},
+"li-job:4499224532": {
+"s": "sent",
+"t": "2026-12-07"
+},
+"li-job:4499239860": {
+"s": "rejected",
+"t": "2026-12-07"
+},
+"li-job:4499259932": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "li-post:7507791510407426048": {
 "s": "filtered",
@@ -22332,6 +22444,10 @@
 "s": "rejected",
 "t": "2026-10-13"
 },
+"tc:algorithm developer student|mobileye": {
+"s": "rejected",
+"t": "2026-12-07"
+},
 "tc:algorithm developer vision algorithms|mobileye": {
 "s": "rejected",
 "t": "2026-11-11"
@@ -22511,6 +22627,10 @@
 "tc:application security team lead|appsflyer": {
 "s": "filtered",
 "t": "2026-10-13"
+},
+"tc:application security|one": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "tc:application support engineer|bgoneconsultants": {
 "s": "filtered",
@@ -22791,6 +22911,10 @@
 "tc:ate software engineer|yaelkorentec": {
 "s": "rejected",
 "t": "2026-10-13"
+},
+"tc:atención al cliente remoto turno mañana solo hasta las 6pm|mdycontactcenter": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "tc:audit intern financial sector|deloitte": {
 "s": "filtered",
@@ -23243,6 +23367,10 @@
 "tc:business development representative bdr|coverflex": {
 "s": "filtered",
 "t": "2026-12-01"
+},
+"tc:business development representative french dutch speaker|jfrog": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "tc:business development representative full time or part time|turnkeyconsulting": {
 "s": "filtered",
@@ -24480,6 +24608,10 @@
 "s": "rejected",
 "t": "2026-11-09"
 },
+"tc:devops cloud engineer entry level career path|infinitylabsrd": {
+"s": "rejected",
+"t": "2026-12-07"
+},
 "tc:devops engineer edge and developer experience remote eligible in bulgaria|smartsheet": {
 "s": "rejected",
 "t": "2026-12-02"
@@ -24515,6 +24647,10 @@
 "tc:devops engineer|helfy": {
 "s": "rejected",
 "t": "2026-11-29"
+},
+"tc:devops engineer|jfrog": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "tc:devops engineer|logonsoftware": {
 "s": "filtered",
@@ -24748,9 +24884,17 @@
 "s": "filtered",
 "t": "2026-11-24"
 },
+"tc:docente de comunicaciones y lenguaje modalidad virtual|senati": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "tc:document reviewer fully remote upto 160 hr|mercor": {
 "s": "filtered",
 "t": "2026-12-01"
+},
+"tc:document reviewer fully remote upto 70 hr|mercor": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "tc:dotnet developer|optimum": {
 "s": "rejected",
@@ -25795,6 +25939,10 @@
 "tc:full stack engineer|infraedgeil": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:full stack engineer|jfrog": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "tc:full stack engineer|klyrosecurity": {
 "s": "filtered",
@@ -27540,6 +27688,10 @@
 "s": "rejected",
 "t": "2026-10-11"
 },
+"tc:junior it ai automation developer|verbitai": {
+"s": "sent",
+"t": "2026-12-07"
+},
 "tc:junior it help desk|logonsoftware": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -28043,6 +28195,10 @@
 "tc:junior technical integration specialist|solitics": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"tc:junior technical product manager|topsoftטופסופטהשמהומיקורחוץ": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "tc:junior technical recruiter 24985|yaelgroup": {
 "s": "filtered",
@@ -30268,6 +30424,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"tc:salesforce crm consultant tel aviv|iecelectricחברתהחשמללישראל": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "tc:salesforce developer 36364|מרטנסmertensמקבוצתמלםתים": {
 "s": "rejected",
 "t": "2026-10-26"
@@ -32212,6 +32372,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:senior software engineer applicative infra team|catonetworks": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "tc:senior software engineer backend team|rylo": {
 "s": "filtered",
 "t": "2026-11-05"
@@ -32255,6 +32419,10 @@
 "tc:senior software engineer cloud data platforms ramat gan|qualcomm": {
 "s": "filtered",
 "t": "2026-10-24"
+},
+"tc:senior software engineer cloud infrastructure|torq": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "tc:senior software engineer cloud migration tooling idira|paloaltonetworks": {
 "s": "filtered",
@@ -32771,6 +32939,10 @@
 "tc:signal processing ai engineer|ethosia": {
 "s": "rejected",
 "t": "2026-09-29"
+},
+"tc:signal processing engineer|dialog": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "tc:signal processing engineer|jobsseek": {
 "s": "filtered",
@@ -33876,6 +34048,10 @@
 "s": "filtered",
 "t": "2026-12-04"
 },
+"tc:strategic alliance manager|forter": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "tc:strategic business development representative|riskified": {
 "s": "filtered",
 "t": "2026-10-24"
@@ -34304,6 +34480,10 @@
 "s": "filtered",
 "t": "2026-12-05"
 },
+"tc:todo remoto 7hrs al día asesor de ventas gana hasta más de 2500 comisones ilimitadas|grupoa365": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "tc:todo remoto 7hrs al día sueldo base s 1230 comisiones s 1500 a más sin tope trabaja desde casa|grupoa365": {
 "s": "filtered",
 "t": "2026-11-30"
@@ -34319,6 +34499,10 @@
 "tc:todo remoto asesor de ventas clientes potenciales gana más de s 1800 planilla bono pagos quincenales descansa sábado o domingos|grupoa365": {
 "s": "filtered",
 "t": "2026-12-04"
+},
+"tc:todo remoto turno pm asesor de ventas clientes potenciales gana más de s 1800 planilla bono pagos quincenales descansa sábado o domingos|grupoa365": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "tc:trabaja desde casa 10am a 6pm clientes interesados asesor de ventas gana hasta más de s 2500 todo remoto|grupoa365": {
 "s": "filtered",
@@ -34752,6 +34936,10 @@
 "s": "filtered",
 "t": "2026-12-04"
 },
+"tc:לחברה גדולה בתחום ההנדסה והתכנון בקריית גת דרוש ה bim coordinator junior|עוגןהדרכות": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "tc:לחברה טכנולוגית דרוש ה מפתח ת עסקי ג וניור|manpowerשירותומכירה": {
 "s": "rejected",
 "t": "2026-09-28"
@@ -34848,6 +35036,10 @@
 "s": "filtered",
 "t": "2026-10-20"
 },
+"tc:מהנדס ת בקרה ותוכנה|elgoteam": {
+"s": "filtered",
+"t": "2026-12-07"
+},
 "tc:מהנדס ת ולידציה|elbitsystems": {
 "s": "filtered",
 "t": "2026-09-29"
@@ -34879,6 +35071,10 @@
 "tc:מהנדסים ות ג וניור מתחילים את הקריירה בביצוע ישר בלב הפרויקט|אלעדגיוסוהשמה": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"tc:מהנדסת תוכנה generalist בתחום הרובוטיקה|pickeragrobotics": {
+"s": "sent",
+"t": "2026-12-07"
 },
 "tc:מומחה ai|iaiaerospaceindustries": {
 "s": "rejected",
@@ -35063,6 +35259,10 @@
 "tc:מפתח ת ai שתי משרות באגף דיגיטל ודאטה מערך מחשוב ומערכות מידע jb 2599|הטכניוןמכוןטכנולוגילישראל": {
 "s": "sent",
 "t": "2026-11-17"
+},
+"tc:מפתח ת ai|topsoftטופסופטהשמהומיקורחוץ": {
+"s": "filtered",
+"t": "2026-12-07"
 },
 "tc:מפתח ת ai|אלעדמערכות": {
 "s": "rejected",
