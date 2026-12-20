@@ -2888,12 +2888,48 @@
 "s": "rejected",
 "t": "2026-12-11"
 },
+"drushim:39370777": {
+"s": "rejected",
+"t": "2026-12-20"
+},
 "drushim:39385445": {
 "s": "filtered",
 "t": "2026-12-20"
 },
 "drushim:39390062": {
 "s": "rejected",
+"t": "2026-12-20"
+},
+"drushim:39395724": {
+"s": "rejected",
+"t": "2026-12-20"
+},
+"drushim:39399828": {
+"s": "filtered",
+"t": "2026-12-20"
+},
+"drushim:39403419": {
+"s": "rejected",
+"t": "2026-12-20"
+},
+"drushim:39409328": {
+"s": "rejected",
+"t": "2026-12-20"
+},
+"drushim:39412235": {
+"s": "filtered",
+"t": "2026-12-20"
+},
+"drushim:39413774": {
+"s": "filtered",
+"t": "2026-12-20"
+},
+"drushim:39422077": {
+"s": "rejected",
+"t": "2026-12-20"
+},
+"drushim:39431045": {
+"s": "sent",
 "t": "2026-12-20"
 },
 "drushim:39431843": {
@@ -3575,6 +3611,10 @@
 "freehire:cook-2-invited-oqbrz56r": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"freehire:corporate-security-engineer-upwind-security-ausrx2gm": {
+"s": "rejected",
+"t": "2026-12-20"
 },
 "freehire:cosmology-specialist-fully-remote-upto-100-hr-mercor-sapjtew4": {
 "s": "filtered",
@@ -4315,6 +4355,10 @@
 "freehire:it-junior-devops-engineer-8fig-xkehe27y": {
 "s": "rejected",
 "t": "2026-12-09"
+},
+"freehire:it-manager-airobotics-yydpnpn5": {
+"s": "filtered",
+"t": "2026-12-20"
 },
 "freehire:it-operations-support-graduate-engineer-ericsson-worldwide-rmbgstuy": {
 "s": "filtered",
@@ -5388,6 +5432,10 @@
 "s": "rejected",
 "t": "2026-11-19"
 },
+"freehire:machine-learning-engineer-compie-pro-p3sl433z": {
+"s": "filtered",
+"t": "2026-12-20"
+},
 "freehire:machine-learning-engineer-generative-ai-hold-yozmatech-args3427": {
 "s": "filtered",
 "t": "2026-10-25"
@@ -5948,6 +5996,10 @@
 "s": "filtered",
 "t": "2026-12-02"
 },
+"freehire:rkhz-t-dygytl-mshrt-stvdnt-50-mshrh-lkmpvs-g-vynt-vvahl-myers-jdc-brookdale-institute-toyiqrel": {
+"s": "filtered",
+"t": "2026-12-20"
+},
 "freehire:rkhz-t-kshry-gvmlyn-vkhylh-mtrvvst-the-jewish-agency-for-israel-e3zicked": {
 "s": "filtered",
 "t": "2026-11-18"
@@ -6047,6 +6099,10 @@
 "freehire:sdr-abra-information-technologies-tjbdz7i4": {
 "s": "filtered",
 "t": "2026-11-17"
+},
+"freehire:secops-lead-fluent-trade-technologies-fwrlx72f": {
+"s": "filtered",
+"t": "2026-12-20"
 },
 "freehire:security-network-administrator-lumenis-t2t27iw4": {
 "s": "filtered",
@@ -6375,6 +6431,10 @@
 "freehire:software-engineer-intern-tomia-k4ygabpe": {
 "s": "filtered",
 "t": "2026-12-02"
+},
+"freehire:software-engineer-uav-command-control-systems-bluebird-aero-systems-ltd-4leqpohy": {
+"s": "rejected",
+"t": "2026-12-20"
 },
 "freehire:software-engineering-intern-texas-instruments-2qflpnlr": {
 "s": "rejected",
@@ -22000,6 +22060,38 @@
 "s": "filtered",
 "t": "2026-12-10"
 },
+"li-job:4502826145": {
+"s": "filtered",
+"t": "2026-12-20"
+},
+"li-job:4503079187": {
+"s": "sent",
+"t": "2026-12-20"
+},
+"li-job:4503378753": {
+"s": "filtered",
+"t": "2026-12-20"
+},
+"li-job:4503600758": {
+"s": "filtered",
+"t": "2026-12-20"
+},
+"li-job:4504398706": {
+"s": "rejected",
+"t": "2026-12-20"
+},
+"li-job:4504512217": {
+"s": "rejected",
+"t": "2026-12-20"
+},
+"li-job:4504523787": {
+"s": "sent",
+"t": "2026-12-20"
+},
+"li-job:4504527558": {
+"s": "rejected",
+"t": "2026-12-20"
+},
 "li-post:7507791510407426048": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -25348,6 +25440,10 @@
 "s": "filtered",
 "t": "2026-11-13"
 },
+"tc:corporate security engineer|upwindsecurity": {
+"s": "rejected",
+"t": "2026-12-20"
+},
 "tc:cosmology specialist fully remote upto 100 hr|mercor": {
 "s": "filtered",
 "t": "2026-12-01"
@@ -26780,6 +26876,10 @@
 "s": "filtered",
 "t": "2026-12-02"
 },
+"tc:fde software engineer|twinesecurity": {
+"s": "filtered",
+"t": "2026-12-20"
+},
 "tc:fde|reco": {
 "s": "filtered",
 "t": "2026-11-10"
@@ -27284,6 +27384,10 @@
 "s": "filtered",
 "t": "2026-10-28"
 },
+"tc:full stack developer|nessנסטכנולוגיות": {
+"s": "rejected",
+"t": "2026-12-20"
+},
 "tc:full stack developer|optimalnets": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -27323,6 +27427,10 @@
 "tc:full stack engineer ai first|moveosource": {
 "s": "rejected",
 "t": "2026-11-10"
+},
+"tc:full stack engineer applied ai|jeenai": {
+"s": "rejected",
+"t": "2026-12-20"
 },
 "tc:full stack engineer credit team|balance": {
 "s": "sent",
@@ -27563,6 +27671,10 @@
 "tc:full stack net developer|comblack": {
 "s": "filtered",
 "t": "2026-11-12"
+},
+"tc:full stack shopify developer|codevalue": {
+"s": "rejected",
+"t": "2026-12-20"
 },
 "tc:full stack shopify developer|iranifactory54": {
 "s": "filtered",
@@ -28492,6 +28604,10 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"tc:it manager|airobotics": {
+"s": "filtered",
+"t": "2026-12-20"
+},
 "tc:it operations support graduate engineer|ericssonworldwide": {
 "s": "filtered",
 "t": "2026-11-25"
@@ -28727,6 +28843,10 @@
 "tc:junior agronomist|ecophage": {
 "s": "filtered",
 "t": "2026-12-11"
+},
+"tc:junior ai builder|notraffic": {
+"s": "sent",
+"t": "2026-12-20"
 },
 "tc:junior ai data systems developer|mayven": {
 "s": "sent",
@@ -29267,6 +29387,10 @@
 "tc:junior full stack engineer|rivhit": {
 "s": "sent",
 "t": "2026-11-11"
+},
+"tc:junior full stack engineer|thinkz": {
+"s": "sent",
+"t": "2026-12-20"
 },
 "tc:junior full stack engineer|workiz": {
 "s": "rejected",
@@ -30231,6 +30355,10 @@
 "tc:machine learning engineer|bigabid": {
 "s": "rejected",
 "t": "2026-11-19"
+},
+"tc:machine learning engineer|compiepro": {
+"s": "filtered",
+"t": "2026-12-20"
 },
 "tc:machine learning engineer|corgi": {
 "s": "sent",
@@ -32459,6 +32587,10 @@
 "tc:sdr|abrainformation": {
 "s": "filtered",
 "t": "2026-11-17"
+},
+"tc:secops lead|fluenttrade": {
+"s": "filtered",
+"t": "2026-12-20"
 },
 "tc:security automation engineer|sunbit": {
 "s": "rejected",
@@ -35540,6 +35672,10 @@
 "s": "rejected",
 "t": "2026-11-04"
 },
+"tc:software engineer uav command control systems|bluebirdaerosystems": {
+"s": "rejected",
+"t": "2026-12-20"
+},
 "tc:software engineering intern|texasinstruments": {
 "s": "rejected",
 "t": "2026-12-05"
@@ -35708,6 +35844,10 @@
 "s": "filtered",
 "t": "2026-10-24"
 },
+"tc:software engineer|plexai": {
+"s": "filtered",
+"t": "2026-12-20"
+},
 "tc:software engineer|readygroup": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -35715,6 +35855,10 @@
 "tc:software engineer|riskified": {
 "s": "rejected",
 "t": "2026-10-18"
+},
+"tc:software engineer|skai": {
+"s": "filtered",
+"t": "2026-12-20"
 },
 "tc:software engineer|staffin": {
 "s": "rejected",
@@ -37687,6 +37831,10 @@
 "tc:רכז ת גיוס טכנולוגי|degelus": {
 "s": "filtered",
 "t": "2026-11-24"
+},
+"tc:רכז ת דיגיטל משרת סטודנט 50 משרה לקמפוס ג וינט וואהל|myersjdcbrookdaleinstitute": {
+"s": "filtered",
+"t": "2026-12-20"
 },
 "tc:רכז ת הטמעת ai ותמיכה טכנולוגית לחברת נדל ן בנתניה|alljobsmatch": {
 "s": "rejected",
