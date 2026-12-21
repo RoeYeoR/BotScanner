@@ -1520,6 +1520,10 @@
 "s": "sent",
 "t": "2026-12-20"
 },
+"alljobs:8946766": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "alljobs:8948289": {
 "s": "rejected",
 "t": "2026-12-20"
@@ -1531,6 +1535,10 @@
 "alljobs:8948395": {
 "s": "rejected",
 "t": "2026-12-20"
+},
+"alljobs:8948422": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "alljobs:8948986": {
 "s": "rejected",
@@ -2960,6 +2968,10 @@
 "s": "rejected",
 "t": "2026-12-20"
 },
+"drushim:39462775": {
+"s": "rejected",
+"t": "2026-12-21"
+},
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -3551,6 +3563,10 @@
 "freehire:computer-vision-engineer-fully-remote-upto-135-hr-mercor-s4zsjcbm": {
 "s": "filtered",
 "t": "2026-12-01"
+},
+"freehire:computer-vision-engineer-jobsseek-zdg7z4zu": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "freehire:computer-vision-engineer-kinetic-drone-interception-regulus-n7z2oa4z": {
 "s": "rejected",
@@ -5644,6 +5660,10 @@
 "s": "filtered",
 "t": "2026-12-01"
 },
+"freehire:mvbyl-t-thlykhy-tp-vl-vkyymvt-bmrlv-g-l-oreal-63dtlmiq": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "freehire:mvmhh-yt-tshtyvt-vpltpvrmvt-bynh-mlakhvtyt-ai-ops-one-technologies-c325heph": {
 "s": "rejected",
 "t": "2026-11-25"
@@ -5775,6 +5795,10 @@
 "freehire:physics-phd-quantum-computing-expert-mercor-nqlnkzvj": {
 "s": "filtered",
 "t": "2026-12-02"
+},
+"freehire:platform-senior-software-engineer-remote-akamai-technologies-ezngwl6n": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "freehire:platform-strategist-fully-remote-upto-160-hr-mercor-xkyqdqde": {
 "s": "filtered",
@@ -5980,6 +6004,10 @@
 "s": "filtered",
 "t": "2026-12-02"
 },
+"freehire:researcher-final-u5q4agsn": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "freehire:responsable-qualite-projet-eolien-crt-construction-stlplvn7": {
 "s": "filtered",
 "t": "2026-12-11"
@@ -6164,6 +6192,10 @@
 "s": "filtered",
 "t": "2026-11-24"
 },
+"freehire:senior-algorithm-developer-notraffic-udjtwjey": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "freehire:senior-android-developer-100-remote-6-months-fixed-contract-jobgether-agydz6hv": {
 "s": "filtered",
 "t": "2026-12-08"
@@ -6211,6 +6243,10 @@
 "freehire:senior-data-ml-engineer-3d-perception-team-mobileye-2nkx4bld": {
 "s": "filtered",
 "t": "2026-10-25"
+},
+"freehire:senior-data-scientist-stampli-nmpf4oey": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "freehire:senior-deep-learning-algorithm-engineer-sensing-group-mobileye-pz74egdw": {
 "s": "filtered",
@@ -6731,6 +6767,10 @@
 "freehire:v-i-e-java-backend-engineer-all-gender-alten-i3w3zihe": {
 "s": "filtered",
 "t": "2026-12-11"
+},
+"freehire:vbd-t-aryzh-phibro-animal-health-z2qs2waa": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "freehire:vendedor-a-de-canal-moderno-para-bosch-home-confort-m-h-d-bosch-avswq6ix": {
 "s": "filtered",
@@ -7315,6 +7355,14 @@
 "gh:axonius:8207992003": {
 "s": "filtered",
 "t": "2026-12-20"
+},
+"gh:axonius:8239837003": {
+"s": "filtered",
+"t": "2026-12-21"
+},
+"gh:axonius:8239838003": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "gh:catonetworks:4252047101": {
 "s": "filtered",
@@ -9068,6 +9116,10 @@
 "s": "filtered",
 "t": "2026-09-27"
 },
+"gh:payoneer:7410570": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "gh:payoneer:7431085": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -9936,6 +9988,22 @@
 "s": "filtered",
 "t": "2026-12-20"
 },
+"gh:payoneer:8497651": {
+"s": "filtered",
+"t": "2026-12-21"
+},
+"gh:payoneer:8497705": {
+"s": "filtered",
+"t": "2026-12-21"
+},
+"gh:payoneer:8505591": {
+"s": "filtered",
+"t": "2026-12-21"
+},
+"gh:payoneer:8505651": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "gh:riskified:8443767002": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -10704,6 +10772,10 @@
 "s": "filtered",
 "t": "2026-12-20"
 },
+"gh:similarweb:8505970": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "gh:taboola:7567438": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -11259,6 +11331,10 @@
 "gh:taboola:8496988": {
 "s": "filtered",
 "t": "2026-12-20"
+},
+"gh:taboola:8498426": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "gh:torq:5796560004": {
 "s": "filtered",
@@ -22064,6 +22140,10 @@
 "s": "filtered",
 "t": "2026-12-20"
 },
+"li-job:4502828271": {
+"s": "sent",
+"t": "2026-12-21"
+},
 "li-job:4503079187": {
 "s": "sent",
 "t": "2026-12-20"
@@ -23040,6 +23120,10 @@
 "s": "filtered",
 "t": "2026-11-17"
 },
+"tc:agency development director holdco|taboola": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "tc:agent platform engineer|similarweb": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -23355,6 +23439,10 @@
 "tc:ai engineer|msi": {
 "s": "filtered",
 "t": "2026-11-07"
+},
+"tc:ai engineer|payoneer": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "tc:ai engineer|reindeer": {
 "s": "filtered",
@@ -25324,6 +25412,10 @@
 "s": "rejected",
 "t": "2026-09-28"
 },
+"tc:computer vision engineer|jobsseek": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "tc:computer vision expert|jointheappworkteam": {
 "s": "filtered",
 "t": "2026-12-03"
@@ -25547,6 +25639,10 @@
 "tc:customer success engineering manager emea|torq": {
 "s": "filtered",
 "t": "2026-12-09"
+},
+"tc:customer success manager apac|payoneer": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "tc:customer success manager belgium|catonetworks": {
 "s": "filtered",
@@ -27107,6 +27203,10 @@
 "tc:fraud data analyst|riskified": {
 "s": "filtered",
 "t": "2026-12-01"
+},
+"tc:fraud monitoring analyst|payoneer": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "tc:freight agent freight broker|vame": {
 "s": "filtered",
@@ -31196,6 +31296,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"tc:platform senior software engineer remote|akamai": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "tc:platform strategist fully remote upto 160 hr|mercor": {
 "s": "filtered",
 "t": "2026-12-01"
@@ -31920,6 +32024,14 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"tc:r d group manager clm|payoneer": {
+"s": "filtered",
+"t": "2026-12-21"
+},
+"tc:r d group tech lead|payoneer": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "tc:r d intern alero idira|paloaltonetworks": {
 "s": "filtered",
 "t": "2026-10-21"
@@ -32211,6 +32323,10 @@
 "tc:research sw engineer|catonetworks": {
 "s": "sent",
 "t": "2026-10-13"
+},
+"tc:researcher|final": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "tc:resource development coordinator|hannatoneducationalcenter": {
 "s": "filtered",
@@ -32952,6 +33068,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:senior algorithm developer|notraffic": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "tc:senior algorithm engineer model training optimization|mobileye": {
 "s": "filtered",
 "t": "2026-10-28"
@@ -33408,6 +33528,10 @@
 "s": "filtered",
 "t": "2026-10-25"
 },
+"tc:senior data product manager|similarweb": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "tc:senior data scientist ai research reliability|gong": {
 "s": "filtered",
 "t": "2026-10-24"
@@ -33435,6 +33559,10 @@
 "tc:senior data scientist|sensiai": {
 "s": "filtered",
 "t": "2026-10-28"
+},
+"tc:senior data scientist|stampli": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "tc:senior data scientist|taboola": {
 "s": "filtered",
@@ -33551,6 +33679,10 @@
 "tc:senior financial analyst|jfrog": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"tc:senior finops engineer|axonius": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "tc:senior forward deployed engineer hebrew speaking|salesforce": {
 "s": "filtered",
@@ -34135,6 +34267,10 @@
 "tc:senior mobile qa engineer lviv|nix": {
 "s": "filtered",
 "t": "2026-12-04"
+},
+"tc:senior npi project manager product|axonius": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "tc:senior offensive ai security researcher|salesforce": {
 "s": "filtered",
@@ -35792,6 +35928,10 @@
 "s": "filtered",
 "t": "2026-10-24"
 },
+"tc:software engineer|huskeys": {
+"s": "sent",
+"t": "2026-12-21"
+},
 "tc:software engineer|innovid": {
 "s": "rejected",
 "t": "2026-10-13"
@@ -37116,6 +37256,10 @@
 "s": "filtered",
 "t": "2026-11-24"
 },
+"tc:דרוש ה founding engineer לחברת saas בתל אביב|techtalent": {
+"s": "filtered",
+"t": "2026-12-21"
+},
 "tc:דרוש ה full stack developer jounior לארגון פיננסי מוביל|עידורמחשבים": {
 "s": "rejected",
 "t": "2026-10-18"
@@ -37195,6 +37339,10 @@
 "tc:דרוש ה מפתח ת ai בירושלים|קונסיסטמערכות": {
 "s": "rejected",
 "t": "2026-11-10"
+},
+"tc:דרוש ה מפתח ת full stack למשרד ממשלתי בירושלים|קונסיסטמערכות": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "tc:דרוש ה מפתח ת genai|קומפאיטכנולוגיות": {
 "s": "sent",
@@ -37439,6 +37587,10 @@
 "tc:מהנדסת תוכנה generalist בתחום הרובוטיקה|pickeragrobotics": {
 "s": "sent",
 "t": "2026-12-07"
+},
+"tc:מוביל ת תהליכי תפעול וקיימות במרלו ג|loreal": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "tc:מומחה ai|iaiaerospaceindustries": {
 "s": "rejected",
@@ -37791,6 +37943,10 @@
 "tc:סמנכ ל ית ביצוע|olgarecruitment": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:עובד ת אריזה|phibroanimalhealth": {
+"s": "filtered",
+"t": "2026-12-21"
 },
 "tc:עוזר ת פיתוח מוצרים למותג לייף junior משרה זמנית|superpharm": {
 "s": "rejected",
