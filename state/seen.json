@@ -1600,6 +1600,10 @@
 "s": "filtered",
 "t": "2026-12-23"
 },
+"alljobs:8954633": {
+"s": "filtered",
+"t": "2026-12-23"
+},
 "ashby:finout:0a3223fd-3ccd-47a5-a68e-d84a92727363": {
 "s": "filtered",
 "t": "2026-09-27"
@@ -1675,6 +1679,10 @@
 "ashby:finout:de76ad70-8a43-4c5b-a0d4-c640b552b2cd": {
 "s": "filtered",
 "t": "2026-09-27"
+},
+"ashby:finout:e21828c6-4b8f-46a8-a126-325e6eec4d99": {
+"s": "rejected",
+"t": "2026-12-23"
 },
 "ashby:finout:f3001579-fb86-434f-bd62-2dd6daa3f375": {
 "s": "filtered",
@@ -2804,6 +2812,10 @@
 "s": "rejected",
 "t": "2026-11-26"
 },
+"drushim:39221361": {
+"s": "filtered",
+"t": "2026-12-23"
+},
 "drushim:39224933": {
 "s": "rejected",
 "t": "2026-11-28"
@@ -2899,6 +2911,10 @@
 "drushim:39293504": {
 "s": "rejected",
 "t": "2026-12-08"
+},
+"drushim:39305379": {
+"s": "filtered",
+"t": "2026-12-23"
 },
 "drushim:39309008": {
 "s": "rejected",
@@ -3044,6 +3060,10 @@
 "s": "sent",
 "t": "2026-12-23"
 },
+"drushim:39493802": {
+"s": "filtered",
+"t": "2026-12-23"
+},
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -3160,6 +3180,10 @@
 "s": "filtered",
 "t": "2026-12-04"
 },
+"freehire:ai-ml-developer-kpmg-israel-o3lbotgy": {
+"s": "rejected",
+"t": "2026-12-23"
+},
 "freehire:ai-ml-engineer-ivix-uoyahbyf": {
 "s": "sent",
 "t": "2026-12-22"
@@ -3235,6 +3259,10 @@
 "freehire:algorithm-engineer-medulla-mzuu3j65": {
 "s": "filtered",
 "t": "2026-11-20"
+},
+"freehire:algorithm-r-d-engineer-insignito-sentrycs-d6v7okep": {
+"s": "sent",
+"t": "2026-12-23"
 },
 "freehire:analog-chip-designer-solaredge-71-00a-twd37jof": {
 "s": "filtered",
@@ -5776,6 +5804,10 @@
 "s": "filtered",
 "t": "2026-12-04"
 },
+"freehire:mnhl-mnhlt-tvkhnyvt-yshral-m-br-lmgblvt-myers-jdc-brookdale-institute-iyz3okod": {
+"s": "filtered",
+"t": "2026-12-23"
+},
 "freehire:mnhl-t-hshbvnvt-el-gev-electronics-nbpsojvj": {
 "s": "filtered",
 "t": "2026-11-23"
@@ -5987,6 +6019,10 @@
 "freehire:portuguese-language-expert-ai-safety-mercor-3xofmkmm": {
 "s": "filtered",
 "t": "2026-12-03"
+},
+"freehire:posm-project-manager-altavia-polska-6vovnduu": {
+"s": "filtered",
+"t": "2026-12-23"
 },
 "freehire:postdoctoral-researcher-ben-gurion-university-of-the-negev-vqtrnitg": {
 "s": "filtered",
@@ -6348,6 +6384,10 @@
 "s": "filtered",
 "t": "2026-12-20"
 },
+"freehire:security-operations-engineer-commit-offshore-wueeuttp": {
+"s": "filtered",
+"t": "2026-12-23"
+},
 "freehire:senior-ai-engineer-grafana-ai-ml-australia-remote-grafana-labs-gz7q33zs": {
 "s": "filtered",
 "t": "2026-12-04"
@@ -6612,6 +6652,10 @@
 "s": "filtered",
 "t": "2026-12-06"
 },
+"freehire:senior-system-administrator-extreme-wl2g47hb": {
+"s": "filtered",
+"t": "2026-12-23"
+},
 "freehire:senior-system-administrator-impact-networks-group-ps6q3spl": {
 "s": "filtered",
 "t": "2026-12-20"
@@ -6631,6 +6675,10 @@
 "freehire:service-advisor-curriemotorsautogroup-pnqexu5p": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"freehire:signal-processing-engineer-sqlink-group-57hb2ml3": {
+"s": "rejected",
+"t": "2026-12-23"
 },
 "freehire:site-management-associate-clinical-trials-psicro-y2sh3eky": {
 "s": "filtered",
@@ -6767,6 +6815,10 @@
 "freehire:stvdnt-yt-lmhlkt-hkhymyh-scodix-3uf5msyw": {
 "s": "filtered",
 "t": "2026-12-04"
+},
+"freehire:stvdnt-yt-ltmykhh-tkhnyt-lm-rkhvt-myd-50-mshrh-g-vynt-tbt-myers-jdc-brookdale-institute-n6xaoysd": {
+"s": "filtered",
+"t": "2026-12-23"
 },
 "freehire:sub-contractor-machine-learning-engineer-samsung-electronics-eoz3b4qf": {
 "s": "filtered",
@@ -13211,6 +13263,10 @@
 "gh:via:8995104002": {
 "s": "filtered",
 "t": "2026-12-21"
+},
+"gh:via:8998946002": {
+"s": "filtered",
+"t": "2026-12-23"
 },
 "gh:wizinc:4004237006": {
 "s": "filtered",
@@ -24112,6 +24168,10 @@
 "s": "filtered",
 "t": "2026-12-04"
 },
+"tc:ai ml developer|kpmg": {
+"s": "rejected",
+"t": "2026-12-23"
+},
 "tc:ai ml engineer 244047|experis": {
 "s": "filtered",
 "t": "2026-09-29"
@@ -24327,6 +24387,10 @@
 "tc:ai software developer 50400478|phoenixfinancial": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"tc:ai software development lead|comblack": {
+"s": "filtered",
+"t": "2026-12-23"
 },
 "tc:ai software development lead|ibiביתהשקעות": {
 "s": "filtered",
@@ -24575,6 +24639,10 @@
 "tc:algorithm engineer|oriient": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"tc:algorithm r d engineer insignito|sentrycs": {
+"s": "sent",
+"t": "2026-12-23"
 },
 "tc:algorithm r d engineer insignito|sentrycscounterdronesolutionsadaptingatthespeedofthreats": {
 "s": "rejected",
@@ -27787,6 +27855,10 @@
 "tc:forward deployed engineer|deloitte": {
 "s": "filtered",
 "t": "2026-11-25"
+},
+"tc:forward deployed engineer|finout": {
+"s": "rejected",
+"t": "2026-12-23"
 },
 "tc:forward deployed engineer|gotfriends": {
 "s": "filtered",
@@ -32116,6 +32188,10 @@
 "s": "filtered",
 "t": "2026-12-03"
 },
+"tc:posm project manager|altaviapolska": {
+"s": "filtered",
+"t": "2026-12-23"
+},
 "tc:postdoctoral researcher|bengurionuniversityofthenegev": {
 "s": "filtered",
 "t": "2026-12-04"
@@ -33591,6 +33667,10 @@
 "tc:security operations center analyst|directexpertsdex": {
 "s": "filtered",
 "t": "2026-12-20"
+},
+"tc:security operations engineer|commitoffshore": {
+"s": "filtered",
+"t": "2026-12-23"
 },
 "tc:security operations specialist|wiz": {
 "s": "filtered",
@@ -36028,6 +36108,10 @@
 "s": "filtered",
 "t": "2026-11-29"
 },
+"tc:senior system administrator|extreme": {
+"s": "filtered",
+"t": "2026-12-23"
+},
 "tc:senior system administrator|impactnetworksgroup": {
 "s": "filtered",
 "t": "2026-12-20"
@@ -36159,6 +36243,10 @@
 "tc:signal processing engineer|jobsseek": {
 "s": "filtered",
 "t": "2026-11-08"
+},
+"tc:signal processing engineer|sqlinkgroup": {
+"s": "rejected",
+"t": "2026-12-23"
 },
 "tc:site management associate clinical trials|psicro": {
 "s": "filtered",
@@ -38624,6 +38712,10 @@
 "s": "filtered",
 "t": "2026-11-22"
 },
+"tc:מנהל מנהלת תוכניות ישראל מעבר למגבלות|myersjdcbrookdaleinstitute": {
+"s": "filtered",
+"t": "2026-12-23"
+},
 "tc:מנהל פרויקטים ומפקחים|מגשימיםהנדסה": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -38919,6 +39011,10 @@
 "tc:סטודנט ית לפיתוח ui|rafaeladvanceddefensesystems": {
 "s": "filtered",
 "t": "2026-10-26"
+},
+"tc:סטודנט ית לתמיכה טכנית למערכות מידע 50 משרה ג וינט תבת|myersjdcbrookdaleinstitute": {
+"s": "filtered",
+"t": "2026-12-23"
 },
 "tc:סמנכ ל ית איכות גלובלי ת|ornaraznorkin": {
 "s": "filtered",
