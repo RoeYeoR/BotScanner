@@ -1528,6 +1528,10 @@
 "s": "filtered",
 "t": "2026-12-21"
 },
+"alljobs:8947033": {
+"s": "rejected",
+"t": "2026-12-24"
+},
 "alljobs:8947668": {
 "s": "filtered",
 "t": "2026-12-22"
@@ -1599,6 +1603,10 @@
 "alljobs:8953656": {
 "s": "filtered",
 "t": "2026-12-23"
+},
+"alljobs:8954490": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "alljobs:8954633": {
 "s": "filtered",
@@ -2928,6 +2936,14 @@
 "s": "filtered",
 "t": "2026-12-07"
 },
+"drushim:39326298": {
+"s": "sent",
+"t": "2026-12-24"
+},
+"drushim:39326811": {
+"s": "rejected",
+"t": "2026-12-24"
+},
 "drushim:39332321": {
 "s": "rejected",
 "t": "2026-12-08"
@@ -3063,6 +3079,10 @@
 "drushim:39493802": {
 "s": "filtered",
 "t": "2026-12-23"
+},
+"drushim:39495170": {
+"s": "rejected",
+"t": "2026-12-24"
 },
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
@@ -3696,6 +3716,10 @@
 "s": "filtered",
 "t": "2026-12-03"
 },
+"freehire:con-o-sin-experiencia-asesor-de-ventas-entel-planilla-completa-remoto-incentivos-convenios-bonos-capacitaciones-pagadas-descansa-domingos-y-feriados-netcall-group-rlubrwhb": {
+"s": "filtered",
+"t": "2026-12-24"
+},
 "freehire:configuration-controller-airobotics-62jw77xt": {
 "s": "filtered",
 "t": "2026-11-16"
@@ -3940,6 +3964,10 @@
 "s": "sent",
 "t": "2026-12-21"
 },
+"freehire:devops-deployment-engineer-jeen-ai-4fevqu47": {
+"s": "rejected",
+"t": "2026-12-24"
+},
 "freehire:devops-engineer-edge-and-developer-experience-remote-eligible-in-bulgaria-smartsheet-cqo7txb3": {
 "s": "rejected",
 "t": "2026-12-02"
@@ -4023,6 +4051,10 @@
 "freehire:electrical-engineer-maof-m-vp-twng36j7": {
 "s": "filtered",
 "t": "2026-12-03"
+},
+"freehire:electrician-deepwater-en5d7hsg": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "freehire:electronics-engineer-vald-b6jwquk5": {
 "s": "rejected",
@@ -4283,6 +4315,10 @@
 "freehire:graduate-trainee-program-ksa-simplesurance-gmbh-figqlvdq": {
 "s": "filtered",
 "t": "2026-11-27"
+},
+"freehire:graphic-designer-bright-agency-israel-6cml2yxz": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "freehire:graphic-designer-marriott-international-y5amx5n7": {
 "s": "filtered",
@@ -4799,6 +4835,10 @@
 "freehire:junior-controller-gilat-telecom-wglx6g5p": {
 "s": "filtered",
 "t": "2026-11-24"
+},
+"freehire:junior-controller-jobsseek-h3vcod6q": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "freehire:junior-copywriter-jobsseek-usnp7tfv": {
 "s": "filtered",
@@ -6264,6 +6304,10 @@
 "s": "filtered",
 "t": "2026-11-28"
 },
+"freehire:sales-admin-johnsonelectric-v4x4d6hy": {
+"s": "filtered",
+"t": "2026-12-24"
+},
 "freehire:sales-associate-thetileshop1-benpjjjc": {
 "s": "filtered",
 "t": "2026-10-20"
@@ -7643,6 +7687,10 @@
 "gh:axonius:8239838003": {
 "s": "filtered",
 "t": "2026-12-21"
+},
+"gh:axonius:8242541003": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "gh:catonetworks:4252047101": {
 "s": "filtered",
@@ -9992,6 +10040,10 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"gh:payoneer:8266114": {
+"s": "filtered",
+"t": "2026-12-24"
+},
 "gh:payoneer:8266745": {
 "s": "filtered",
 "t": "2026-10-20"
@@ -10631,6 +10683,10 @@
 "gh:riskified:8988263002": {
 "s": "filtered",
 "t": "2026-12-20"
+},
+"gh:riskified:8995042002": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "gh:similarweb:4880149": {
 "s": "filtered",
@@ -11647,6 +11703,10 @@
 "gh:taboola:8441669": {
 "s": "filtered",
 "t": "2026-12-04"
+},
+"gh:taboola:8458110": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "gh:taboola:8496988": {
 "s": "filtered",
@@ -13267,6 +13327,22 @@
 "gh:via:8998946002": {
 "s": "filtered",
 "t": "2026-12-23"
+},
+"gh:via:8999397002": {
+"s": "filtered",
+"t": "2026-12-24"
+},
+"gh:via:8999405002": {
+"s": "filtered",
+"t": "2026-12-24"
+},
+"gh:via:8999606002": {
+"s": "filtered",
+"t": "2026-12-24"
+},
+"gh:via:8999607002": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "gh:wizinc:4004237006": {
 "s": "filtered",
@@ -21072,6 +21148,10 @@
 "s": "rejected",
 "t": "2026-11-10"
 },
+"li-job:4489434163": {
+"s": "rejected",
+"t": "2026-12-24"
+},
 "li-job:4489452161": {
 "s": "rejected",
 "t": "2026-11-10"
@@ -22604,6 +22684,10 @@
 "s": "rejected",
 "t": "2026-12-22"
 },
+"li-job:4503596001": {
+"s": "rejected",
+"t": "2026-12-24"
+},
 "li-job:4503600758": {
 "s": "filtered",
 "t": "2026-12-20"
@@ -22631,6 +22715,14 @@
 "li-job:4503752019": {
 "s": "filtered",
 "t": "2026-12-21"
+},
+"li-job:4503833080": {
+"s": "filtered",
+"t": "2026-12-24"
+},
+"li-job:4503899483": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "li-job:4504035135": {
 "s": "sent",
@@ -22716,6 +22808,18 @@
 "s": "filtered",
 "t": "2026-12-21"
 },
+"li-job:4504658245": {
+"s": "rejected",
+"t": "2026-12-24"
+},
+"li-job:4504696633": {
+"s": "filtered",
+"t": "2026-12-24"
+},
+"li-job:4504696851": {
+"s": "rejected",
+"t": "2026-12-24"
+},
 "li-job:4504812114": {
 "s": "rejected",
 "t": "2026-12-21"
@@ -22751,6 +22855,30 @@
 "li-job:4505400094": {
 "s": "rejected",
 "t": "2026-12-22"
+},
+"li-job:4505453599": {
+"s": "sent",
+"t": "2026-12-24"
+},
+"li-job:4505914553": {
+"s": "filtered",
+"t": "2026-12-24"
+},
+"li-job:4505919469": {
+"s": "filtered",
+"t": "2026-12-24"
+},
+"li-job:4505925885": {
+"s": "rejected",
+"t": "2026-12-24"
+},
+"li-job:4505936417": {
+"s": "rejected",
+"t": "2026-12-24"
+},
+"li-job:4505992306": {
+"s": "rejected",
+"t": "2026-12-24"
 },
 "li-post:7507791510407426048": {
 "s": "filtered",
@@ -23711,6 +23839,10 @@
 "tc:agency development director holdco|taboola": {
 "s": "filtered",
 "t": "2026-12-21"
+},
+"tc:agency development director omnicom|taboola": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "tc:agent platform engineer|similarweb": {
 "s": "filtered",
@@ -25264,6 +25396,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:backend engineer intern trust safety|intuit": {
+"s": "rejected",
+"t": "2026-12-24"
+},
 "tc:backend engineer ml platform|lemonade": {
 "s": "rejected",
 "t": "2026-10-23"
@@ -25351,6 +25487,10 @@
 "tc:backend software engineer 2938|appsflyer": {
 "s": "rejected",
 "t": "2026-11-08"
+},
+"tc:backend software engineer cloud ai agent team|safebreach": {
+"s": "sent",
+"t": "2026-12-24"
 },
 "tc:backend software engineer|appsflyer": {
 "s": "rejected",
@@ -26092,6 +26232,10 @@
 "s": "rejected",
 "t": "2026-10-19"
 },
+"tc:con o sin experiencia asesor de ventas entel planilla completa remoto incentivos convenios bonos capacitaciones pagadas descansa domingos y feriados|netcallgroup": {
+"s": "filtered",
+"t": "2026-12-24"
+},
 "tc:configuration controller|airobotics": {
 "s": "filtered",
 "t": "2026-11-16"
@@ -26279,6 +26423,10 @@
 "tc:customer experience manager|payoneer": {
 "s": "filtered",
 "t": "2026-12-20"
+},
+"tc:customer onboarding associate manager apac 1 year contract|payoneer": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "tc:customer onboarding manager apac 1 year contract|payoneer": {
 "s": "filtered",
@@ -26920,6 +27068,10 @@
 "s": "rejected",
 "t": "2026-12-07"
 },
+"tc:devops deployment engineer|jeenai": {
+"s": "rejected",
+"t": "2026-12-24"
+},
 "tc:devops engineer edge and developer experience remote eligible in bulgaria|smartsheet": {
 "s": "rejected",
 "t": "2026-12-02"
@@ -27284,6 +27436,10 @@
 "s": "filtered",
 "t": "2026-12-03"
 },
+"tc:electrician|deepwater": {
+"s": "filtered",
+"t": "2026-12-24"
+},
 "tc:electronics engineer|vald": {
 "s": "rejected",
 "t": "2026-11-30"
@@ -27295,6 +27451,10 @@
 "tc:embedded c software engineer 2 4 yrs exp|ethosia": {
 "s": "rejected",
 "t": "2026-12-21"
+},
+"tc:embedded engineer|gotfriends": {
+"s": "rejected",
+"t": "2026-12-24"
 },
 "tc:embedded software developer tel aviv|qualcomm": {
 "s": "rejected",
@@ -27347,6 +27507,10 @@
 "tc:embedded software engineer|mdaspace": {
 "s": "rejected",
 "t": "2026-10-19"
+},
+"tc:embedded software engineer|solaredge": {
+"s": "rejected",
+"t": "2026-12-24"
 },
 "tc:emerging business account executive|appsflyer": {
 "s": "filtered",
@@ -28168,6 +28332,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:full stack developer react net core web forms|matrix": {
+"s": "filtered",
+"t": "2026-12-24"
+},
 "tc:full stack developer react node js|yaelgroup": {
 "s": "filtered",
 "t": "2026-10-22"
@@ -28895,6 +29063,10 @@
 "tc:graduates in software engineering computer science|yaelkorentec": {
 "s": "rejected",
 "t": "2026-11-08"
+},
+"tc:graphic designer|brightagency": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "tc:graphic designer|marriott": {
 "s": "filtered",
@@ -29972,6 +30144,10 @@
 "s": "filtered",
 "t": "2026-11-24"
 },
+"tc:junior controller|jobsseek": {
+"s": "filtered",
+"t": "2026-12-24"
+},
 "tc:junior copywriter|jobsseek": {
 "s": "filtered",
 "t": "2026-11-23"
@@ -30711,6 +30887,10 @@
 "tc:junior recruiter|edenhouseofart": {
 "s": "filtered",
 "t": "2026-12-23"
+},
+"tc:junior release integrator|mobileye": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "tc:junior research risk management analyst|deloitte": {
 "s": "filtered",
@@ -33252,6 +33432,10 @@
 "s": "filtered",
 "t": "2026-10-23"
 },
+"tc:revenue strategy analyst maternity leave cover for 9 months|riskified": {
+"s": "filtered",
+"t": "2026-12-24"
+},
 "tc:rfi response specialist fully remote upto 120 hr|mercor": {
 "s": "filtered",
 "t": "2026-12-02"
@@ -33279,6 +33463,10 @@
 "tc:robotics engineer|pickommerceairobotics": {
 "s": "rejected",
 "t": "2026-11-06"
+},
+"tc:robotics simulation engineer|ottopiadefense": {
+"s": "rejected",
+"t": "2026-12-24"
 },
 "tc:robotics software engineer|skanarobotics": {
 "s": "rejected",
@@ -33311,6 +33499,10 @@
 "tc:safety specialist|thermofisherscientific": {
 "s": "filtered",
 "t": "2026-11-28"
+},
+"tc:sales admin|johnsonelectric": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "tc:sales associate|thetileshop1": {
 "s": "filtered",
@@ -33483,6 +33675,10 @@
 "tc:salesforce and genai system analyst|taboola": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:salesforce consultant|allcloud": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "tc:salesforce crm consultant tel aviv|iecelectricחברתהחשמללישראל": {
 "s": "filtered",
@@ -35532,6 +35728,10 @@
 "s": "filtered",
 "t": "2026-11-29"
 },
+"tc:senior security operations engineer|axonius": {
+"s": "filtered",
+"t": "2026-12-24"
+},
 "tc:senior security researcher secops|torq": {
 "s": "filtered",
 "t": "2026-12-20"
@@ -36423,6 +36623,10 @@
 "tc:software development engineer elastic block storage server durability engine|amazonwebservicesaws": {
 "s": "filtered",
 "t": "2026-10-22"
+},
+"tc:software development engineer full stack|workday": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "tc:software development engineer in test ii|akamai": {
 "s": "filtered",
@@ -37760,6 +37964,10 @@
 "s": "filtered",
 "t": "2026-10-19"
 },
+"tc:technical integration implementation engineer|chamelio": {
+"s": "rejected",
+"t": "2026-12-24"
+},
 "tc:technical integration implementation specialist 37432|מרטנסmertensמקבוצתמלםתים": {
 "s": "filtered",
 "t": "2026-11-09"
@@ -38104,6 +38312,10 @@
 "s": "filtered",
 "t": "2026-12-21"
 },
+"tc:vlsi design automation software engineer|nvidia": {
+"s": "rejected",
+"t": "2026-12-24"
+},
 "tc:vp enterprise sales emea|taboola": {
 "s": "filtered",
 "t": "2026-12-01"
@@ -38180,9 +38392,17 @@
 "s": "filtered",
 "t": "2026-12-20"
 },
+"tc:xengineer backend oriented for enterprise|wix": {
+"s": "rejected",
+"t": "2026-12-24"
+},
 "tc:xengineer backend oriented premium billing platform|wix": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"tc:xengineer ecomm platform|wix": {
+"s": "filtered",
+"t": "2026-12-24"
 },
 "tc:менеджер по продажам|elisongroup": {
 "s": "filtered",
@@ -38383,6 +38603,10 @@
 "tc:דרוש ה מפתח ת ai בירושלים|קונסיסטמערכות": {
 "s": "rejected",
 "t": "2026-11-10"
+},
+"tc:דרוש ה מפתח ת android|קומפאיטכנולוגיות": {
+"s": "rejected",
+"t": "2026-12-24"
 },
 "tc:דרוש ה מפתח ת full stack למשרד ממשלתי בירושלים|קונסיסטמערכות": {
 "s": "filtered",
