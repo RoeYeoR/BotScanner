@@ -3040,6 +3040,10 @@
 "s": "rejected",
 "t": "2026-12-08"
 },
+"drushim:39305056": {
+"s": "filtered",
+"t": "2026-12-25"
+},
 "drushim:39305379": {
 "s": "filtered",
 "t": "2026-12-23"
@@ -3219,6 +3223,10 @@
 "drushim:39508812": {
 "s": "filtered",
 "t": "2026-12-24"
+},
+"drushim:39510275": {
+"s": "rejected",
+"t": "2026-12-25"
 },
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
@@ -3400,6 +3408,10 @@
 "s": "rejected",
 "t": "2026-10-11"
 },
+"freehire:algorithm-developer-0028-applied-materials-south-east-asia-pte-ltd-sgp-rk6ldryp": {
+"s": "filtered",
+"t": "2026-12-25"
+},
 "freehire:algorithm-developer-computer-vision-researcher-muze-ai-pfz2yvhx": {
 "s": "rejected",
 "t": "2026-12-03"
@@ -3547,6 +3559,10 @@
 "freehire:azure-ai-security-engineer-epam-systems-pjb6fxc7": {
 "s": "filtered",
 "t": "2026-12-08"
+},
+"freehire:backend-engineer-data-ingestion-linx-security-35orbhmq": {
+"s": "sent",
+"t": "2026-12-25"
 },
 "freehire:banquet-supervisor-starved-rock-lodge-and-conference-center-gyju4zda": {
 "s": "filtered",
@@ -4696,6 +4712,10 @@
 "s": "rejected",
 "t": "2026-12-20"
 },
+"freehire:it-identity-engineer-trust-access-engineer-ergo-next-group-internal-bew55pey": {
+"s": "filtered",
+"t": "2026-12-25"
+},
 "freehire:it-identity-engineer-trust-access-engineer-next-insurance-apyy5tv5": {
 "s": "filtered",
 "t": "2026-12-24"
@@ -4747,6 +4767,10 @@
 "freehire:it-system-specialist-logica-it-ezj3cllk": {
 "s": "filtered",
 "t": "2026-11-19"
+},
+"freehire:it-systems-team-lead-cellebrite-htkdphuo": {
+"s": "filtered",
+"t": "2026-12-25"
 },
 "freehire:janitorial-crew-member-sertoma-star-services-cbgh3vni": {
 "s": "filtered",
@@ -4967,6 +4991,10 @@
 "freehire:junior-cash-collector-edenred-brasil-jynd5oq2": {
 "s": "filtered",
 "t": "2026-11-30"
+},
+"freehire:junior-commercial-legal-counsel-m-d-mechanical-devices-ltd-5xuo7wvu": {
+"s": "filtered",
+"t": "2026-12-25"
 },
 "freehire:junior-community-manager-expressvpn-tj5uraxx": {
 "s": "filtered",
@@ -6568,6 +6596,10 @@
 "s": "filtered",
 "t": "2026-12-20"
 },
+"freehire:security-engineer-commit-vjkonse7": {
+"s": "rejected",
+"t": "2026-12-25"
+},
 "freehire:security-network-administrator-lumenis-t2t27iw4": {
 "s": "filtered",
 "t": "2026-12-20"
@@ -6635,6 +6667,10 @@
 "freehire:senior-algorithm-developer-notraffic-udjtwjey": {
 "s": "filtered",
 "t": "2026-12-21"
+},
+"freehire:senior-algorithms-tech-lead-0028-applied-materials-south-east-asia-pte-ltd-sgp-dgakiuzh": {
+"s": "filtered",
+"t": "2026-12-25"
 },
 "freehire:senior-android-developer-100-remote-6-months-fixed-contract-jobgether-agydz6hv": {
 "s": "filtered",
@@ -6707,6 +6743,10 @@
 "freehire:senior-fc-verification-and-simulation-infrastructure-engineer-nvidia-b3jaojvi": {
 "s": "filtered",
 "t": "2026-12-23"
+},
+"freehire:senior-frontend-developer-0028-applied-materials-south-east-asia-pte-ltd-sgp-psq7yuoe": {
+"s": "filtered",
+"t": "2026-12-25"
 },
 "freehire:senior-full-stack-dev-python-react-matehr-bapao7ta": {
 "s": "filtered",
@@ -6848,6 +6888,10 @@
 "s": "filtered",
 "t": "2026-11-17"
 },
+"freehire:senior-sap-abap-engineer-sap-fioneer-qzscpovd": {
+"s": "filtered",
+"t": "2026-12-25"
+},
 "freehire:senior-software-engineer-ai-ml-infrastructure-google-gdg5uv5d": {
 "s": "filtered",
 "t": "2026-10-26"
@@ -6887,6 +6931,10 @@
 "freehire:service-advisor-curriemotorsautogroup-pnqexu5p": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"freehire:sgn-rash-hmhlkh-l-ytsvb-vpytvh-mshhkym-tiltan-school-of-design-visual-communication-tfypolnb": {
+"s": "filtered",
+"t": "2026-12-25"
 },
 "freehire:shift-operations-technician-246627-experis-israel-qo37hh6c": {
 "s": "filtered",
@@ -13535,6 +13583,10 @@
 "gh:via:8999607002": {
 "s": "filtered",
 "t": "2026-12-24"
+},
+"gh:via:8999623002": {
+"s": "filtered",
+"t": "2026-12-25"
 },
 "gh:via:8999718002": {
 "s": "filtered",
@@ -22956,6 +23008,10 @@
 "s": "filtered",
 "t": "2026-12-24"
 },
+"li-job:4504232418": {
+"s": "sent",
+"t": "2026-12-25"
+},
 "li-job:4504398706": {
 "s": "rejected",
 "t": "2026-12-20"
@@ -24992,6 +25048,10 @@
 "s": "rejected",
 "t": "2026-11-11"
 },
+"tc:algorithm developer|0028appliedmaterialssoutheastasiaptesgp": {
+"s": "filtered",
+"t": "2026-12-25"
+},
 "tc:algorithm developer|appliedmaterials": {
 "s": "rejected",
 "t": "2026-10-21"
@@ -25679,6 +25739,10 @@
 "tc:backend engineer data attribute|doit": {
 "s": "rejected",
 "t": "2026-10-21"
+},
+"tc:backend engineer data ingestion|linxsecurity": {
+"s": "sent",
+"t": "2026-12-25"
 },
 "tc:backend engineer discover team|zafransecurity": {
 "s": "rejected",
@@ -28368,6 +28432,10 @@
 "s": "filtered",
 "t": "2026-11-05"
 },
+"tc:forward deployed engineer|tinyaistudio": {
+"s": "sent",
+"t": "2026-12-25"
+},
 "tc:forward deployed engineer|unframe": {
 "s": "rejected",
 "t": "2026-11-15"
@@ -29988,6 +30056,10 @@
 "s": "filtered",
 "t": "2026-11-14"
 },
+"tc:it identity engineer trust access engineer|ergonextgroupinternal": {
+"s": "filtered",
+"t": "2026-12-25"
+},
 "tc:it identity engineer trust access engineer|nextinsurance": {
 "s": "filtered",
 "t": "2026-12-24"
@@ -30087,6 +30159,10 @@
 "tc:it system team lead|catonetworks": {
 "s": "filtered",
 "t": "2026-10-21"
+},
+"tc:it systems team lead|cellebrite": {
+"s": "filtered",
+"t": "2026-12-25"
 },
 "tc:it|inmanage": {
 "s": "filtered",
@@ -30463,6 +30539,10 @@
 "tc:junior cash collector|edenredbrasil": {
 "s": "filtered",
 "t": "2026-11-30"
+},
+"tc:junior commercial legal counsel|mdmechanicaldevices": {
+"s": "filtered",
+"t": "2026-12-25"
 },
 "tc:junior community manager|expressvpn": {
 "s": "filtered",
@@ -34220,6 +34300,10 @@
 "s": "filtered",
 "t": "2026-09-28"
 },
+"tc:security engineer|commit": {
+"s": "rejected",
+"t": "2026-12-25"
+},
 "tc:security engineer|wiz": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -34607,6 +34691,10 @@
 "tc:senior algorithms engineer|corephotonics": {
 "s": "filtered",
 "t": "2026-10-11"
+},
+"tc:senior algorithms tech lead|0028appliedmaterialssoutheastasiaptesgp": {
+"s": "filtered",
+"t": "2026-12-25"
 },
 "tc:senior analyst compensation analytics|forter": {
 "s": "filtered",
@@ -35219,6 +35307,10 @@
 "tc:senior fp a analyst|jfrog": {
 "s": "filtered",
 "t": "2026-10-22"
+},
+"tc:senior frontend developer|0028appliedmaterialssoutheastasiaptesgp": {
+"s": "filtered",
+"t": "2026-12-25"
 },
 "tc:senior frontend engineer|gong": {
 "s": "filtered",
@@ -36131,6 +36223,10 @@
 "tc:senior salesforce developer|matrix": {
 "s": "filtered",
 "t": "2026-11-29"
+},
+"tc:senior sap abap engineer|sapfioneer": {
+"s": "filtered",
+"t": "2026-12-25"
 },
 "tc:senior security operations engineer|axonius": {
 "s": "filtered",
@@ -39651,6 +39747,10 @@
 "tc:נציג ת תמיכה טכנית ג וניור|לוגיקהit": {
 "s": "filtered",
 "t": "2026-09-29"
+},
+"tc:סגן ראש המחלקה לעיצוב ופיתוח משחקים|tiltanschoolofdesignvisualcommunication": {
+"s": "filtered",
+"t": "2026-12-25"
 },
 "tc:סוכנ ת ביטוח ג וניור לסוכנות מובילה בראשון לציון|כיווןהשמההביתשלךלקריירה": {
 "s": "filtered",
