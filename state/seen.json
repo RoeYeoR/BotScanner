@@ -3056,6 +3056,10 @@
 "s": "rejected",
 "t": "2026-12-10"
 },
+"drushim:39316532": {
+"s": "filtered",
+"t": "2026-12-25"
+},
 "drushim:39325557": {
 "s": "filtered",
 "t": "2026-12-07"
@@ -4769,6 +4773,10 @@
 "t": "2026-11-19"
 },
 "freehire:it-systems-team-lead-cellebrite-htkdphuo": {
+"s": "filtered",
+"t": "2026-12-25"
+},
+"freehire:it-team-lead-biocatch-7siiqqmx": {
 "s": "filtered",
 "t": "2026-12-25"
 },
@@ -23212,6 +23220,10 @@
 "s": "filtered",
 "t": "2026-12-24"
 },
+"li-job:4506352796": {
+"s": "rejected",
+"t": "2026-12-25"
+},
 "li-post:7507791510407426048": {
 "s": "filtered",
 "t": "2026-09-28"
@@ -25499,6 +25511,10 @@
 "tc:associate site manager|johnsonjohnson": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"tc:associate software development engineer intern|servicenow": {
+"s": "rejected",
+"t": "2026-12-25"
 },
 "tc:associate software engineer i|spscommerce": {
 "s": "rejected",
@@ -30161,6 +30177,10 @@
 "t": "2026-10-21"
 },
 "tc:it systems team lead|cellebrite": {
+"s": "filtered",
+"t": "2026-12-25"
+},
+"tc:it team lead|biocatch": {
 "s": "filtered",
 "t": "2026-12-25"
 },
