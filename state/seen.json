@@ -3232,6 +3232,10 @@
 "s": "rejected",
 "t": "2026-12-25"
 },
+"drushim:39512992": {
+"s": "filtered",
+"t": "2026-12-26"
+},
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -15472,6 +15476,10 @@
 "s": "filtered",
 "t": "2026-10-11"
 },
+"li-job:4414708438": {
+"s": "filtered",
+"t": "2026-12-26"
+},
 "li-job:4414852627": {
 "s": "rejected",
 "t": "2026-10-22"
@@ -15803,6 +15811,10 @@
 "li-job:4442546690": {
 "s": "filtered",
 "t": "2026-11-04"
+},
+"li-job:4442888404": {
+"s": "rejected",
+"t": "2026-12-26"
 },
 "li-job:4443168676": {
 "s": "filtered",
@@ -16331,6 +16343,10 @@
 "li-job:4461313906": {
 "s": "filtered",
 "t": "2026-09-28"
+},
+"li-job:4461608294": {
+"s": "filtered",
+"t": "2026-12-26"
 },
 "li-job:4461727433": {
 "s": "filtered",
@@ -19604,6 +19620,10 @@
 "s": "sent",
 "t": "2026-10-26"
 },
+"li-job:4482703094": {
+"s": "rejected",
+"t": "2026-12-26"
+},
 "li-job:4482703604": {
 "s": "sent",
 "t": "2026-10-23"
@@ -21043,6 +21063,10 @@
 "li-job:4488598810": {
 "s": "filtered",
 "t": "2026-11-14"
+},
+"li-job:4488663545": {
+"s": "filtered",
+"t": "2026-12-26"
 },
 "li-job:4488667385": {
 "s": "rejected",
@@ -23304,8 +23328,16 @@
 "s": "filtered",
 "t": "2026-12-24"
 },
+"li-job:4506301597": {
+"s": "filtered",
+"t": "2026-12-26"
+},
 "li-job:4506308215": {
 "s": "filtered",
+"t": "2026-12-26"
+},
+"li-job:4506309251": {
+"s": "rejected",
 "t": "2026-12-26"
 },
 "li-job:4506321160": {
@@ -23320,12 +23352,20 @@
 "s": "rejected",
 "t": "2026-12-25"
 },
+"li-job:4506358928": {
+"s": "filtered",
+"t": "2026-12-26"
+},
 "li-job:4506360751": {
 "s": "rejected",
 "t": "2026-12-26"
 },
 "li-job:4506389330": {
 "s": "filtered",
+"t": "2026-12-26"
+},
+"li-job:4506393731": {
+"s": "rejected",
 "t": "2026-12-26"
 },
 "li-post:7507791510407426048": {
@@ -31968,6 +32008,10 @@
 "s": "filtered",
 "t": "2026-11-23"
 },
+"tc:linux embedded sw engineer|mdaspace": {
+"s": "rejected",
+"t": "2026-12-26"
+},
 "tc:linux software engineer ubuntu for next gen silicon multiple roles and seniority levels|canonical": {
 "s": "rejected",
 "t": "2026-11-11"
@@ -33340,6 +33384,10 @@
 "s": "sent",
 "t": "2026-10-11"
 },
+"tc:product manager 604|utron": {
+"s": "filtered",
+"t": "2026-12-26"
+},
 "tc:product manager agentic ai|torq": {
 "s": "filtered",
 "t": "2026-10-24"
@@ -33676,6 +33724,10 @@
 "s": "filtered",
 "t": "2026-10-20"
 },
+"tc:qa automation test engineer|motorolasolutions": {
+"s": "rejected",
+"t": "2026-12-26"
+},
 "tc:qa engineer manual automation testing|walkme": {
 "s": "rejected",
 "t": "2026-09-28"
@@ -33691,6 +33743,10 @@
 "tc:qa engineer|פיקארוגיוסוהשמהלהייטק": {
 "s": "rejected",
 "t": "2026-09-29"
+},
+"tc:qa integration engineer automation 603|utron": {
+"s": "rejected",
+"t": "2026-12-26"
 },
 "tc:qa lead|payoneer": {
 "s": "filtered",
@@ -33715,6 +33771,10 @@
 "tc:quantitative developer|worldquant": {
 "s": "sent",
 "t": "2026-10-28"
+},
+"tc:quantitative researcher|millennium": {
+"s": "filtered",
+"t": "2026-12-26"
 },
 "tc:quantum control systems engineer application validation team|quantummachines": {
 "s": "filtered",
@@ -37244,6 +37304,10 @@
 "s": "rejected",
 "t": "2026-12-23"
 },
+"tc:software developer networking|nvidia": {
+"s": "filtered",
+"t": "2026-12-26"
+},
 "tc:software developer payobrain|payoneer": {
 "s": "sent",
 "t": "2026-11-22"
@@ -37687,6 +37751,10 @@
 "tc:software engineer system verification graviton team|annapurnalabs": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"tc:software engineer technical lead|skai": {
+"s": "filtered",
+"t": "2026-12-26"
 },
 "tc:software engineer tools infrastructure q|apple": {
 "s": "rejected",
@@ -39652,6 +39720,10 @@
 "s": "filtered",
 "t": "2026-12-06"
 },
+"tc:מיישם ת ערוצים דיגיטליים במערכות מידע|yznews": {
+"s": "filtered",
+"t": "2026-12-26"
+},
 "tc:מיישם ת תהליכים ומערכות ai|yznews": {
 "s": "rejected",
 "t": "2026-12-26"
@@ -39899,6 +39971,10 @@
 "tc:מפתח ת אלגוריתמים מנוסה ב c|rafaeladvanceddefensesystems": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"tc:מפתח ת למידה|thecenterforeducationaltechnologycet": {
+"s": "rejected",
+"t": "2026-12-26"
 },
 "tc:מפתח ת ממשקים ג וניור|קבוצתיעל": {
 "s": "filtered",
