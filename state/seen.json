@@ -1452,6 +1452,14 @@
 "s": "rejected",
 "t": "2026-12-30"
 },
+"alljobs:8963994": {
+"s": "rejected",
+"t": "2026-12-30"
+},
+"alljobs:8963995": {
+"s": "rejected",
+"t": "2026-12-30"
+},
 "ashby:finout:39cd531b-23bc-458c-a39b-146c65c1f47c": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -2552,6 +2560,10 @@
 "s": "filtered",
 "t": "2026-12-20"
 },
+"drushim:39388029": {
+"s": "rejected",
+"t": "2026-12-30"
+},
 "drushim:39390062": {
 "s": "rejected",
 "t": "2026-12-20"
@@ -2712,6 +2724,14 @@
 "s": "rejected",
 "t": "2026-12-29"
 },
+"drushim:39554716": {
+"s": "rejected",
+"t": "2026-12-30"
+},
+"drushim:39555248": {
+"s": "rejected",
+"t": "2026-12-30"
+},
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -2840,6 +2860,10 @@
 "s": "rejected",
 "t": "2026-11-26"
 },
+"freehire:ai-research-lead-silicon-photonics-dustphotonics-zfy5aa5p": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "freehire:ai-researcher-mentee-robotics-fn5u4jha": {
 "s": "rejected",
 "t": "2026-12-29"
@@ -2907,6 +2931,10 @@
 "freehire:algorithm-developer-zipher-z23cw6vj": {
 "s": "rejected",
 "t": "2026-11-24"
+},
+"freehire:algorithm-engineer-c4i-systems-yael-korentec-technologies-a3zklob6": {
+"s": "rejected",
+"t": "2026-12-30"
 },
 "freehire:algorithm-engineer-medulla-mzuu3j65": {
 "s": "filtered",
@@ -3051,6 +3079,10 @@
 "freehire:azure-ai-security-engineer-epam-systems-pjb6fxc7": {
 "s": "filtered",
 "t": "2026-12-08"
+},
+"freehire:b-cpt-11753-bilingual-telehealth-medical-assistant-20four7va-yxwsincy": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "freehire:backend-engineer-data-ingestion-linx-security-35orbhmq": {
 "s": "sent",
@@ -3324,6 +3356,10 @@
 "s": "filtered",
 "t": "2026-12-04"
 },
+"freehire:co-founder-cto-cybersecurity-and-gaming-stealth-guild-astx6rfz": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "freehire:commerce-specialist-fully-remote-upto-98-hr-mercor-prmlyshf": {
 "s": "filtered",
 "t": "2026-12-01"
@@ -3419,6 +3455,10 @@
 "freehire:context-elicitation-conversation-evaluation-specialists-latam-southeastern-turing-k46clkzt": {
 "s": "filtered",
 "t": "2026-12-20"
+},
+"freehire:control-engineer-acs-motion-control-je6ue22z": {
+"s": "rejected",
+"t": "2026-12-30"
 },
 "freehire:cook-2-clubcorp-ucdjij5f": {
 "s": "filtered",
@@ -3996,6 +4036,10 @@
 "s": "filtered",
 "t": "2026-10-23"
 },
+"freehire:head-of-artificial-intelligence-cyberproai-yo26di3k": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "freehire:head-of-clinical-ai-navina-5aewa4si": {
 "s": "filtered",
 "t": "2026-12-11"
@@ -4051,6 +4095,10 @@
 "freehire:hindi-language-expert-ai-safety-mercor-dhpn2i5z": {
 "s": "filtered",
 "t": "2026-12-03"
+},
+"freehire:hiring-now-remote-sales-associate-entry-level-no-experience-needed-globe-life-ao-qeiigvwe": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "freehire:hndsay-t-mkhvnvt-mechanical-practical-engineer-polymertal-7eqjtmos": {
 "s": "filtered",
@@ -5200,6 +5248,10 @@
 "s": "rejected",
 "t": "2026-11-23"
 },
+"freehire:junior-systems-administrator-26368-yael-group-sjw6wjur": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "freehire:junior-systems-engineer-applied-materials-tzc6t3dn": {
 "s": "rejected",
 "t": "2026-11-25"
@@ -6244,6 +6296,10 @@
 "s": "filtered",
 "t": "2026-11-24"
 },
+"freehire:senior-algorithm-developer-computer-vision-shape-the-future-of-automotive-safety-pacaya-hr-experts-nvdkfxu5": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "freehire:senior-algorithm-developer-notraffic-udjtwjey": {
 "s": "filtered",
 "t": "2026-12-21"
@@ -6772,6 +6828,10 @@
 "s": "filtered",
 "t": "2026-12-10"
 },
+"freehire:technical-knowledge-instructor-mechanical-uavs-ontarget-communications-spstrldm": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "freehire:technical-program-manager-warner-music-group-aqa66pm4": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -7059,6 +7119,10 @@
 "gh:appsflyer:8852064002": {
 "s": "filtered",
 "t": "2026-12-29"
+},
+"gh:appsflyer:8855377002": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "gh:appsflyer:8867105002": {
 "s": "filtered",
@@ -7908,6 +7972,10 @@
 "s": "filtered",
 "t": "2026-12-27"
 },
+"gh:catonetworks:5088182101": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "gh:forter:6347082002": {
 "s": "filtered",
 "t": "2026-12-27"
@@ -8588,6 +8656,10 @@
 "s": "filtered",
 "t": "2026-10-07"
 },
+"gh:payoneer:8211155": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "gh:payoneer:8211169": {
 "s": "filtered",
 "t": "2026-12-29"
@@ -8611,6 +8683,10 @@
 "gh:payoneer:8239190": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"gh:payoneer:8242337": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "gh:payoneer:8242461": {
 "s": "filtered",
@@ -9243,6 +9319,10 @@
 "gh:riskified:8995042002": {
 "s": "filtered",
 "t": "2026-12-24"
+},
+"gh:riskified:8996572002": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "gh:similarweb:6625612": {
 "s": "filtered",
@@ -10976,6 +11056,10 @@
 "s": "rejected",
 "t": "2026-12-27"
 },
+"gh:wizinc:4663668006": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "gh:wizinc:4665302006": {
 "s": "rejected",
 "t": "2026-12-28"
@@ -11087,6 +11171,10 @@
 "gh:wizinc:4717435006": {
 "s": "filtered",
 "t": "2026-12-20"
+},
+"gh:wizinc:4717735006": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "gh:wizinc:4717894006": {
 "s": "filtered",
@@ -11339,6 +11427,10 @@
 "gh:wizinc:4737417006": {
 "s": "filtered",
 "t": "2026-12-22"
+},
+"gh:wizinc:4739236006": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "gh:yotpo:6879751": {
 "s": "filtered",
@@ -18984,6 +19076,10 @@
 "s": "rejected",
 "t": "2026-12-29"
 },
+"li-job:4505375534": {
+"s": "rejected",
+"t": "2026-12-30"
+},
 "li-job:4505400094": {
 "s": "rejected",
 "t": "2026-12-22"
@@ -20856,6 +20952,10 @@
 "s": "rejected",
 "t": "2026-11-24"
 },
+"tc:ai research lead silicon photonics|dustphotonics": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "tc:ai researcher|cloversecurity": {
 "s": "rejected",
 "t": "2026-11-08"
@@ -21139,6 +21239,10 @@
 "tc:algorithm developer|zipher": {
 "s": "rejected",
 "t": "2026-11-24"
+},
+"tc:algorithm engineer c4i systems|yaelkorentec": {
+"s": "rejected",
+"t": "2026-12-30"
 },
 "tc:algorithm engineer computer vision geospatial|שריתגיוסוהשמה": {
 "s": "rejected",
@@ -21715,6 +21819,10 @@
 "tc:azure infrastructure engineer ai automation 5524|ingima": {
 "s": "filtered",
 "t": "2026-10-28"
+},
+"tc:b cpt 11753 bilingual telehealth medical assistant|20four7va": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "tc:b2b bdm|payoneer": {
 "s": "filtered",
@@ -22496,6 +22604,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"tc:co founder cto cybersecurity and gaming|stealthguild": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "tc:cobol cobol cics developer 37865|מרטנסmertensמקבוצתמלםתים": {
 "s": "filtered",
 "t": "2026-11-13"
@@ -22739,6 +22851,10 @@
 "tc:contractor forward deployed engineer pendo predict|pendoio": {
 "s": "rejected",
 "t": "2026-11-06"
+},
+"tc:control engineer|acsmotioncontrol": {
+"s": "rejected",
+"t": "2026-12-30"
 },
 "tc:conversation designer agent voice personality|navan": {
 "s": "filtered",
@@ -24116,6 +24232,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:enterprise account executive|wiz": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "tc:enterprise account manager growth expansion cpg retail|similarweb": {
 "s": "filtered",
 "t": "2026-12-27"
@@ -24344,6 +24464,10 @@
 "s": "filtered",
 "t": "2026-11-10"
 },
+"tc:federal account executive dod|wiz": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "tc:federal account executive|wiz": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -24475,6 +24599,10 @@
 "tc:forward deployed engineer fde|commit": {
 "s": "rejected",
 "t": "2026-12-22"
+},
+"tc:forward deployed engineer fde|frontline": {
+"s": "rejected",
+"t": "2026-12-30"
 },
 "tc:forward deployed engineer fde|koai": {
 "s": "sent",
@@ -25588,6 +25716,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"tc:growth account executive east|wiz": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "tc:growth account executive west|wiz": {
 "s": "filtered",
 "t": "2026-10-20"
@@ -25683,6 +25815,10 @@
 "tc:head of ai|דיאלוג": {
 "s": "filtered",
 "t": "2026-11-05"
+},
+"tc:head of artificial intelligence|cyberproai": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "tc:head of casino product israel|enione": {
 "s": "filtered",
@@ -25807,6 +25943,10 @@
 "tc:hindi language expert ai safety|mercor": {
 "s": "filtered",
 "t": "2026-12-03"
+},
+"tc:hiring now remote sales associate entry level no experience needed|globelifeao": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "tc:home care aide|addushomecare": {
 "s": "filtered",
@@ -27588,6 +27728,10 @@
 "s": "rejected",
 "t": "2026-11-05"
 },
+"tc:junior system engineer|smartsolutions": {
+"s": "rejected",
+"t": "2026-12-30"
+},
 "tc:junior system infrastructure engineer|final": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -27599,6 +27743,10 @@
 "tc:junior system qa engineer etr israel|cisco": {
 "s": "rejected",
 "t": "2026-11-23"
+},
+"tc:junior systems administrator 26368|yaelgroup": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "tc:junior systems engineer|appliedmaterials": {
 "s": "rejected",
@@ -28564,6 +28712,10 @@
 "s": "filtered",
 "t": "2026-10-23"
 },
+"tc:network security researcher|catonetworks": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "tc:new business enterprise account executive|jfrog": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -28711,6 +28863,10 @@
 "tc:operations technical support engineer rayzone group subsidiary|rayzonegroup": {
 "s": "filtered",
 "t": "2026-11-16"
+},
+"tc:ops program manager business operations manager|payoneer": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "tc:optimise account manager|taboola": {
 "s": "filtered",
@@ -29079,6 +29235,10 @@
 "tc:principal engineer|gthsoftware": {
 "s": "filtered",
 "t": "2026-10-19"
+},
+"tc:principal engineer|payoneer": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "tc:principal it architect|axonius": {
 "s": "filtered",
@@ -30056,6 +30216,10 @@
 "s": "filtered",
 "t": "2026-10-23"
 },
+"tc:revenue operations manager|riskified": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "tc:revenue strategy analyst maternity leave cover for 9 months|riskified": {
 "s": "filtered",
 "t": "2026-12-24"
@@ -30831,6 +30995,10 @@
 "tc:senior algorithm developer computer vision ai|qpoint": {
 "s": "filtered",
 "t": "2026-10-28"
+},
+"tc:senior algorithm developer computer vision shape the future of automotive safety|pacayahrexperts": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "tc:senior algorithm developer computer vision מרכז ai גלובלי בתל אביב רמת גן 1132915|svt": {
 "s": "filtered",
@@ -32119,6 +32287,10 @@
 "tc:senior platform engineer observability|payoneer": {
 "s": "filtered",
 "t": "2026-12-27"
+},
+"tc:senior pr d program manager|appsflyer": {
+"s": "filtered",
+"t": "2026-12-30"
 },
 "tc:senior pricing manager|appsflyer": {
 "s": "filtered",
@@ -34692,6 +34864,10 @@
 "s": "filtered",
 "t": "2026-12-10"
 },
+"tc:technical knowledge instructor mechanical uavs|ontargetcommunications": {
+"s": "filtered",
+"t": "2026-12-30"
+},
 "tc:technical lead artificial intelligence|parallelwireless": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -35659,6 +35835,10 @@
 "tc:מומחה ית ai azure microsoft copilot|לוגיקהit": {
 "s": "filtered",
 "t": "2026-10-28"
+},
+"tc:מומחה ית ai ואוטומציה ai automation engineer|אורפליייעוץוהשמה": {
+"s": "rejected",
+"t": "2026-12-30"
 },
 "tc:מומחה ית סטטיסטיקה לתהליכי ייצור ואיכות|nishaנישה": {
 "s": "filtered",
