@@ -1120,6 +1120,10 @@
 "s": "rejected",
 "t": "2026-12-06"
 },
+"alljobs:8925724": {
+"s": "rejected",
+"t": "2026-12-31"
+},
 "alljobs:8927393": {
 "s": "filtered",
 "t": "2026-12-03"
@@ -1459,6 +1463,18 @@
 "alljobs:8963995": {
 "s": "rejected",
 "t": "2026-12-30"
+},
+"alljobs:8964239": {
+"s": "filtered",
+"t": "2026-12-31"
+},
+"alljobs:8964816": {
+"s": "filtered",
+"t": "2026-12-31"
+},
+"alljobs:8964981": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "ashby:finout:39cd531b-23bc-458c-a39b-146c65c1f47c": {
 "s": "filtered",
@@ -2612,6 +2628,10 @@
 "s": "filtered",
 "t": "2026-12-20"
 },
+"drushim:39441039": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "drushim:39449456": {
 "s": "filtered",
 "t": "2026-12-20"
@@ -2732,6 +2752,14 @@
 "s": "rejected",
 "t": "2026-12-30"
 },
+"drushim:39563209": {
+"s": "filtered",
+"t": "2026-12-31"
+},
+"drushim:39586503": {
+"s": "sent",
+"t": "2026-12-31"
+},
 "freehire:23510-jr-manual-tester-with-armored-corps-background-qualityai-dvvjkwww": {
 "s": "filtered",
 "t": "2026-10-11"
@@ -2787,6 +2815,10 @@
 "freehire:adjunct-faculty-accounting-fall-2026-dominican-university-auxkxajr": {
 "s": "filtered",
 "t": "2026-10-18"
+},
+"freehire:administrative-assistant-87073-centurion-health-huxev2rs": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "freehire:administrative-assistant-check-point-software-technologies-xyjqvvtw": {
 "s": "filtered",
@@ -2912,6 +2944,10 @@
 "s": "rejected",
 "t": "2026-10-11"
 },
+"freehire:ai-solutions-builder-monday-com-goe3tiv4": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "freehire:ai-team-lead-firmus-ai-apjvxsgw": {
 "s": "filtered",
 "t": "2026-12-28"
@@ -2971,6 +3007,10 @@
 "freehire:application-security-one-technologies-fceflgwc": {
 "s": "filtered",
 "t": "2026-12-07"
+},
+"freehire:application-support-engineer-i-rsa-security-olm7oc7j": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "freehire:applied-physics-phd-question-author-ai-trainer-mercor-llffo5di": {
 "s": "rejected",
@@ -4060,6 +4100,10 @@
 "s": "filtered",
 "t": "2026-12-02"
 },
+"freehire:healthcare-virtual-assistant-registered-nurse-usrn-wing-assistant-zhaxhmaa": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "freehire:help-desk-administrator-check-point-software-v2tap4cp": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -4331,6 +4375,10 @@
 "freehire:it-specialist-hibob-e4wiu47a": {
 "s": "filtered",
 "t": "2026-12-27"
+},
+"freehire:it-specialist-mindspace-lgqv5k3s": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "freehire:it-specialist-mosaic-6rlssggt": {
 "s": "filtered",
@@ -5740,6 +5788,10 @@
 "s": "filtered",
 "t": "2026-12-28"
 },
+"freehire:ntsyg-t-shyrvt-vmkhyrh-lntb-g-passportcard-pzcpwqt3": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "freehire:ntsyg-t-tlmrktyng-vkshry-lkvhvt-mshrt-g-vnyvr-realty-bundles-22gvigxt": {
 "s": "filtered",
 "t": "2026-12-20"
@@ -6228,6 +6280,10 @@
 "s": "filtered",
 "t": "2026-12-20"
 },
+"freehire:security-automation-detection-engineer-mer-group-fteverfz": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "freehire:security-engineer-commit-vjkonse7": {
 "s": "rejected",
 "t": "2026-12-25"
@@ -6539,6 +6595,10 @@
 "freehire:senior-sap-abap-engineer-sap-fioneer-qzscpovd": {
 "s": "filtered",
 "t": "2026-12-25"
+},
+"freehire:senior-security-engineer-pagaya-israel-ozalqiqn": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "freehire:senior-software-engineer-ai-ml-infrastructure-google-gdg5uv5d": {
 "s": "filtered",
@@ -7015,6 +7075,10 @@
 "freehire:vzr-t-pytvh-mvtsrym-lmvtg-lyyp-junior-mshrh-zmnyt-super-pharm-do4pvl6l": {
 "s": "rejected",
 "t": "2026-11-25"
+},
+"freehire:warehouse-employee-mhsnay-t-medison-pharma-3umnexq2": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "freehire:warehouse-executive-netherlands-entry-level-no-experience-required-nivoda-3erivj4d": {
 "s": "filtered",
@@ -11427,6 +11491,10 @@
 "gh:wizinc:4737417006": {
 "s": "filtered",
 "t": "2026-12-22"
+},
+"gh:wizinc:4739058006": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "gh:wizinc:4739236006": {
 "s": "filtered",
@@ -20324,6 +20392,10 @@
 "s": "filtered",
 "t": "2026-10-18"
 },
+"tc:administrative assistant 87073|centurionhealth": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "tc:administrative assistant|checkpointsoftware": {
 "s": "filtered",
 "t": "2026-11-04"
@@ -20559,6 +20631,10 @@
 "tc:ai driven 4g phy sw engineer|parallelwireless": {
 "s": "rejected",
 "t": "2026-11-20"
+},
+"tc:ai enablement sales solutions architect|mondaycom": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "tc:ai enablement|דיאלוג": {
 "s": "filtered",
@@ -21404,6 +21480,10 @@
 "s": "filtered",
 "t": "2026-12-26"
 },
+"tc:application engineering lead|wiz": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "tc:application engineer|siemensedasiemensdigitalindustriessoftware": {
 "s": "filtered",
 "t": "2026-11-07"
@@ -21431,6 +21511,10 @@
 "tc:application security|one": {
 "s": "filtered",
 "t": "2026-12-07"
+},
+"tc:application support engineer i|rsasecurity": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "tc:application support engineer|bgoneconsultants": {
 "s": "filtered",
@@ -23451,6 +23535,10 @@
 "tc:dba engineer|maofמעוף": {
 "s": "filtered",
 "t": "2026-11-17"
+},
+"tc:dba junior|gness": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "tc:deal desk analyst|catonetworks": {
 "s": "filtered",
@@ -25900,6 +25988,10 @@
 "s": "filtered",
 "t": "2026-12-02"
 },
+"tc:healthcare virtual assistant registered nurse usrn|wingassistant": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "tc:help desk administrator|checkpointsoftware": {
 "s": "filtered",
 "t": "2026-10-18"
@@ -26331,6 +26423,10 @@
 "tc:it manager|airobotics": {
 "s": "filtered",
 "t": "2026-12-20"
+},
+"tc:it manager|mindspace": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "tc:it operations finance manager|ceragonnetworks": {
 "s": "filtered",
@@ -27855,6 +27951,10 @@
 "tc:junior user acquisition manager|moonactive": {
 "s": "filtered",
 "t": "2026-10-25"
+},
+"tc:junior verification and validation v v engineer|גבמערכות": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "tc:junior video editor m w d|mammutmarsch": {
 "s": "filtered",
@@ -32016,6 +32116,10 @@
 "s": "filtered",
 "t": "2026-10-28"
 },
+"tc:senior information security automation engineer|mergroup": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "tc:senior information security engineer f h|lydia": {
 "s": "filtered",
 "t": "2026-12-01"
@@ -32571,6 +32675,10 @@
 "tc:senior sap abap engineer|sapfioneer": {
 "s": "filtered",
 "t": "2026-12-25"
+},
+"tc:senior security engineer|pagaya": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "tc:senior security operations engineer|axonius": {
 "s": "filtered",
@@ -35284,6 +35392,10 @@
 "s": "filtered",
 "t": "2026-12-20"
 },
+"tc:warehouse employee מחסנאי ת|medisonpharma": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "tc:warehouse executive netherlands entry level no experience required|nivoda": {
 "s": "filtered",
 "t": "2026-11-27"
@@ -35619,6 +35731,10 @@
 "tc:הצטרפו לצוות ההנדסה שלנו דרוש ה מהנדס ת תעשייה וניהול junior בת א|חברהחסויה": {
 "s": "filtered",
 "t": "2026-11-12"
+},
+"tc:הצעד הבא בקריירה ההנדסית שלך דרוש ה מהנדס ת ביצוע ג וניור לפרויקט בינוי בצפון|מעוףנדלן": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "tc:הראל מגייסת ai engineer|הראלביטוחופיננסים": {
 "s": "rejected",
@@ -36219,6 +36335,10 @@
 "tc:נציג ת מכירות פיננסיות|onezerobank": {
 "s": "filtered",
 "t": "2026-10-07"
+},
+"tc:נציג ת שירות ומכירה לנתב ג|passportcard": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "tc:סגן ראש המחלקה לעיצוב ופיתוח משחקים|tiltanschoolofdesignvisualcommunication": {
 "s": "filtered",
