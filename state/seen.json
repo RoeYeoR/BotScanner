@@ -1476,6 +1476,10 @@
 "s": "filtered",
 "t": "2026-12-31"
 },
+"alljobs:8965596": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "ashby:finout:39cd531b-23bc-458c-a39b-146c65c1f47c": {
 "s": "filtered",
 "t": "2026-10-19"
@@ -3268,6 +3272,10 @@
 "s": "filtered",
 "t": "2026-12-01"
 },
+"freehire:business-development-representative-bdr-junior-senseer-ci6mtjcy": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "freehire:business-development-representative-full-time-or-part-time-turnkey-consulting-ircxrcpn": {
 "s": "filtered",
 "t": "2026-11-25"
@@ -3395,6 +3403,10 @@
 "freehire:cloud-security-iam-consultant-m-w-d-microsoft-azure-entra-id-taledo-tn7wbfbg": {
 "s": "filtered",
 "t": "2026-12-04"
+},
+"freehire:cloud-solutions-architect-26573-comblack-bmijhfck": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "freehire:co-founder-cto-cybersecurity-and-gaming-stealth-guild-astx6rfz": {
 "s": "filtered",
@@ -4196,6 +4208,10 @@
 "s": "filtered",
 "t": "2026-11-18"
 },
+"freehire:implementation-engineer-bolt-4luqypzm": {
+"s": "rejected",
+"t": "2026-12-31"
+},
 "freehire:implementation-executive-amer-evotix-limited-bzbeqozl": {
 "s": "filtered",
 "t": "2026-11-29"
@@ -4299,6 +4315,10 @@
 "freehire:intune-expert-jb-851-pwc-next-technology-solutions-4quclpei": {
 "s": "filtered",
 "t": "2026-12-27"
+},
+"freehire:inventory-analyst-kol-bo-hazi-hinam-ltd-khl-bv-htsy-hynm-b-m-33awi45p": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "freehire:investment-banking-analyst-ai-trainer-mercor-lksy3g3b": {
 "s": "rejected",
@@ -4927,6 +4947,10 @@
 "freehire:junior-it-specialist-245096-experis-israel-7nbtb3qv": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"freehire:junior-it-specialist-chargeflow-o4kgft3u": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "freehire:junior-it-support-engineer-european-dynamics-ywo7vf4l": {
 "s": "filtered",
@@ -5563,6 +5587,10 @@
 "freehire:major-account-manage-public-germany-check-point-software-technologies-tlj4xk7p": {
 "s": "filtered",
 "t": "2026-12-01"
+},
+"freehire:maker-engineer-embedded-systems-hw-sw-binata-44dun7zk": {
+"s": "rejected",
+"t": "2026-12-31"
 },
 "freehire:manager-machine-learning-engineering-checkout-affirm-ay7zovf6": {
 "s": "filtered",
@@ -6288,6 +6316,10 @@
 "s": "rejected",
 "t": "2026-12-25"
 },
+"freehire:security-engineer-one-technologies-2n6s76kt": {
+"s": "rejected",
+"t": "2026-12-31"
+},
 "freehire:security-manager-antidote-health-p3iw6kjn": {
 "s": "filtered",
 "t": "2026-12-29"
@@ -6839,6 +6871,10 @@
 "freehire:system-administrator-kaltura-ipglxppw": {
 "s": "filtered",
 "t": "2026-12-20"
+},
+"freehire:system-engineer-22432-logica-it-enl46ukd": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "freehire:system-engineer-bird-aerosystems-sxutzqpd": {
 "s": "rejected",
@@ -8560,6 +8596,10 @@
 "s": "filtered",
 "t": "2026-12-30"
 },
+"gh:jfrog:8522164": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "gh:melio:7792385003": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -9387,6 +9427,10 @@
 "gh:riskified:8996572002": {
 "s": "filtered",
 "t": "2026-12-30"
+},
+"gh:riskified:9004329002": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "gh:similarweb:6625612": {
 "s": "filtered",
@@ -21448,6 +21492,10 @@
 "s": "rejected",
 "t": "2026-11-16"
 },
+"tc:analytics engineer|riskified": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "tc:android flutter developer|sqlink": {
 "s": "rejected",
 "t": "2026-12-20"
@@ -22324,6 +22372,10 @@
 "s": "filtered",
 "t": "2026-11-19"
 },
+"tc:business development representative bdr junior|senseer": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "tc:business development representative bdr|coverflex": {
 "s": "filtered",
 "t": "2026-12-01"
@@ -22683,6 +22735,10 @@
 "tc:cloud software engineer annapurna labs|annapurnalabs": {
 "s": "rejected",
 "t": "2026-11-24"
+},
+"tc:cloud solutions architect 26573|comblack": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "tc:co founder chief solutions officer cso|guardianedge": {
 "s": "filtered",
@@ -26120,6 +26176,10 @@
 "s": "filtered",
 "t": "2026-10-21"
 },
+"tc:implementation engineer|bolt": {
+"s": "rejected",
+"t": "2026-12-31"
+},
 "tc:implementation engineer|forter": {
 "s": "filtered",
 "t": "2026-10-07"
@@ -26343,6 +26403,10 @@
 "tc:intune expert jb 851|pwcnexttechnologysolutions": {
 "s": "filtered",
 "t": "2026-12-27"
+},
+"tc:inventory analyst|kolbohazihinamכלבוחציחינם": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "tc:investment banking analyst ai trainer|mercor": {
 "s": "rejected",
@@ -27335,6 +27399,10 @@
 "tc:junior it specialist 245096|experis": {
 "s": "filtered",
 "t": "2026-11-18"
+},
+"tc:junior it specialist|chargeflow": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "tc:junior it support engineer|europeandynamics": {
 "s": "filtered",
@@ -28439,6 +28507,10 @@
 "tc:majors sales director west|catonetworks": {
 "s": "filtered",
 "t": "2026-12-20"
+},
+"tc:maker engineer embedded systems hw sw|binata": {
+"s": "rejected",
+"t": "2026-12-31"
 },
 "tc:malware research mid level|aliceformerlyactivefence": {
 "s": "filtered",
@@ -30763,6 +30835,10 @@
 "tc:security engineer|commit": {
 "s": "rejected",
 "t": "2026-12-25"
+},
+"tc:security engineer|one": {
+"s": "rejected",
+"t": "2026-12-31"
 },
 "tc:security engineer|riskified": {
 "s": "filtered",
@@ -34788,6 +34864,10 @@
 "s": "filtered",
 "t": "2026-10-25"
 },
+"tc:system engineer 22432|logicait": {
+"s": "filtered",
+"t": "2026-12-31"
+},
 "tc:system engineering student algorithms team|elbitsystems": {
 "s": "rejected",
 "t": "2026-11-19"
@@ -35391,6 +35471,10 @@
 "tc:vulnerability research engineer|wiz": {
 "s": "filtered",
 "t": "2026-12-20"
+},
+"tc:vulnerability researcher|jfrog": {
+"s": "filtered",
+"t": "2026-12-31"
 },
 "tc:warehouse employee מחסנאי ת|medisonpharma": {
 "s": "filtered",
