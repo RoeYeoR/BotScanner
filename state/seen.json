@@ -3480,6 +3480,10 @@
 "s": "filtered",
 "t": "2026-11-16"
 },
+"freehire:construction-management-adjunct-faculty-south-college-afg26ihb": {
+"s": "filtered",
+"t": "2027-01-01"
+},
 "freehire:consultant-i-compensation-concentrix-hyeiaew2": {
 "s": "filtered",
 "t": "2026-12-03"
@@ -3627,6 +3631,10 @@
 "freehire:data-center-technician-early-talent-nebius-infra-and-platform-early-talent-program-iu3s4yzc": {
 "s": "filtered",
 "t": "2026-11-09"
+},
+"freehire:data-driven-campaign-manager-thing-or-two-rnyxprhw": {
+"s": "filtered",
+"t": "2027-01-01"
 },
 "freehire:data-engineer-databricks-aws-grupo-tecdata-engineering-zhpnye2o": {
 "s": "rejected",
@@ -4155,6 +4163,10 @@
 "freehire:help-desk-support-specialist-entry-level-confidentiel-rhmudzye": {
 "s": "filtered",
 "t": "2026-12-22"
+},
+"freehire:help-desk-team-leader-innoviz-technologies-ka5zpeny": {
+"s": "filtered",
+"t": "2027-01-01"
 },
 "freehire:help-desk-technician-entry-level-log-on-software-tlbzrb36": {
 "s": "filtered",
@@ -23092,6 +23104,10 @@
 "s": "filtered",
 "t": "2026-11-08"
 },
+"tc:construction management adjunct faculty|southcollege": {
+"s": "filtered",
+"t": "2027-01-01"
+},
 "tc:construction manager|gornyenergyprofessionalprojectmanagementforrenewableenergyconstructionprojects": {
 "s": "filtered",
 "t": "2026-10-23"
@@ -23507,6 +23523,10 @@
 "tc:data developer|shavitsoftware": {
 "s": "filtered",
 "t": "2026-12-24"
+},
+"tc:data driven campaign manager|thingortwo": {
+"s": "filtered",
+"t": "2027-01-01"
 },
 "tc:data engineer 243878|experis": {
 "s": "filtered",
@@ -26243,6 +26263,10 @@
 "tc:help desk support|logonsoftware": {
 "s": "filtered",
 "t": "2026-10-26"
+},
+"tc:help desk team leader|innoviz": {
+"s": "filtered",
+"t": "2027-01-01"
 },
 "tc:help desk technician entry level|logonsoftware": {
 "s": "filtered",
