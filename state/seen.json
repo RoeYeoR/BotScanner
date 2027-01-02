@@ -1060,6 +1060,10 @@
 "s": "filtered",
 "t": "2026-11-26"
 },
+"alljobs:8919690": {
+"s": "filtered",
+"t": "2027-01-02"
+},
 "alljobs:8920134": {
 "s": "rejected",
 "t": "2026-12-24"
@@ -2587,6 +2591,10 @@
 "drushim:39388029": {
 "s": "rejected",
 "t": "2026-12-30"
+},
+"drushim:39388048": {
+"s": "rejected",
+"t": "2027-01-02"
 },
 "drushim:39390062": {
 "s": "rejected",
@@ -4592,6 +4600,10 @@
 "s": "filtered",
 "t": "2026-12-02"
 },
+"freehire:junior-application-security-specialist-cye-o54ttajc": {
+"s": "filtered",
+"t": "2027-01-02"
+},
 "freehire:junior-aso-specialist-inspirio-boosta-mu5kkuti": {
 "s": "filtered",
 "t": "2026-12-02"
@@ -5203,6 +5215,10 @@
 "freehire:junior-qa-7529-tesnet-group-ltd-4mrkk732": {
 "s": "filtered",
 "t": "2026-12-29"
+},
+"freehire:junior-qa-automation-engineer-ryze-beyond-w4xargiv": {
+"s": "rejected",
+"t": "2027-01-02"
 },
 "freehire:junior-qa-automation-engineer-supercom-46-00a-sra4npz4": {
 "s": "rejected",
@@ -26988,6 +27004,10 @@
 "s": "filtered",
 "t": "2026-12-02"
 },
+"tc:junior application security specialist|cye": {
+"s": "filtered",
+"t": "2027-01-02"
+},
 "tc:junior aso specialist inspirio|boosta": {
 "s": "filtered",
 "t": "2026-12-02"
@@ -27863,6 +27883,10 @@
 "tc:junior qa ai automation engineer|אומניטלקום": {
 "s": "rejected",
 "t": "2026-10-07"
+},
+"tc:junior qa automation engineer|ryzebeyond": {
+"s": "rejected",
+"t": "2027-01-02"
 },
 "tc:junior qa automation engineer|supercom4600a": {
 "s": "rejected",
